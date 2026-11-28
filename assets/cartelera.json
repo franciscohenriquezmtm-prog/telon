@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T03:40:17.526Z",
+ "actualizado": "2026-11-28T18:37:32.229Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -62,7 +62,7 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 0,
+   "obras": 5,
    "error": null
   },
   {
@@ -580,6 +580,58 @@
    }
   },
   {
+   "id": "ictus-caballo-ultimas-funciones",
+   "titulo": "CABALLO | ÚLTIMAS FUNCIONES",
+   "subtitulo": null,
+   "sinopsis": "Una mujer está montada en el caballo de Plaza Baquedano, agitando banderas de lucha que ni ella misma comprende completamente. Este es el punto de partida de &#8220;Caballo&#8221;, una obra de teatro que utiliza el emblemático monumento como escenario para una comedia dramática tan desconcertante como el país mismo . La protagonista, una mujer mayor y profundamente confundida, encarna la psique de una patria atrapada entre todos los eventos históricos y políticos de los últimos setenta años.",
+   "genero": "comedia",
+   "compania": null,
+   "director": "Emilia Noguera",
+   "dramaturgo": "Emilia Noguera",
+   "elenco": [
+    "Maricarmen Arrigorriaga",
+    "Roberto Poblete",
+    "Paula Sharim",
+    "Moisés Angulo",
+    "Nicolás Zárate",
+    "Camila Oliva"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-11-28",
+    "hasta": "2026-11-28",
+    "dias": [
+     5,
+     6
+    ],
+    "horas": {
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "6 AL 28 DE NOVIEMBRE · Vie y sáb | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/10/CABALLO_nov_paginaweb_1080X1140.jpg",
+   "imagenLocal": "assets/img/ictus-caballo-ultimas-funciones.jpg",
+   "huellaImagen": "25006e1a65f4ecaa40f57f9ab085ea3a140e7ed3",
+   "entradas": "https://ticketplus.cl/events/caballo-2026-11-06-20-00-00-0300",
+   "url": "https://teatroictus.cl/cartelera/proximamente-caballo/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
+   }
+  },
+  {
    "id": "lascondes-cazadores-de-agua",
    "titulo": "Cazadores de Agua",
    "subtitulo": null,
@@ -850,6 +902,57 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "ictus-hombres-daga-ultimas-funciones",
+   "titulo": "HOMBRES DAGA | ÚLTIMAS FUNCIONES",
+   "subtitulo": null,
+   "sinopsis": "En las profundidades de la cordillera de los Andes, un sicario veterano —interpretado por el destacado actor Luis Dubó— inicia a un joven en los secretos y crueldades de su oficio. Hombres-Daga, segundo montaje de Teatro La Liebre, fusiona el lenguaje cinematográfico con la potencia de la escena para construir un thriller inquietante sobre el sicariato, los cuerpos olvidados y las sombras del pasado político de nuestro país .",
+   "genero": "drama",
+   "compania": null,
+   "director": "Ángela Urrutia y Matías González",
+   "dramaturgo": "Matías Leonardo González Gómez",
+   "elenco": [
+    "Luis Dubó",
+    "Viviana Nass",
+    "Felipe Valenzuela",
+    "Camilo Yanko",
+    "Nicolás Bascuñán",
+    "Ángela Urrutia",
+    "Katalina Urrutia"
+   ],
+   "duracion": 85,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-11-29",
+    "hasta": "2026-11-29",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "19:00"
+    }
+   },
+   "horarioTexto": "1 AL 29 DE NOVIEMBRE · Domingos | 19:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/09/HOMBRESDAGA_paginaweb_1080X1140.jpg",
+   "imagenLocal": "assets/img/ictus-hombres-daga-ultimas-funciones.jpg",
+   "huellaImagen": "2f1e62d4449df92aa217601e5c4f40d54ed370e7",
+   "entradas": "https://ticketplus.cl/events/hombres-daga-2026-11-01-19-00-00-0300",
+   "url": "https://teatroictus.cl/cartelera/proximamente-hombres-daga/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -1272,6 +1375,49 @@
    }
   },
   {
+   "id": "ictus-descabelladas-en-vivo-segunda-edicion",
+   "titulo": "DESCABELLADAS EN VIVO | SEGUNDA EDICIÓN",
+   "subtitulo": null,
+   "sinopsis": "“Descabelladas”, el famoso programa político de la televisión, llega desde las pantallas de UChileTV a Teatro ICTUS para compartir en vivo con su público, conducido por las periodistas, Yasna Lewin, Alejandra Matus y Mirna Schindler",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-09",
+    "hasta": "2026-12-09",
+    "dias": [
+     3
+    ],
+    "horas": {
+     "3": "19:00"
+    }
+   },
+   "horarioTexto": "9 DE DICIEMBRE · Miércoles | 19:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DESCABELLADAS__paginaweb_1080X1140-1.jpg",
+   "imagenLocal": "assets/img/ictus-descabelladas-en-vivo-segunda-edicion.jpg",
+   "huellaImagen": "1edf1d0d5a42d18088e464dd047b439c4648d77b",
+   "entradas": "https://ticketplus.cl/events/descabelladas-en-vivo-2026-12-09-19-00-00-0300",
+   "url": "https://teatroictus.cl/cartelera/descabelladas-en-vivo/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
+   }
+  },
+  {
    "id": "gam-festival-enai-2026-encuentro-de-artes-escenicas-para-la-comu",
    "titulo": "Festival ENAI 2026: Encuentro de Artes Escénicas para la Comunidad Sorda",
    "subtitulo": "Encuentro de Artes Escénicas para la Comunidad Sorda",
@@ -1314,6 +1460,54 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "ictus-siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura",
+   "titulo": "SIEMPRE ENCUENTRA CASA NUEVA, UN MUEBLE ANTIGUO EN LA BASURA",
+   "subtitulo": null,
+   "sinopsis": "&#8220;Es una obra que no entrega respuestas, sino que deja una metafórica pregunta de futuro ¿cómo vamos a vivir?&#8221; — Felipe Zambrano",
+   "genero": "drama",
+   "compania": null,
+   "director": "Felipe Zambrano Miguieles",
+   "dramaturgo": "Felipe Zambrano Miguieles",
+   "elenco": [
+    "Consuelo Holzapfel",
+    "Nicolás Eyzaguirre"
+   ],
+   "duracion": 50,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-12",
+    "hasta": "2026-12-12",
+    "dias": [
+     5,
+     6
+    ],
+    "horas": {
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "4 AL 12 DE DICIEMBRE · Vie y sáb | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/SIEMPREENCUENTRA_paginaweb_1080X1140.jpg.png",
+   "imagenLocal": "assets/img/ictus-siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura.png",
+   "huellaImagen": "63570f2be8031d2f14d3b5cfec783181b814f54f",
+   "entradas": "https://ticketplus.cl/events/siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura-2026-12-03-20-00-00-0300",
+   "url": "https://teatroictus.cl/cartelera/siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -1406,6 +1600,49 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
+   }
+  },
+  {
+   "id": "ictus-duo-pajarito-musica",
+   "titulo": "DÚO PAJARITO | MÚSICA",
+   "subtitulo": null,
+   "sinopsis": "Dúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano , con especial énfasis en la música criolla peruana, los boleros, las tonadas y otros repertorios de raíz popular. Su propuesta pone especial interés en los repertorios tradicionales y en las voces de sus compositoras y compositores, combinando el respeto por la tradición con una mirada contemporánea.",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-16",
+    "hasta": "2026-12-16",
+    "dias": [
+     3
+    ],
+    "horas": {
+     "3": "20:00"
+    }
+   },
+   "horarioTexto": "16 DE DICIEMBRE · Miércoles | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DUOPAJARITO_paginaweb_1080X1140_01.jpg",
+   "imagenLocal": "assets/img/ictus-duo-pajarito-musica.jpg",
+   "huellaImagen": "0d402948326b01de8a04cb7711a75bbe53494ba8",
+   "entradas": "https://ticketplus.cl/events/duo-pajarito",
+   "url": "https://teatroictus.cl/cartelera/duo-pajarito/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
