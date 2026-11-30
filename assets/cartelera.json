@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-29T18:59:12.991Z",
+ "actualizado": "2026-11-30T03:03:58.800Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
    "id": "gam",
    "nombre": "Centro GAM",
    "sitio": "https://www.gam.cl",
-   "obras": 20,
+   "obras": 19,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "id": "lascondes",
    "nombre": "Teatro Municipal de Las Condes",
    "sitio": "https://www.tmlascondes.cl",
-   "obras": 4,
+   "obras": 3,
    "error": null
   },
   {
@@ -62,14 +62,14 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 4,
+   "obras": 3,
    "error": null
   },
   {
    "id": "zoco",
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
-   "obras": 14,
+   "obras": 13,
    "error": null
   }
  ],
@@ -117,58 +117,6 @@
     "id": "mori",
     "nombre": "Teatro Mori",
     "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "zoco-comienzo-de-david-eldridge",
-   "titulo": "COMIENZO DE DAVID ELDRIDGE",
-   "subtitulo": null,
-   "sinopsis": "Son las 3:30 de la madrugada en un departamento recién inaugurado. Los invitados ya se han ido, la música se apagó y solo quedan dos personas: Laura, una exitosa ejecutiva que parece tenerlo todo bajo control, y Danny, un hombre divorciado que carga con el peso de sus propios naufragios. Entre copas a medio tomar, canciones nostálgicas y restos de cotillón, Laura le lanza a Danny una propuesta tan directa como inesperada que cambiará el rumbo de la noche.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Pablo Halpern",
-   "dramaturgo": "David Eldridge",
-   "elenco": [
-    "Josefina Fiebelkorn",
-    "Julián Marras"
-   ],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro para las Artes Zoco",
-    "comuna": "Lo Barnechea",
-    "direccion": "Av. La Dehesa 1500, piso -2 (local 30)",
-    "metro": "—",
-    "mapa": "Zoco, La Dehesa 1500, Lo Barnechea",
-    "sitio": "https://teatrozoco.cl"
-   },
-   "temporada": {
-    "desde": "2026-10-23",
-    "hasta": "2026-11-29",
-    "dias": [
-     0,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "18:00",
-     "4": "19:30",
-     "5": "19:30",
-     "6": "19:30"
-    }
-   },
-   "horarioTexto": "23 de octubre al 29 de noviembre · Jueves a sábado 19:30 h. · Domingo 18:00 h.",
-   "precios": [],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2026/09/Afiche-COMIENZO_ALTA-scaled.jpg",
-   "imagenLocal": "assets/img/zoco-comienzo-de-david-eldridge.jpg",
-   "huellaImagen": "828e82a8293aeb773da0b7931481a0bd8c609167",
-   "entradas": "https://teatrozoco.cl/evento/comienzo/",
-   "url": "https://teatrozoco.cl/evento/comienzo/",
-   "fuente": {
-    "id": "zoco",
-    "nombre": "Centro para las Artes Zoco",
-    "sitio": "https://teatrozoco.cl"
    }
   },
   {
@@ -601,19 +549,25 @@
    },
    "temporada": {
     "desde": "2026-11-28",
-    "hasta": "2027-01-28",
+    "hasta": "2027-01-29",
     "dias": [
+     0,
      1,
+     2,
      4,
+     5,
      6
     ],
     "horas": {
+     "0": "20:00",
      "1": "20:00",
+     "2": "20:00",
      "4": "20:00",
+     "5": "20:00",
      "6": "20:00"
     }
    },
-   "horarioTexto": "3 funciones — 20:00 h",
+   "horarioTexto": "6 funciones — 20:00 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -624,280 +578,6 @@
     "id": "puente",
     "nombre": "Teatro del Puente",
     "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "lascondes-cazadores-de-agua",
-   "titulo": "Cazadores de Agua",
-   "subtitulo": null,
-   "sinopsis": "Cazadores de Agua En un desierto donde el agua escasea, una niña y su abuelo sobreviven recolectando las diminutas gotas que trae la niebla. Un día, el abuelo le entrega una antigua caracola fósil que despierta en ella una misteriosa conexión con la memoria del agua y la impulsa a emprender un…",
-   "genero": "drama",
-   "compania": null,
-   "director": "Zagal",
-   "dramaturgo": null,
-   "elenco": [
-    "Thais Zúñiga"
-   ],
-   "duracion": 80,
-   "edad": 8,
-   "sala": {
-    "nombre": "Teatro Municipal de Las Condes",
-    "comuna": "Las Condes",
-    "direccion": "Av. Apoquindo 3300",
-    "metro": "—",
-    "mapa": "Teatro Municipal de Las Condes",
-    "sitio": "https://www.tmlascondes.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-29",
-    "hasta": "2026-11-29",
-    "dias": [
-     0
-    ],
-    "horas": {
-     "0": "19:00"
-    }
-   },
-   "horarioTexto": "1 función publicada por el teatro",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 20000
-    }
-   ],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://sertex.stonline.cl/tmlc/tmlcFrontOffice/Venta/Funciones?vprId=30808",
-   "url": "https://tmlascondes.cl/cazadores-de-agua/",
-   "fuente": {
-    "id": "lascondes",
-    "nombre": "Teatro Municipal de Las Condes",
-    "sitio": "https://www.tmlascondes.cl"
-   }
-  },
-  {
-   "id": "gam-gasper-crew",
-   "titulo": "Gasper Crew",
-   "subtitulo": "Coproducción GAM y Compañía MAE | Presenta SURA",
-   "sinopsis": "El espectáculo de danza dirigido por Claudio Puebla y coreografiado por Nicolás Cancino regresa a 15 años de su estreno con una propuesta inmersiva que fusio...",
-   "genero": "danza",
-   "compania": "MAE · Movimiento Arte Experimental",
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [
-    "Javiera Martínez",
-    "Jean Pierre Bure",
-    "John Ponce",
-    "Marcelo Laurie",
-    "Nicolás Gatica",
-    "Ruby Meléndez",
-    "Valechica Núñez",
-    "Valentina Alarcón",
-    "Valentina Del Pino",
-    "Víctor Morales"
-   ],
-   "duracion": 60,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala B1",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-29",
-    "hasta": "2026-12-06",
-    "dias": [
-     0,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "18:00",
-     "4": "19:00",
-     "5": "19:00",
-     "6": "19:00"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    },
-    {
-     "tipo": "Convenio",
-     "valor": 5850
-    }
-   ],
-   "imagen": "https://gam.cl/media/images/CREW_GASPER.cf6137e4.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-gasper-crew.jpg",
-   "huellaImagen": "27462c1137a5e63be190d1bc79551759d5cd0205",
-   "entradas": "https://gam.ticketplus.cl/events/gasper-crew?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/danza/gasper-crew/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "ictus-hombres-daga-ultimas-funciones",
-   "titulo": "HOMBRES DAGA | ÚLTIMAS FUNCIONES",
-   "subtitulo": null,
-   "sinopsis": "En las profundidades de la cordillera de los Andes, un sicario veterano —interpretado por el destacado actor Luis Dubó— inicia a un joven en los secretos y crueldades de su oficio. Hombres-Daga, segundo montaje de Teatro La Liebre, fusiona el lenguaje cinematográfico con la potencia de la escena para construir un thriller inquietante sobre el sicariato, los cuerpos olvidados y las sombras del pasado político de nuestro país .",
-   "genero": "drama",
-   "compania": null,
-   "director": "Ángela Urrutia y Matías González",
-   "dramaturgo": "Matías Leonardo González Gómez",
-   "elenco": [
-    "Luis Dubó",
-    "Viviana Nass",
-    "Felipe Valenzuela",
-    "Camilo Yanko",
-    "Nicolás Bascuñán",
-    "Ángela Urrutia",
-    "Katalina Urrutia"
-   ],
-   "duracion": 85,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-29",
-    "hasta": "2026-11-29",
-    "dias": [
-     0
-    ],
-    "horas": {
-     "0": "19:00"
-    }
-   },
-   "horarioTexto": "1 AL 29 DE NOVIEMBRE · Domingos | 19:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/09/HOMBRESDAGA_paginaweb_1080X1140.jpg",
-   "imagenLocal": "assets/img/ictus-hombres-daga-ultimas-funciones.jpg",
-   "huellaImagen": "2f1e62d4449df92aa217601e5c4f40d54ed370e7",
-   "entradas": "https://ticketplus.cl/events/hombres-daga-2026-11-01-19-00-00-0300",
-   "url": "https://teatroictus.cl/cartelera/proximamente-hombres-daga/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
-   "id": "gam-la-muerte-del-padre",
-   "titulo": "La muerte del padre",
-   "subtitulo": null,
-   "sinopsis": "Los hermanos Gopal y Visnu Ibarra Roa vuelven a la escena con una fábula tan absurda como emotiva. La puesta en escena protagonizada por Francisco Reyes y Da...",
-   "genero": "drama",
-   "compania": "La muerte del padre",
-   "director": "Visnu Ibarra Roa y Gopal Ibarra Roa",
-   "dramaturgo": "Gopal Ibarra Roa",
-   "elenco": [
-    "Francisco Reyes",
-    "Daniela Ramírez",
-    "Guilherme Sepúlveda",
-    "Belén Fernández",
-    "Catalina Ortiz"
-   ],
-   "duracion": 65,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala A2",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-29",
-    "hasta": "2026-12-13",
-    "dias": [
-     0,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "18:30",
-     "4": "19:30",
-     "5": "19:30",
-     "6": "19:30"
-    }
-   },
-   "horarioTexto": "Ju, Vi y Sá— 19.30 h Do— 18.30 h",
-   "precios": [],
-   "imagen": "https://gam.cl/media/images/grupo_LMDP.5ff8a6ce.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-la-muerte-del-padre.jpg",
-   "huellaImagen": "75f7955a75670de56f3c2417494b9abc040fb572",
-   "entradas": "https://gam.ticketplus.cl/events/la-muerte-del-padre?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-muerte-del-padre/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "gam-tardes-de-carro-nomade",
-   "titulo": "Tardes de Carro Nómade",
-   "subtitulo": null,
-   "sinopsis": "Con una sala de teatro dentro de un camión, intervenciones de teatro Lambe Lambe y talleres, la compañía invita a tomarse el espacio público de GAM.",
-   "genero": "drama",
-   "compania": "Tardes de Carro Nómade",
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 30,
-   "edad": 4,
-   "sala": {
-    "nombre": "Centro GAM — Plaza Oriente",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-29",
-    "hasta": "2026-11-29",
-    "dias": [
-     0,
-     6
-    ],
-    "horas": {
-     "0": "16:00",
-     "6": "16:00"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [],
-   "imagen": "https://gam.cl/media/images/P1087806.MOV.05_20_05_17.Imagen_f.2e16d0ba.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-tardes-de-carro-nomade.jpg",
-   "huellaImagen": "3a9f85773cf340f3c87359dc0b7467e623969134",
-   "entradas": "https://gam.ticketplus.cl/events/carro-nomade?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/tardes-de-plaza-carro-nomade/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
    }
   },
   {
@@ -989,6 +669,134 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
+   }
+  },
+  {
+   "id": "gam-gasper-crew",
+   "titulo": "Gasper Crew",
+   "subtitulo": "Coproducción GAM y Compañía MAE | Presenta SURA",
+   "sinopsis": "El espectáculo de danza dirigido por Claudio Puebla y coreografiado por Nicolás Cancino regresa a 15 años de su estreno con una propuesta inmersiva que fusio...",
+   "genero": "danza",
+   "compania": "MAE · Movimiento Arte Experimental",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [
+    "Javiera Martínez",
+    "Jean Pierre Bure",
+    "John Ponce",
+    "Marcelo Laurie",
+    "Nicolás Gatica",
+    "Ruby Meléndez",
+    "Valechica Núñez",
+    "Valentina Alarcón",
+    "Valentina Del Pino",
+    "Víctor Morales"
+   ],
+   "duracion": 60,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-03",
+    "hasta": "2026-12-06",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5850
+    }
+   ],
+   "imagen": "https://gam.cl/media/images/CREW_GASPER.cf6137e4.fill-1200x630.jpg",
+   "imagenLocal": "assets/img/gam-gasper-crew.jpg",
+   "huellaImagen": "27462c1137a5e63be190d1bc79551759d5cd0205",
+   "entradas": "https://gam.ticketplus.cl/events/gasper-crew?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/gasper-crew/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-muerte-del-padre",
+   "titulo": "La muerte del padre",
+   "subtitulo": null,
+   "sinopsis": "Los hermanos Gopal y Visnu Ibarra Roa vuelven a la escena con una fábula tan absurda como emotiva. La puesta en escena protagonizada por Francisco Reyes y Da...",
+   "genero": "drama",
+   "compania": "La muerte del padre",
+   "director": "Visnu Ibarra Roa y Gopal Ibarra Roa",
+   "dramaturgo": "Gopal Ibarra Roa",
+   "elenco": [
+    "Francisco Reyes",
+    "Daniela Ramírez",
+    "Guilherme Sepúlveda",
+    "Belén Fernández",
+    "Catalina Ortiz"
+   ],
+   "duracion": 65,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-03",
+    "hasta": "2026-12-13",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju, Vi y Sá— 19.30 h Do— 18.30 h",
+   "precios": [],
+   "imagen": "https://gam.cl/media/images/grupo_LMDP.5ff8a6ce.fill-1200x630.jpg",
+   "imagenLocal": "assets/img/gam-la-muerte-del-padre.jpg",
+   "huellaImagen": "75f7955a75670de56f3c2417494b9abc040fb572",
+   "entradas": "https://gam.ticketplus.cl/events/la-muerte-del-padre?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-muerte-del-padre/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   },
   {
