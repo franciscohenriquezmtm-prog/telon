@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T23:51:40.096Z",
+ "actualizado": "2026-12-02T08:23:17.726Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 6,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+   "error": null
   },
   {
    "id": "mori",
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 11,
+   "obras": 10,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 3,
+   "obras": 5,
    "error": null
   },
   {
@@ -126,53 +126,6 @@
     "id": "mori",
     "nombre": "Teatro Mori",
     "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "puente-epistolario-para-una-futurolog",
-   "titulo": "Epistolario para una Futurolog…",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-01",
-    "hasta": "2027-01-01",
-    "dias": [
-     0,
-     2,
-     5
-    ],
-    "horas": {
-     "0": "20:00",
-     "2": "20:00",
-     "5": "20:00"
-    }
-   },
-   "horarioTexto": "3 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -344,155 +297,6 @@
    }
   },
   {
-   "id": "puente-se-arrienda-pieza-para-mujer-s",
-   "titulo": "Se arrienda pieza para mujer s…",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-07",
-    "hasta": "2027-01-22",
-    "dias": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "20:00",
-     "1": "20:00",
-     "2": "20:00",
-     "3": "20:00",
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "30 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "puente-musica-clasica-a-pocos-metros",
-   "titulo": "Música clásica a pocos metros",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-17",
-    "hasta": "2027-01-17",
-    "dias": [
-     0,
-     2,
-     4
-    ],
-    "horas": {
-     "0": "20:00",
-     "2": "20:00",
-     "4": "20:00"
-    }
-   },
-   "horarioTexto": "3 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "puente-lanzamiento-disco-x-usabiaga",
-   "titulo": "Lanzamiento disco X. Usabiaga",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-18",
-    "hasta": "2027-01-18",
-    "dias": [
-     1,
-     3,
-     5
-    ],
-    "horas": {
-     "1": "20:00",
-     "3": "20:00",
-     "5": "20:00"
-    }
-   },
-   "horarioTexto": "3 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
    "id": "teatrouc-estampida-humana",
    "titulo": "Estampida humana",
    "subtitulo": null,
@@ -589,99 +393,6 @@
    }
   },
   {
-   "id": "puente-papel-de-agua",
-   "titulo": "PAPEL DE AGUA",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-28",
-    "hasta": "2027-01-29",
-    "dias": [
-     0,
-     1,
-     2,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "20:00",
-     "1": "20:00",
-     "2": "20:00",
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "6 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "nescafe-expertas-en-nada",
-   "titulo": "Expertas en Nada",
-   "subtitulo": null,
-   "sinopsis": "Hoy, por motivos de fuerza mayor y por estar atravesando un momento de mucho dolor y luto, no podremos encontrarnos en el show que teníamos programado para este martes 24 de noviembre.",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 30,
-   "edad": 18,
-   "sala": {
-    "nombre": "Teatro Nescafé de las Artes",
-    "comuna": "Providencia",
-    "direccion": "Manuel Montt 032",
-    "metro": "—",
-    "mapa": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-01",
-    "hasta": "2026-12-01",
-    "dias": [
-     2
-    ]
-   },
-   "horarioTexto": "1 de diciembre - 20:00 horas",
-   "precios": [],
-   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2025/03/2026_10_27_een_s.jpg",
-   "imagenLocal": "assets/img/nescafe-expertas-en-nada.jpg",
-   "huellaImagen": "8398d38fba75a2f21d21937259d45dcb0158ae72",
-   "entradas": "https://www.ticketmaster.cl/event/expertas-en-nada-show-en-vivo-teatro-nescafe-de-las-artes",
-   "url": "https://www.teatro-nescafe-delasartes.cl/evento/expertas-en-nada-2026/",
-   "fuente": {
-    "id": "nescafe",
-    "nombre": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
-   }
-  },
-  {
    "id": "teatrouc-malandra",
    "titulo": "Malandra",
    "subtitulo": null,
@@ -730,6 +441,51 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
+   }
+  },
+  {
+   "id": "puente-musica-clasica-a-pocos-metros",
+   "titulo": "Música clásica a pocos metros",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01",
+    "dias": [
+     2,
+     5
+    ],
+    "horas": {
+     "2": "20:00",
+     "5": "20:00"
+    }
+   },
+   "horarioTexto": "2 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -858,6 +614,61 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "puente-papel-de-agua",
+   "titulo": "PAPEL DE AGUA",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-03",
+    "hasta": "2027-01-13",
+    "dias": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "20:00",
+     "1": "20:00",
+     "2": "20:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "16 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -1321,6 +1132,55 @@
    }
   },
   {
+   "id": "puente-muestra-egreso-ricardo-iii",
+   "titulo": "Muestra egreso Ricardo III",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-15",
+    "hasta": "2027-01-16",
+    "dias": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "horas": {
+     "2": "20:00",
+     "3": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "4 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
+   }
+  },
+  {
    "id": "teatrouc-dog",
    "titulo": "DOG",
    "subtitulo": null,
@@ -1453,6 +1313,55 @@
     "id": "mori",
     "nombre": "Teatro Mori",
     "sitio": "https://teatromori.cl"
+   }
+  },
+  {
+   "id": "puente-muestra-egreso-mamma-mia",
+   "titulo": "Muestra egreso Mamma Mia",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-17",
+    "hasta": "2027-01-18",
+    "dias": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "horas": {
+     "0": "20:00",
+     "1": "20:00",
+     "4": "20:00",
+     "5": "20:00"
+    }
+   },
+   "horarioTexto": "4 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -1611,6 +1520,51 @@
     "id": "mori",
     "nombre": "Teatro Mori",
     "sitio": "https://teatromori.cl"
+   }
+  },
+  {
+   "id": "puente-muestra-egreso-toy-story",
+   "titulo": "Muestra egreso Toy Story",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-20",
+    "hasta": "2027-01-20",
+    "dias": [
+     0,
+     3
+    ],
+    "horas": {
+     "0": "13:00",
+     "3": "13:00"
+    }
+   },
+   "horarioTexto": "2 funciones — 13:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -2233,6 +2187,56 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "ictus-el-bosque",
+   "titulo": "EL BOSQUE",
+   "subtitulo": null,
+   "sinopsis": "Con dirección de Cristián Marambio y adaptación de Pablo Manzi , Teatro ICTUS y Rapaz Producciones presentan El Bosque , una pieza protagonizada por Mario Horton y Camila Hirane donde la naturaleza pierde su capacidad de refugio y devela las grietas de una relación salvaje. Nick y Ruth son una joven pareja que pasa el fin de semana en una cabaña familiar aislada en medio del bosque, junto a un lago. Lo que inicia como una escapada romántica idealizada, se degrada rápidamente en un enfrentamiento psicológico a medida que cae la noche.",
+   "genero": "infantil",
+   "compania": null,
+   "director": "Cristian Marambio",
+   "dramaturgo": "David Mamet",
+   "elenco": [
+    "Camila Hirane",
+    "Mario Horton"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-13",
+    "hasta": "2027-01-13",
+    "dias": [
+     1,
+     2,
+     3
+    ],
+    "horas": {
+     "1": "20:00",
+     "2": "20:00",
+     "3": "20:00"
+    }
+   },
+   "horarioTexto": "11 AL 13 DE ENERO · Lunes a miércoles | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/08/ELBOSQUE_paginaweb_1080X1140.jpg",
+   "imagenLocal": "assets/img/ictus-el-bosque.jpg",
+   "huellaImagen": "63218894d5686880efa8646bc2d8e2e44c03111a",
+   "entradas": "https://teatroictus.cl/cartelera/el-bosque/",
+   "url": "https://teatroictus.cl/cartelera/el-bosque/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -3049,6 +3053,63 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "ictus-una-lucha-contra-estreno",
+   "titulo": "UNA LUCHA CONTRA | ESTRENO",
+   "subtitulo": null,
+   "sinopsis": "Cinco historias sobre Chile en lugares y tiempos históricos distintos cruzan el relato de Una Lucha Contra. Desde una joven que baila y se pelea a botellazos en una disco, hasta el fin de los castigos en plazas públicas en el siglo XIX. Esta obra atraviesa la historia de nuestro país y se pregunta qué vínculo existe entre la violencia colectiva, la soledad y las ganas de sentir que aún existe algo común. A través del absurdo y el delirio, esta obra estrenada en el Royal Court de Londres, tendrá su primera versión en Chile a cargo de la histórica compañía teatral ICTUS.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Rodrigo Pérez",
+   "dramaturgo": "Pablo Manzi",
+   "elenco": [
+    "Paula Sharim",
+    "Nicolás Zárate",
+    "Emilia Noguera",
+    "Moisés Angulo",
+    "Jaime Leiva"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-30",
+    "hasta": "2027-01-30",
+    "dias": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "2": "20:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "6 AL 30 DE ENERO · Martes a sábado | 20:00 H | Funciones 19 y 20 de enero las 21:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/resize_web_ictus.png",
+   "imagenLocal": "assets/img/ictus-una-lucha-contra-estreno.png",
+   "huellaImagen": "fa037b99e7b2377717b861cc07a672c51a459c1f",
+   "entradas": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "url": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
