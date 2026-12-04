@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T10:53:44.960Z",
+ "actualizado": "2026-12-04T19:33:22.725Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 7,
-   "error": null
+   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
   },
   {
    "id": "mori",
@@ -3237,7 +3237,7 @@
     "hasta": "2027-03-23",
     "sinHorario": true
    },
-   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
+   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años · TEMPORADA TEATRO 2027",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2023/05/Captura-de-Pantalla-2023-05-02-a-las-11.36.51-1024x573.png",
    "imagenLocal": "assets/img/zoco-la-madriguera.png",
@@ -3442,7 +3442,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "18 de marzo al 3 de mayo · jueves a sábado 19:30 hrs, domingo 18:00 hrs · MENORES DE 30 AÑOS",
+   "horarioTexto": "18 de marzo al 3 de mayo · jueves a sábado 19:30 hrs, domingo 18:00 hrs · TEMPORADA TEATRO 2027",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2026/01/afiche_BS.png",
    "imagenLocal": "assets/img/zoco-becky-shaw.png",
@@ -3587,7 +3587,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs · MENORES DE 30 AÑOS",
+   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs · TEMPORADA TEATRO 2027",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2025/12/AficheFinal_ElQuintoPaso_adaptado-scaled.jpg",
    "imagenLocal": "assets/img/zoco-el-quinto-paso.jpg",
@@ -3844,7 +3844,7 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
+   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años · TEMPORADA TEATRO 2027",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/05/Captura-de-pantalla-2024-05-14-a-las-16.45.28.png",
    "imagenLocal": "assets/img/zoco-la-prueba.png",
