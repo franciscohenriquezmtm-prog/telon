@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:33:22.725Z",
+ "actualizado": "2026-12-05T03:14:32.419Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 7,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+   "error": null
   },
   {
    "id": "mori",
@@ -596,6 +596,51 @@
    }
   },
   {
+   "id": "mori-cebolla",
+   "titulo": "Cebolla",
+   "subtitulo": null,
+   "sinopsis": "\"Cebolla\" es una varieté de teatro y humor que rinde un homenaje kitsch a las telenovelas más dramáticas, a la comedia, al amor tóxico, a la envidia y al despecho. Un gran elenco de famosos actores transformistas comandados por Fernando Quintana, de la dupla de los \"Hermanos Quintana\", y su nuevo proyecto \"Popurrisas\", te sumergen en un culebrón teatral y musical cargado de risas, melodrama y canciones inolvidables. Un viaje donde las hombreras, los peinados majestuosos y los vestidos brillantes se mezclan en una teleserie interminable de sketches para llorar de la risa.",
+   "genero": "musical",
+   "compania": null,
+   "director": "Fernando Quintana",
+   "dramaturgo": "Fernando Quintana / Rodrigo Farah",
+   "elenco": [
+    "Fer Quintana"
+   ],
+   "duracion": 75,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Mori Recoleta",
+    "comuna": "Recoleta",
+    "direccion": "Antonia López de Bello 0180",
+    "metro": "Patronato (L3)",
+    "mapa": "Teatro Mori Recoleta",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-05",
+    "hasta": "2026-12-05",
+    "sinHorario": true
+   },
+   "horarioTexto": "22:00 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/17eabbf61a2b53db73a64d440a5f0445.jpg",
+   "imagenLocal": "assets/img/mori-cebolla.jpg",
+   "huellaImagen": "56d76afcacede2274e553aa4888cbc3e8d8404e0",
+   "entradas": "https://teatromori.cl/obra/Cebolla1/cebolla-",
+   "url": "https://teatromori.cl/obra/Cebolla1/cebolla-",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "gam-gasper-crew",
    "titulo": "Gasper Crew",
    "subtitulo": "Coproducción GAM y Compañía MAE | Presenta SURA",
@@ -627,7 +672,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-04",
+    "desde": "2026-12-05",
     "hasta": "2026-12-06",
     "dias": [
      0,
@@ -695,7 +740,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-04",
+    "desde": "2026-12-05",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -721,51 +766,6 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "mori-cebolla",
-   "titulo": "Cebolla",
-   "subtitulo": null,
-   "sinopsis": "\"Cebolla\" es una varieté de teatro y humor que rinde un homenaje kitsch a las telenovelas más dramáticas, a la comedia, al amor tóxico, a la envidia y al despecho. Un gran elenco de famosos actores transformistas comandados por Fernando Quintana, de la dupla de los \"Hermanos Quintana\", y su nuevo proyecto \"Popurrisas\", te sumergen en un culebrón teatral y musical cargado de risas, melodrama y canciones inolvidables. Un viaje donde las hombreras, los peinados majestuosos y los vestidos brillantes se mezclan en una teleserie interminable de sketches para llorar de la risa.",
-   "genero": "musical",
-   "compania": null,
-   "director": "Fernando Quintana",
-   "dramaturgo": "Fernando Quintana / Rodrigo Farah",
-   "elenco": [
-    "Fer Quintana"
-   ],
-   "duracion": 75,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Mori Recoleta",
-    "comuna": "Recoleta",
-    "direccion": "Antonia López de Bello 0180",
-    "metro": "Patronato (L3)",
-    "mapa": "Teatro Mori Recoleta",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-05",
-    "hasta": "2026-12-05",
-    "sinHorario": true
-   },
-   "horarioTexto": "22:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 18000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/17eabbf61a2b53db73a64d440a5f0445.jpg",
-   "imagenLocal": "assets/img/mori-cebolla.jpg",
-   "huellaImagen": "56d76afcacede2274e553aa4888cbc3e8d8404e0",
-   "entradas": "https://teatromori.cl/obra/Cebolla1/cebolla-",
-   "url": "https://teatromori.cl/obra/Cebolla1/cebolla-",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
    }
   },
   {
