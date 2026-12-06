@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T19:02:29.916Z",
+ "actualizado": "2026-12-06T02:54:44.158Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -13,14 +13,14 @@
    "id": "teatrouc",
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
-   "obras": 7,
+   "obras": 5,
    "error": null
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 14,
+   "obras": 13,
    "error": null
   },
   {
@@ -297,55 +297,6 @@
    }
   },
   {
-   "id": "teatrouc-estampida-humana",
-   "titulo": "Estampida humana",
-   "subtitulo": null,
-   "sinopsis": "Galardonada como la mejor obra del año 2025 por el Círculo de Críticos de Arte de Chile y de regreso de su gira por escenarios de China, Polonia, España e Italia, la Compañía Bonobo regresa a Chile con su aplaudido montaje \"Estampida humana\". Con la agudeza, el absurdo y la incomodidad características de los montajes de Andreina Olivarí y Pablo Manzi (dramaturgia y dirección), la obra se presentará entre el 19 de noviembre y el 5 de diciembre en Teatro UC.",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 90,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro UC — Sala Ana González",
-    "comuna": "Ñuñoa",
-    "direccion": "Jorge Washington 26",
-    "metro": "Plaza Ñuñoa (L3)",
-    "mapa": "Teatro UC, Santiago",
-    "sitio": "https://teatrouc.uc.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-19",
-    "hasta": "2026-12-05",
-    "dias": [
-     3,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "3": "20:30",
-     "4": "20:30",
-     "5": "20:30",
-     "6": "20:30"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [],
-   "imagen": "https://teatrouc.uc.cl/wp-content/uploads/sites/3/2026/10/260125_ESTAMPIDA_31752_horizontal-scaled.jpg",
-   "imagenLocal": "assets/img/teatrouc-estampida-humana.jpg",
-   "huellaImagen": "d6784203b351a8570f69211d52de35c2d7e039fa",
-   "entradas": null,
-   "url": "https://teatrouc.uc.cl/evento/estampida-humana/",
-   "fuente": {
-    "id": "teatrouc",
-    "nombre": "Teatro UC",
-    "sitio": "https://teatrouc.uc.cl"
-   }
-  },
-  {
    "id": "zoco-pulsion",
    "titulo": "PULSIÓN",
    "subtitulo": null,
@@ -390,57 +341,6 @@
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
     "sitio": "https://teatrozoco.cl"
-   }
-  },
-  {
-   "id": "teatrouc-malandra",
-   "titulo": "Malandra",
-   "subtitulo": null,
-   "sinopsis": "Por primera vez, se estrena en Chile esta adaptación de Ópera do Malandro, la aclamada obra escrita y compuesta por Chico Buarque a fines de los años 70 para subvertir la censura de la dictadura brasileña. Inspirado en La ópera de los tres centavos de Brecht y en La ópera del mendigo de Gay, este clásico del teatro musical traslada su sátira política a las calles de Río de Janeiro en los años 40 para interrogar la hipocresía de un sistema que criminaliza la marginalidad mientras institucionaliza el despojo. Una puesta en escena de profunda vigencia que cruza actuación, crítica social y la música original de Buarque interpretada en vivo en español. Entre el 1 y el 5 de diciembre, no te pierdas la segunda realización artística de la Escuela de Teatro UC este 2026.",
-   "genero": "musical",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 150,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro UC — Eugenio Dittborn",
-    "comuna": "Ñuñoa",
-    "direccion": "Jorge Washington 26",
-    "metro": "Plaza Ñuñoa (L3)",
-    "mapa": "Teatro UC, Santiago",
-    "sitio": "https://teatrouc.uc.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-01",
-    "hasta": "2026-12-05",
-    "dias": [
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "2": "19:00",
-     "3": "19:00",
-     "4": "19:00",
-     "5": "19:00",
-     "6": "19:00"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [],
-   "imagen": "https://teatrouc.uc.cl/wp-content/uploads/sites/3/2026/11/DSC02538-scaled.jpg",
-   "imagenLocal": "assets/img/teatrouc-malandra.jpg",
-   "huellaImagen": "88df7e0d0c789e6ddd6d1946715fd7f663a7ba52",
-   "entradas": null,
-   "url": "https://teatrouc.uc.cl/evento/malandra/",
-   "fuente": {
-    "id": "teatrouc",
-    "nombre": "Teatro UC",
-    "sitio": "https://teatrouc.uc.cl"
    }
   },
   {
@@ -596,44 +496,48 @@
    }
   },
   {
-   "id": "mori-cebolla",
-   "titulo": "Cebolla",
+   "id": "mori-elfas-de-navidad-y-la-estrella-de-los-deseos",
+   "titulo": "Elfas de navidad y la estrella de los deseos",
    "subtitulo": null,
-   "sinopsis": "\"Cebolla\" es una varieté de teatro y humor que rinde un homenaje kitsch a las telenovelas más dramáticas, a la comedia, al amor tóxico, a la envidia y al despecho. Un gran elenco de famosos actores transformistas comandados por Fernando Quintana, de la dupla de los \"Hermanos Quintana\", y su nuevo proyecto \"Popurrisas\", te sumergen en un culebrón teatral y musical cargado de risas, melodrama y canciones inolvidables. Un viaje donde las hombreras, los peinados majestuosos y los vestidos brillantes se mezclan en una teleserie interminable de sketches para llorar de la risa.",
-   "genero": "musical",
-   "compania": null,
-   "director": "Fernando Quintana",
-   "dramaturgo": "Fernando Quintana / Rodrigo Farah",
+   "sinopsis": "\"Elfas de navidad y la estrella de los deseos\" narra la historia de seis Elfas que trabajan a contrarreloj para asegurarse de que todo esté listo el día de Navidad y Santa pueda visitar a los niños y niñas durante esta noche mágica. Aunque las Elfas ponen todo de sí, no todo resultará como esperan; diferentes obstáculos les van a impedir concretar su tarea. ¡Alguien está saboteando los preparativos!",
+   "genero": "infantil",
+   "compania": "La Creativa Teatro",
+   "director": "María Jesús Miranda",
+   "dramaturgo": "Margarita Ahumada, Luna Martínez, Camila Outon",
    "elenco": [
-    "Fer Quintana"
+    "Gabriela Ahumada"
    ],
-   "duracion": 75,
-   "edad": null,
+   "duracion": 60,
+   "edad": 5,
    "sala": {
-    "nombre": "Teatro Mori Recoleta",
-    "comuna": "Recoleta",
-    "direccion": "Antonia López de Bello 0180",
-    "metro": "Patronato (L3)",
-    "mapa": "Teatro Mori Recoleta",
+    "nombre": "Teatro Mori Vitacura",
+    "comuna": "Vitacura",
+    "direccion": "Av. Nueva Costanera 3736",
+    "metro": "—",
+    "mapa": "Teatro Mori Vitacura",
     "sitio": "https://teatromori.cl"
    },
    "temporada": {
-    "desde": "2026-12-05",
-    "hasta": "2026-12-05",
+    "desde": "2026-12-06",
+    "hasta": "2026-12-20",
     "sinHorario": true
    },
-   "horarioTexto": "22:00 horas",
+   "horarioTexto": "16:00 horas",
    "precios": [
     {
      "tipo": "General",
-     "valor": 18000
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
     }
    ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/17eabbf61a2b53db73a64d440a5f0445.jpg",
-   "imagenLocal": "assets/img/mori-cebolla.jpg",
-   "huellaImagen": "56d76afcacede2274e553aa4888cbc3e8d8404e0",
-   "entradas": "https://teatromori.cl/obra/Cebolla1/cebolla-",
-   "url": "https://teatromori.cl/obra/Cebolla1/cebolla-",
+   "imagen": "https://teatromori.cl/mini/268x372xS/8633287d4b3191d449ba2ace59130e4f.jpg",
+   "imagenLocal": "assets/img/mori-elfas-de-navidad-y-la-estrella-de-los-deseos.jpg",
+   "huellaImagen": "24cc5700c7f8874b7cf7b41431244049cef0692f",
+   "entradas": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
+   "url": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
    "fuente": {
     "id": "mori",
     "nombre": "Teatro Mori",
@@ -672,7 +576,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-05",
+    "desde": "2026-12-06",
     "hasta": "2026-12-06",
     "dias": [
      0,
@@ -740,7 +644,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-05",
+    "desde": "2026-12-06",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -766,55 +670,6 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "mori-elfas-de-navidad-y-la-estrella-de-los-deseos",
-   "titulo": "Elfas de navidad y la estrella de los deseos",
-   "subtitulo": null,
-   "sinopsis": "\"Elfas de navidad y la estrella de los deseos\" narra la historia de seis Elfas que trabajan a contrarreloj para asegurarse de que todo esté listo el día de Navidad y Santa pueda visitar a los niños y niñas durante esta noche mágica. Aunque las Elfas ponen todo de sí, no todo resultará como esperan; diferentes obstáculos les van a impedir concretar su tarea. ¡Alguien está saboteando los preparativos!",
-   "genero": "infantil",
-   "compania": "La Creativa Teatro",
-   "director": "María Jesús Miranda",
-   "dramaturgo": "Margarita Ahumada, Luna Martínez, Camila Outon",
-   "elenco": [
-    "Gabriela Ahumada"
-   ],
-   "duracion": 60,
-   "edad": 5,
-   "sala": {
-    "nombre": "Teatro Mori Vitacura",
-    "comuna": "Vitacura",
-    "direccion": "Av. Nueva Costanera 3736",
-    "metro": "—",
-    "mapa": "Teatro Mori Vitacura",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-06",
-    "hasta": "2026-12-20",
-    "sinHorario": true
-   },
-   "horarioTexto": "16:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 12000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 7000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/8633287d4b3191d449ba2ace59130e4f.jpg",
-   "imagenLocal": "assets/img/mori-elfas-de-navidad-y-la-estrella-de-los-deseos.jpg",
-   "huellaImagen": "24cc5700c7f8874b7cf7b41431244049cef0692f",
-   "entradas": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
-   "url": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
    }
   },
   {
