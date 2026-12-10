@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T22:11:06.962Z",
+ "actualizado": "2026-12-10T01:13:58.732Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": null
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-10 → fetch failed"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 13,
+   "obras": 12,
    "error": null
   },
   {
@@ -62,14 +62,14 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 5,
+   "obras": 4,
    "error": null
   },
   {
    "id": "zoco",
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
-   "obras": 14,
+   "obras": 15,
    "error": null
   }
  ],
@@ -590,94 +590,6 @@
    }
   },
   {
-   "id": "mori-carrera-de-improvisadores-7",
-   "titulo": "Carrera de Improvisadores 7",
-   "subtitulo": null,
-   "sinopsis": "La gran final de la séptima temporada del espectáculo de improvisación teatral más glamuroso de todos los tiempos, inspirado en el universo de RuPaul's Drag Race. De 11 participantes, solo 4 llegan a esta última competencia, donde deberán improvisar a partir de las ideas del público en hilarantes juegos y cerrar la noche con un fabuloso lipsync final por la corona. Preparen el glitter, afilen los tacones y peinen las pelucas, porque Carrera de Improvisadores 7 llega al Teatro Mori. Y esta vez, tú decides quién gana.",
-   "genero": "drama",
-   "compania": "Lospleimovil, elenco de improvisadores LGBTQIA+",
-   "director": "Enrique Guiñez",
-   "dramaturgo": "Enrique Guiñez",
-   "elenco": [
-    "Denisse Nayen"
-   ],
-   "duracion": 80,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro Mori Bellavista",
-    "comuna": "Providencia",
-    "direccion": "Constitución 183",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro Mori Bellavista",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-09",
-    "hasta": "2026-12-09",
-    "sinHorario": true
-   },
-   "horarioTexto": "20:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 12000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/1f0ed345d2a89dd0a9c6e61c47ed9b38.jpg",
-   "imagenLocal": "assets/img/mori-carrera-de-improvisadores-7.jpg",
-   "huellaImagen": "2dfad0147c1443ec7c4ace6dde67a77858de67d7",
-   "entradas": "https://teatromori.cl/obra/CarrImp7/carrera-de-improvisadores-7-",
-   "url": "https://teatromori.cl/obra/CarrImp7/carrera-de-improvisadores-7-",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "ictus-descabelladas-en-vivo-segunda-edicion",
-   "titulo": "DESCABELLADAS EN VIVO | SEGUNDA EDICIÓN",
-   "subtitulo": null,
-   "sinopsis": "“Descabelladas”, el famoso programa político de la televisión, llega desde las pantallas de UChileTV a Teatro ICTUS para compartir en vivo con su público, conducido por las periodistas, Yasna Lewin, Alejandra Matus y Mirna Schindler",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 90,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-09",
-    "hasta": "2026-12-09",
-    "dias": [
-     3
-    ],
-    "horas": {
-     "3": "19:00"
-    }
-   },
-   "horarioTexto": "9 DE DICIEMBRE | AGOTADO · Miércoles | 19:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DESCABELLADAS__paginaweb_1080X1140-1.jpg",
-   "imagenLocal": "assets/img/ictus-descabelladas-en-vivo-segunda-edicion.jpg",
-   "huellaImagen": "1edf1d0d5a42d18088e464dd047b439c4648d77b",
-   "entradas": "https://ticketplus.cl/events/descabelladas-en-vivo-2026-12-09-19-00-00-0300",
-   "url": "https://teatroictus.cl/cartelera/descabelladas-en-vivo/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
    "id": "gam-festival-enai-2026-encuentro-de-artes-escenicas-para-la-comu",
    "titulo": "Festival ENAI 2026: Encuentro de Artes Escénicas para la Comunidad Sorda",
    "subtitulo": "Encuentro de Artes Escénicas para la Comunidad Sorda",
@@ -698,7 +610,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-09",
+    "desde": "2026-12-10",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -798,8 +710,8 @@
     "sitio": "https://teatromori.cl"
    },
    "temporada": {
-    "desde": "2026-12-12",
-    "hasta": "2026-12-12",
+    "desde": "2026-12-11",
+    "hasta": "2026-12-11",
     "sinHorario": true
    },
    "horarioTexto": "21:00 horas",
@@ -1338,9 +1250,9 @@
      "valor": 6000
     }
    ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/5066d6bd16b9e060fe4eb159d0b7bf66.jpg",
+   "imagen": "https://teatromori.cl/mini/268x372xS/48df94aff74a24038b6e0d1549568754.jpg",
    "imagenLocal": "assets/img/mori-los-duendes-y-un-regalo-para-santa.jpg",
-   "huellaImagen": "9d434c6335a8972f96df7c685c646e68b9304c15",
+   "huellaImagen": "0c165cbc5304276b4b6ae6fc63ed6cb5bfac889a",
    "entradas": "https://teatromori.cl/obra/caIZR4em/los-duendes-y-un-regalo-para-santa",
    "url": "https://teatromori.cl/obra/caIZR4em/los-duendes-y-un-regalo-para-santa",
    "fuente": {
@@ -3726,6 +3638,61 @@
    "huellaImagen": "096db61cb756d019b8b17516bbd584cb43b53aa1",
    "entradas": "https://teatrozoco.cl/evento/un-interrogatorio/",
    "url": "https://teatrozoco.cl/evento/un-interrogatorio/",
+   "fuente": {
+    "id": "zoco",
+    "nombre": "Centro para las Artes Zoco",
+    "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "zoco-espectros",
+   "titulo": "ESPECTROS",
+   "subtitulo": null,
+   "sinopsis": "Helena está a punto de inaugurar un hospital construido con la fortuna de su difunto esposo. La llegada de su hijo Oz y de un antiguo amigo, sin embargo, hará emerger una verdad que amenaza con derrumbar la imagen de una familia aparentemente ejemplar.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Luis Ureta",
+   "dramaturgo": null,
+   "elenco": [
+    "Claudia Cabezas",
+    "Guilherme Sepúlveda",
+    "Tito Bustamante",
+    "Ignacia Sepúlveda",
+    "Nicolás Alaluf"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro para las Artes Zoco",
+    "comuna": "Lo Barnechea",
+    "direccion": "Av. La Dehesa 1500, piso -2 (local 30)",
+    "metro": "—",
+    "mapa": "Zoco, La Dehesa 1500, Lo Barnechea",
+    "sitio": "https://teatrozoco.cl"
+   },
+   "temporada": {
+    "desde": "2027-08-27",
+    "hasta": "2027-10-11",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "27 de agosto al 11 de octubre · ***Con receso los días 17, 18, 19 y 20 de septiembre · Jueves a sábado 19:30 hrs, domingo 18:00 hrs",
+   "precios": [],
+   "imagen": "https://teatrozoco.cl/wp-content/uploads/2026/07/AFICHEESPECTROS-scaled.png",
+   "imagenLocal": "assets/img/zoco-espectros.png",
+   "huellaImagen": "04f572cfd1010c5a45773af5c6c2b559f7292131",
+   "entradas": "https://teatrozoco.cl/evento/espectros/",
+   "url": "https://teatrozoco.cl/evento/espectros/",
    "fuente": {
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
