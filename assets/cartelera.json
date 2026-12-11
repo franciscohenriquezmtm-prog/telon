@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T01:13:58.732Z",
+ "actualizado": "2026-12-11T04:02:34.156Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-10 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-11 → fetch failed"
   },
   {
    "id": "mori",
@@ -430,7 +430,7 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "16 funciones — 20:00 h",
+   "horarioTexto": "14 funciones — 20:00 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -590,6 +590,49 @@
    }
   },
   {
+   "id": "mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad",
+   "titulo": "El prestamista Un actor. Tres sospechosos. Una sola verdad.",
+   "subtitulo": null,
+   "sinopsis": "Entras a la sala y el crimen ya ocurrió. Alguien mató al prestamista, y lo único que queda es una cita a declarar y un inspector que no piensa soltar a nadie. Frente a él pasan un panadero, un marqués y un financista. Cada uno con su voz, su miedo y su coartada. Roberto Farías asume el desafío de dar vida a estos tres personajes en un monólogo de alta intensidad, bajo la dirección de Álvaro Viguera. En escena no hay lugar para esconderse, sólo la palabra, el cuerpo y la verdad —o la mentira— de cada uno. Esta puesta en escena vuelve a un texto que Fernando Josseau escribió en los años cincuenta, que ganó el Premio Municipal de Santiago en 1956 y que ha recorrido más de 57 países. Sigue vigente porque no se conforma con preguntar quién es el culpable. Pregunta qué haríamos nosotros con la misma presión, la misma deuda y la misma mirada encima. Un clásico del teatro latinoamericano que se ",
+   "genero": "clasico",
+   "compania": null,
+   "director": "Álvaro Viguera",
+   "dramaturgo": "Fernando Josseau",
+   "elenco": [],
+   "duracion": 75,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Mori Bellavista",
+    "comuna": "Providencia",
+    "direccion": "Constitución 183",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro Mori Bellavista",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-11",
+    "hasta": "2026-12-11",
+    "sinHorario": true
+   },
+   "horarioTexto": "21:00 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 16000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/ac2952317ce72a32024a82b5d72e400a.jpg",
+   "imagenLocal": "assets/img/mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad.jpg",
+   "huellaImagen": "95acb0ca1a930ca5a44136c84d858b4500e03914",
+   "entradas": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
+   "url": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "gam-festival-enai-2026-encuentro-de-artes-escenicas-para-la-comu",
    "titulo": "Festival ENAI 2026: Encuentro de Artes Escénicas para la Comunidad Sorda",
    "subtitulo": "Encuentro de Artes Escénicas para la Comunidad Sorda",
@@ -610,7 +653,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-10",
+    "desde": "2026-12-11",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -661,7 +704,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-10",
+    "desde": "2026-12-11",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -687,49 +730,6 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad",
-   "titulo": "El prestamista Un actor. Tres sospechosos. Una sola verdad.",
-   "subtitulo": null,
-   "sinopsis": "Entras a la sala y el crimen ya ocurrió. Alguien mató al prestamista, y lo único que queda es una cita a declarar y un inspector que no piensa soltar a nadie. Frente a él pasan un panadero, un marqués y un financista. Cada uno con su voz, su miedo y su coartada. Roberto Farías asume el desafío de dar vida a estos tres personajes en un monólogo de alta intensidad, bajo la dirección de Álvaro Viguera. En escena no hay lugar para esconderse, sólo la palabra, el cuerpo y la verdad —o la mentira— de cada uno. Esta puesta en escena vuelve a un texto que Fernando Josseau escribió en los años cincuenta, que ganó el Premio Municipal de Santiago en 1956 y que ha recorrido más de 57 países. Sigue vigente porque no se conforma con preguntar quién es el culpable. Pregunta qué haríamos nosotros con la misma presión, la misma deuda y la misma mirada encima. Un clásico del teatro latinoamericano que se ",
-   "genero": "clasico",
-   "compania": null,
-   "director": "Álvaro Viguera",
-   "dramaturgo": "Fernando Josseau",
-   "elenco": [],
-   "duracion": 75,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro Mori Bellavista",
-    "comuna": "Providencia",
-    "direccion": "Constitución 183",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro Mori Bellavista",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-11",
-    "hasta": "2026-12-11",
-    "sinHorario": true
-   },
-   "horarioTexto": "21:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 16000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/ac2952317ce72a32024a82b5d72e400a.jpg",
-   "imagenLocal": "assets/img/mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad.jpg",
-   "huellaImagen": "95acb0ca1a930ca5a44136c84d858b4500e03914",
-   "entradas": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
-   "url": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
    }
   },
   {
@@ -767,7 +767,7 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "4 AL 12 DE DICIEMBRE · Vie y sáb | 20:00 H · Comprar entrada",
+   "horarioTexto": "4 AL 12 DE DICIEMBRE | ÚLTIMAS DOS FUNCIONES · Vie y sáb | 20:00 H · Comprar entrada",
    "precios": [],
    "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/SIEMPREENCUENTRA_paginaweb_1080X1140.jpg.png",
    "imagenLocal": "assets/img/ictus-siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura.png",
