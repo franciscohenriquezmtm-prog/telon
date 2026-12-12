@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T04:02:34.156Z",
+ "actualizado": "2026-12-12T03:53:22.405Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-11 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-12 → fetch failed"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 12,
+   "obras": 11,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "id": "lascondes",
    "nombre": "Teatro Municipal de Las Condes",
    "sitio": "https://www.tmlascondes.cl",
-   "obras": 3,
+   "obras": 4,
    "error": null
   },
   {
@@ -62,8 +62,8 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 4,
-   "error": null
+   "obras": 0,
+   "error": "dejó de entregar obras (antes traía 4)"
   },
   {
    "id": "zoco",
@@ -590,49 +590,6 @@
    }
   },
   {
-   "id": "mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad",
-   "titulo": "El prestamista Un actor. Tres sospechosos. Una sola verdad.",
-   "subtitulo": null,
-   "sinopsis": "Entras a la sala y el crimen ya ocurrió. Alguien mató al prestamista, y lo único que queda es una cita a declarar y un inspector que no piensa soltar a nadie. Frente a él pasan un panadero, un marqués y un financista. Cada uno con su voz, su miedo y su coartada. Roberto Farías asume el desafío de dar vida a estos tres personajes en un monólogo de alta intensidad, bajo la dirección de Álvaro Viguera. En escena no hay lugar para esconderse, sólo la palabra, el cuerpo y la verdad —o la mentira— de cada uno. Esta puesta en escena vuelve a un texto que Fernando Josseau escribió en los años cincuenta, que ganó el Premio Municipal de Santiago en 1956 y que ha recorrido más de 57 países. Sigue vigente porque no se conforma con preguntar quién es el culpable. Pregunta qué haríamos nosotros con la misma presión, la misma deuda y la misma mirada encima. Un clásico del teatro latinoamericano que se ",
-   "genero": "clasico",
-   "compania": null,
-   "director": "Álvaro Viguera",
-   "dramaturgo": "Fernando Josseau",
-   "elenco": [],
-   "duracion": 75,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro Mori Bellavista",
-    "comuna": "Providencia",
-    "direccion": "Constitución 183",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro Mori Bellavista",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-11",
-    "hasta": "2026-12-11",
-    "sinHorario": true
-   },
-   "horarioTexto": "21:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 16000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/ac2952317ce72a32024a82b5d72e400a.jpg",
-   "imagenLocal": "assets/img/mori-el-prestamista-un-actor-tres-sospechosos-una-sola-verdad.jpg",
-   "huellaImagen": "95acb0ca1a930ca5a44136c84d858b4500e03914",
-   "entradas": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
-   "url": "https://teatromori.cl/obra/Prestam1/el-prestamista-un-actor.-tres-sospechosos.-una-sola-verdad.",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
-   }
-  },
-  {
    "id": "gam-festival-enai-2026-encuentro-de-artes-escenicas-para-la-comu",
    "titulo": "Festival ENAI 2026: Encuentro de Artes Escénicas para la Comunidad Sorda",
    "subtitulo": "Encuentro de Artes Escénicas para la Comunidad Sorda",
@@ -653,7 +610,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-11",
+    "desde": "2026-12-12",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -704,7 +661,7 @@
     "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2026-12-11",
+    "desde": "2026-12-12",
     "hasta": "2026-12-13",
     "dias": [
      0,
@@ -730,54 +687,6 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "ictus-siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura",
-   "titulo": "SIEMPRE ENCUENTRA CASA NUEVA, UN MUEBLE ANTIGUO EN LA BASURA",
-   "subtitulo": null,
-   "sinopsis": "&#8220;Es una obra que no entrega respuestas, sino que deja una metafórica pregunta de futuro ¿cómo vamos a vivir?&#8221; — Felipe Zambrano",
-   "genero": "drama",
-   "compania": null,
-   "director": "Felipe Zambrano Miguieles",
-   "dramaturgo": "Felipe Zambrano Miguieles",
-   "elenco": [
-    "Consuelo Holzapfel",
-    "Nicolás Eyzaguirre"
-   ],
-   "duracion": 50,
-   "edad": 14,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-12",
-    "hasta": "2026-12-12",
-    "dias": [
-     5,
-     6
-    ],
-    "horas": {
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "4 AL 12 DE DICIEMBRE | ÚLTIMAS DOS FUNCIONES · Vie y sáb | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/SIEMPREENCUENTRA_paginaweb_1080X1140.jpg.png",
-   "imagenLocal": "assets/img/ictus-siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura.png",
-   "huellaImagen": "63570f2be8031d2f14d3b5cfec783181b814f54f",
-   "entradas": "https://ticketplus.cl/events/siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura-2026-12-03-20-00-00-0300",
-   "url": "https://teatroictus.cl/cartelera/siempre-encuentra-casa-nueva-un-mueble-antiguo-en-la-basura/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -919,49 +828,6 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
-   }
-  },
-  {
-   "id": "ictus-duo-pajarito-musica",
-   "titulo": "DÚO PAJARITO | MÚSICA",
-   "subtitulo": null,
-   "sinopsis": "Dúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano , con especial énfasis en la música criolla peruana, los boleros, las tonadas y otros repertorios de raíz popular. Su propuesta pone especial interés en los repertorios tradicionales y en las voces de sus compositoras y compositores, combinando el respeto por la tradición con una mirada contemporánea.",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 90,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-16",
-    "hasta": "2026-12-16",
-    "dias": [
-     3
-    ],
-    "horas": {
-     "3": "20:00"
-    }
-   },
-   "horarioTexto": "16 DE DICIEMBRE · Miércoles | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DUOPAJARITO_paginaweb_1080X1140_01.jpg",
-   "imagenLocal": "assets/img/ictus-duo-pajarito-musica.jpg",
-   "huellaImagen": "0d402948326b01de8a04cb7711a75bbe53494ba8",
-   "entradas": "https://ticketplus.cl/events/duo-pajarito",
-   "url": "https://teatroictus.cl/cartelera/duo-pajarito/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -1978,56 +1844,6 @@
    }
   },
   {
-   "id": "ictus-el-bosque",
-   "titulo": "EL BOSQUE",
-   "subtitulo": null,
-   "sinopsis": "Con dirección de Cristián Marambio y adaptación de Pablo Manzi , Teatro ICTUS y Rapaz Producciones presentan El Bosque , una pieza protagonizada por Mario Horton y Camila Hirane donde la naturaleza pierde su capacidad de refugio y devela las grietas de una relación salvaje. Nick y Ruth son una joven pareja que pasa el fin de semana en una cabaña familiar aislada en medio del bosque, junto a un lago. Lo que inicia como una escapada romántica idealizada, se degrada rápidamente en un enfrentamiento psicológico a medida que cae la noche.",
-   "genero": "infantil",
-   "compania": null,
-   "director": "Cristian Marambio",
-   "dramaturgo": "David Mamet",
-   "elenco": [
-    "Camila Hirane",
-    "Mario Horton"
-   ],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2027-01-13",
-    "hasta": "2027-01-13",
-    "dias": [
-     1,
-     2,
-     3
-    ],
-    "horas": {
-     "1": "20:00",
-     "2": "20:00",
-     "3": "20:00"
-    }
-   },
-   "horarioTexto": "11 AL 13 DE ENERO · Lunes a miércoles | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/08/ELBOSQUE_paginaweb_1080X1140.jpg",
-   "imagenLocal": "assets/img/ictus-el-bosque.jpg",
-   "huellaImagen": "63218894d5686880efa8646bc2d8e2e44c03111a",
-   "entradas": "https://teatroictus.cl/cartelera/el-bosque/",
-   "url": "https://teatroictus.cl/cartelera/el-bosque/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
    "id": "teatrouc-robot-ecos-neurodivergentes",
    "titulo": "ROBOT: ecos neurodivergentes",
    "subtitulo": null,
@@ -2844,63 +2660,6 @@
    }
   },
   {
-   "id": "ictus-una-lucha-contra-estreno",
-   "titulo": "UNA LUCHA CONTRA | ESTRENO",
-   "subtitulo": null,
-   "sinopsis": "Cinco historias sobre Chile en lugares y tiempos históricos distintos cruzan el relato de Una Lucha Contra. Desde una joven que baila y se pelea a botellazos en una disco, hasta el fin de los castigos en plazas públicas en el siglo XIX. Esta obra atraviesa la historia de nuestro país y se pregunta qué vínculo existe entre la violencia colectiva, la soledad y las ganas de sentir que aún existe algo común. A través del absurdo y el delirio, esta obra estrenada en el Royal Court de Londres, tendrá su primera versión en Chile a cargo de la histórica compañía teatral ICTUS.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Rodrigo Pérez",
-   "dramaturgo": "Pablo Manzi",
-   "elenco": [
-    "Paula Sharim",
-    "Nicolás Zárate",
-    "Emilia Noguera",
-    "Moisés Angulo",
-    "Jaime Leiva"
-   ],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2027-01-30",
-    "hasta": "2027-01-30",
-    "dias": [
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "2": "20:00",
-     "3": "20:00",
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "6 AL 30 DE ENERO · Martes a sábado | 20:00 H | Funciones 19 y 20 de enero las 21:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/resize_web_ictus.png",
-   "imagenLocal": "assets/img/ictus-una-lucha-contra-estreno.png",
-   "huellaImagen": "fa037b99e7b2377717b861cc07a672c51a459c1f",
-   "entradas": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
-   "url": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
    "id": "zoco-la-madriguera",
    "titulo": "LA MADRIGUERA",
    "subtitulo": null,
@@ -3384,6 +3143,60 @@
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
     "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "lascondes-charlie-y-la-fabrica-de-chocolate",
+   "titulo": "Charlie y la Fábrica de Chocolate",
+   "subtitulo": null,
+   "sinopsis": "¡Prepárate para vivir una aventura extraordinaria! Uno de los musicales familiares más exitosos y queridos del mundo llega por primera vez a Chile, de la mano de 3 Marías, al escenario del Teatro Municipal Las Condes. Basado en la inolvidable historia de Roald Dahl y en la película de 1971…",
+   "genero": "musical",
+   "compania": null,
+   "director": "Ezequiel Fernanz",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": 0,
+   "sala": {
+    "nombre": "Teatro Municipal de Las Condes",
+    "comuna": "Las Condes",
+    "direccion": "Av. Apoquindo 3300",
+    "metro": "—",
+    "mapa": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-27",
+    "hasta": "2027-06-13",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "12:00"
+    }
+   },
+   "horarioTexto": "13 funciones publicadas por el teatro",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://sertex.stonline.cl/tmlc/tmlcFrontOffice/Venta/Funciones?vprId=30818",
+   "url": "https://tmlascondes.cl/charlie-y-la-fabrica-de-chocolate/",
+   "fuente": {
+    "id": "lascondes",
+    "nombre": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
    }
   },
   {
