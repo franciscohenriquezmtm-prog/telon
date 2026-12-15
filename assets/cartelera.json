@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T02:17:50.999Z",
+ "actualizado": "2026-12-15T08:08:25.911Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-14 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-15 → fetch failed"
   },
   {
    "id": "mori",
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 13,
+   "obras": 14,
    "error": null
   },
   {
@@ -284,7 +284,7 @@
   },
   {
    "id": "puente-papel-de-agua",
-   "titulo": "PAPEL DE AGUA",
+   "titulo": "Papel de agua",
    "subtitulo": null,
    "sinopsis": "",
    "genero": "drama",
@@ -304,7 +304,7 @@
    },
    "temporada": {
     "desde": "2026-12-03",
-    "hasta": "2027-01-12",
+    "hasta": "2027-01-13",
     "dias": [
      0,
      1,
@@ -324,7 +324,7 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "14 funciones — 20:00 h",
+   "horarioTexto": "16 funciones — 20:00 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -432,55 +432,6 @@
    }
   },
   {
-   "id": "puente-muestra-egreso-ricardo-iii",
-   "titulo": "Muestra egreso Ricardo III",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-15",
-    "hasta": "2027-01-16",
-    "dias": [
-     2,
-     3,
-     5,
-     6
-    ],
-    "horas": {
-     "2": "20:00",
-     "3": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "4 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
    "id": "teatrouc-dog",
    "titulo": "DOG",
    "subtitulo": null,
@@ -568,6 +519,51 @@
     "id": "ictus",
     "nombre": "Teatro Ictus",
     "sitio": "https://teatroictus.cl"
+   }
+  },
+  {
+   "id": "puente-muestra-egreso-ricardo-iii",
+   "titulo": "Muestra egreso Ricardo III",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-16",
+    "hasta": "2027-01-16",
+    "dias": [
+     3,
+     6
+    ],
+    "horas": {
+     "3": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "2 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -868,8 +864,8 @@
    }
   },
   {
-   "id": "puente-muestra-egreso-toy-story",
-   "titulo": "Muestra egreso Toy Story",
+   "id": "puente-muestra-egreso-toy-story-academia-teatro-chile",
+   "titulo": "Muestra egreso Toy Story ACADEMIA TEATRO CHILE",
    "subtitulo": null,
    "sinopsis": "",
    "genero": "drama",
@@ -2532,6 +2528,54 @@
    "huellaImagen": "0a591549d56adb6757343a51a22d9902fd243c00",
    "entradas": "https://www.ticketmaster.cl/event/que-le-corten-la-cabeza-y-toxicas-teatro-nescafe-de-las-artes",
    "url": "https://www.teatro-nescafe-delasartes.cl/evento/toxicas-2027/",
+   "fuente": {
+    "id": "nescafe",
+    "nombre": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "nescafe-tengo-miedo-torero",
+   "titulo": "Tengo miedo torero",
+   "subtitulo": null,
+   "sinopsis": "Por gran éxito desde su reestreno en septiembre de 2026, TEATRO NESCAFÉ DE LAS ARTES, Compañía Chilean Business y La New House, presentarán el regreso de “Tengo miedo torero”, los días sábado 30 y domingo 31 de enero.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Claudia Pérez",
+   "dramaturgo": "Pedro Lemebel",
+   "elenco": [
+    "José Luis Aguilera Minaya",
+    "Mario Ocampo",
+    "Daniela Gala",
+    "Claudia Vergara",
+    "Otilio Castro",
+    "Claudia Pérez"
+   ],
+   "duracion": 10,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Nescafé de las Artes",
+    "comuna": "Providencia",
+    "direccion": "Manuel Montt 032",
+    "metro": "—",
+    "mapa": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-30",
+    "hasta": "2027-01-31",
+    "dias": [
+     0,
+     6
+    ]
+   },
+   "horarioTexto": "30 y 31 de enero - 20:00 horas",
+   "precios": [],
+   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2026/07/2026_09_02_tengo-miedo-torero_s.jpg",
+   "imagenLocal": "assets/img/nescafe-tengo-miedo-torero.jpg",
+   "huellaImagen": "47463055fd4fd87bec18f9a9df40a97431a7b139",
+   "entradas": "https://www.ticketmaster.cl/event/tengo-miedo-torero-teatro-nescafe-de-las-artes",
+   "url": "https://www.teatro-nescafe-delasartes.cl/evento/tengo-miedo-torero/",
    "fuente": {
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
