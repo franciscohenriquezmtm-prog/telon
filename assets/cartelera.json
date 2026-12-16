@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:57:02.687Z",
+ "actualizado": "2026-12-16T20:08:52.950Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-16 → fetch failed"
   },
   {
    "id": "mori",
@@ -62,8 +62,8 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 0,
-   "error": "dejó de entregar obras (antes traía 3)"
+   "obras": 3,
+   "error": null
   },
   {
    "id": "zoco",
@@ -390,10 +390,10 @@
    "id": "mori-soy-el-unico-que-no-me-conozco",
    "titulo": "Soy el único que no me conozco",
    "subtitulo": null,
-   "sinopsis": "¡Prepárate para reírte a carcajadas! Felipe Izquierdo regresa en su aclamada versión de stand up con su característico y desafiante humor. En esta nueva entrega, nos invita a cuestionar la realidad que nos rodea, planteando la sospecha de que todo podría ser parte de un gran complot.",
+   "sinopsis": "Felipe Izquierdo regresa con una hora de stand up que parte de la sospecha de que todo podría ser parte de un complot. Si todos parecen tener tan claro quién es Felipe Izquierdo, ¿por qué él sigue sin averiguarlo? Solo frente al público, el comediante ensaya una explicación para el desconcierto que le provoca la vida cotidiana y lleva esa sospecha cada vez más lejos.",
    "genero": "humor",
    "compania": null,
-   "director": null,
+   "director": "Felipe Izquierdo",
    "dramaturgo": null,
    "elenco": [
     "Felipe Izquierdo"
@@ -423,8 +423,8 @@
    "imagen": "https://teatromori.cl/mini/268x372xS/72d97ebbbbbd1d66c0967cbea23d79ef.jpg",
    "imagenLocal": "assets/img/mori-soy-el-unico-que-no-me-conozco.jpg",
    "huellaImagen": "2f96bd1e057b2256603a804008ef2b8c1bc40e6e",
-   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
-   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
+   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco-",
+   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco-",
    "fuente": {
     "id": "mori",
     "nombre": "Teatro Mori",
@@ -521,6 +521,49 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
+   }
+  },
+  {
+   "id": "ictus-duo-pajarito-musica",
+   "titulo": "DÚO PAJARITO | MÚSICA",
+   "subtitulo": null,
+   "sinopsis": "Dúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano , con especial énfasis en la música criolla peruana, los boleros, las tonadas y otros repertorios de raíz popular. Su propuesta pone especial interés en los repertorios tradicionales y en las voces de sus compositoras y compositores, combinando el respeto por la tradición con una mirada contemporánea.",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-16",
+    "hasta": "2026-12-16",
+    "dias": [
+     3
+    ],
+    "horas": {
+     "3": "20:00"
+    }
+   },
+   "horarioTexto": "16 DE DICIEMBRE · Miércoles | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DUOPAJARITO_paginaweb_1080X1140_01.jpg",
+   "imagenLocal": "assets/img/ictus-duo-pajarito-musica.jpg",
+   "huellaImagen": "0d402948326b01de8a04cb7711a75bbe53494ba8",
+   "entradas": "https://ticketplus.cl/events/duo-pajarito",
+   "url": "https://teatroictus.cl/cartelera/duo-pajarito/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -1920,6 +1963,56 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "ictus-el-bosque",
+   "titulo": "EL BOSQUE",
+   "subtitulo": null,
+   "sinopsis": "Con dirección de Cristián Marambio y adaptación de Pablo Manzi , Teatro ICTUS y Rapaz Producciones presentan El Bosque , una pieza protagonizada por Mario Horton y Camila Hirane donde la naturaleza pierde su capacidad de refugio y devela las grietas de una relación salvaje. Nick y Ruth son una joven pareja que pasa el fin de semana en una cabaña familiar aislada en medio del bosque, junto a un lago. Lo que inicia como una escapada romántica idealizada, se degrada rápidamente en un enfrentamiento psicológico a medida que cae la noche.",
+   "genero": "infantil",
+   "compania": null,
+   "director": "Cristian Marambio",
+   "dramaturgo": "David Mamet",
+   "elenco": [
+    "Camila Hirane",
+    "Mario Horton"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-13",
+    "hasta": "2027-01-13",
+    "dias": [
+     1,
+     2,
+     3
+    ],
+    "horas": {
+     "1": "20:00",
+     "2": "20:00",
+     "3": "20:00"
+    }
+   },
+   "horarioTexto": "11 AL 13 DE ENERO · Lunes a miércoles | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/08/ELBOSQUE_paginaweb_1080X1140.jpg",
+   "imagenLocal": "assets/img/ictus-el-bosque.jpg",
+   "huellaImagen": "63218894d5686880efa8646bc2d8e2e44c03111a",
+   "entradas": "https://teatroictus.cl/cartelera/el-bosque/",
+   "url": "https://teatroictus.cl/cartelera/el-bosque/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -3368,6 +3461,63 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "ictus-una-lucha-contra-estreno",
+   "titulo": "UNA LUCHA CONTRA | ESTRENO",
+   "subtitulo": null,
+   "sinopsis": "Cinco historias sobre Chile en lugares y tiempos históricos distintos cruzan el relato de Una Lucha Contra. Desde una joven que baila y se pelea a botellazos en una disco, hasta el fin de los castigos en plazas públicas en el siglo XIX. Esta obra atraviesa la historia de nuestro país y se pregunta qué vínculo existe entre la violencia colectiva, la soledad y las ganas de sentir que aún existe algo común. A través del absurdo y el delirio, esta obra estrenada en el Royal Court de Londres, tendrá su primera versión en Chile a cargo de la histórica compañía teatral ICTUS.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Rodrigo Pérez",
+   "dramaturgo": "Pablo Manzi",
+   "elenco": [
+    "Paula Sharim",
+    "Nicolás Zárate",
+    "Emilia Noguera",
+    "Moisés Angulo",
+    "Jaime Leiva"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-30",
+    "hasta": "2027-01-30",
+    "dias": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "2": "20:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "6 AL 30 DE ENERO · Martes a sábado | 20:00 H | Funciones 19 y 20 de enero a las 21:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/resize_web_ictus.png",
+   "imagenLocal": "assets/img/ictus-una-lucha-contra-estreno.png",
+   "huellaImagen": "fa037b99e7b2377717b861cc07a672c51a459c1f",
+   "entradas": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "url": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
