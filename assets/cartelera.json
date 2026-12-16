@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-15T08:08:25.911Z",
+ "actualizado": "2026-12-16T04:57:02.687Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
    "id": "gam",
    "nombre": "Centro GAM",
    "sitio": "https://www.gam.cl",
-   "obras": 16,
+   "obras": 89,
    "error": null
   },
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-15 → fetch failed"
+   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
   },
   {
    "id": "mori",
@@ -62,8 +62,8 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 3,
-   "error": null
+   "obras": 0,
+   "error": "dejó de entregar obras (antes traía 3)"
   },
   {
    "id": "zoco",
@@ -432,6 +432,51 @@
    }
   },
   {
+   "id": "puente-muestra-egreso-ricardo-iii",
+   "titulo": "Muestra egreso Ricardo III",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-15",
+    "hasta": "2027-01-15",
+    "dias": [
+     2,
+     5
+    ],
+    "horas": {
+     "2": "20:00",
+     "5": "20:00"
+    }
+   },
+   "horarioTexto": "2 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
+   }
+  },
+  {
    "id": "teatrouc-dog",
    "titulo": "DOG",
    "subtitulo": null,
@@ -476,94 +521,6 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
-   }
-  },
-  {
-   "id": "ictus-duo-pajarito-musica",
-   "titulo": "DÚO PAJARITO | MÚSICA",
-   "subtitulo": null,
-   "sinopsis": "Dúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano , con especial énfasis en la música criolla peruana, los boleros, las tonadas y otros repertorios de raíz popular. Su propuesta pone especial interés en los repertorios tradicionales y en las voces de sus compositoras y compositores, combinando el respeto por la tradición con una mirada contemporánea.",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 90,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-16",
-    "hasta": "2026-12-16",
-    "dias": [
-     3
-    ],
-    "horas": {
-     "3": "20:00"
-    }
-   },
-   "horarioTexto": "16 DE DICIEMBRE · Miércoles | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DUOPAJARITO_paginaweb_1080X1140_01.jpg",
-   "imagenLocal": "assets/img/ictus-duo-pajarito-musica.jpg",
-   "huellaImagen": "0d402948326b01de8a04cb7711a75bbe53494ba8",
-   "entradas": "https://ticketplus.cl/events/duo-pajarito",
-   "url": "https://teatroictus.cl/cartelera/duo-pajarito/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
-   "id": "puente-muestra-egreso-ricardo-iii",
-   "titulo": "Muestra egreso Ricardo III",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-16",
-    "hasta": "2027-01-16",
-    "dias": [
-     3,
-     6
-    ],
-    "horas": {
-     "3": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "2 funciones — 20:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
@@ -864,8 +821,8 @@
    }
   },
   {
-   "id": "puente-muestra-egreso-toy-story-academia-teatro-chile",
-   "titulo": "Muestra egreso Toy Story ACADEMIA TEATRO CHILE",
+   "id": "puente-muestra-egreso-toy-story",
+   "titulo": "Muestra egreso Toy Story",
    "subtitulo": null,
    "sinopsis": "",
    "genero": "drama",
@@ -1035,8 +992,51 @@
    },
    "horarioTexto": null,
    "precios": [],
-   "imagen": "https://gam.cl/media/images/la_clausura_del_amor.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-la-clausura-del-amor-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "4b2a3dff75cd14e886a11e9cbe6edac7a34014b2",
+   "entradas": null,
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-clausura-del-amor/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-clausura-del-amor-fitam-2027",
+   "titulo": "La clausura del amor: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Ganadora del Gran Premio Literatura Dramática del Centre National du Théâtre 2012, La clausura del amor es la devastadora crónica de una separación a través ...",
+   "genero": "drama",
+   "compania": "La clausura del amor",
+   "director": "Thierry Morin",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 120,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-03",
+    "hasta": "2027-01-03",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "4b2a3dff75cd14e886a11e9cbe6edac7a34014b2",
    "entradas": null,
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-clausura-del-amor/",
@@ -1091,8 +1091,64 @@
      "valor": 8000
     }
    ],
-   "imagen": "https://gam.cl/media/images/Gabriela_2.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-gabriela-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "4831890d9714e7da1a95e525bd6e4445fe7bfe9a",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/gabriela-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/gabriela/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-gabriela-fitam-2027",
+   "titulo": "GABRIELA: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "El director Dante Parra presenta GABRIELA, su ópera prima, una propuesta escénica que busca desmitificar la figura de Gabriela Mistral y explorar las distin...",
+   "genero": "musical",
+   "compania": "P&B Producciones",
+   "director": "Mauricio Espinoza",
+   "dramaturgo": "Dante Parra",
+   "elenco": [],
+   "duracion": 50,
+   "edad": 14,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-04",
+    "hasta": "2027-01-06",
+    "dias": [
+     1,
+     2,
+     3
+    ],
+    "horas": {
+     "1": "20:30",
+     "2": "20:30",
+     "3": "20:30"
+    }
+   },
+   "horarioTexto": "Lu, Ma y Mi — 20.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "4831890d9714e7da1a95e525bd6e4445fe7bfe9a",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/gabriela-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/gabriela/",
@@ -1103,9 +1159,9 @@
    }
   },
   {
-   "id": "gam-hermanas-fitam-2027",
-   "titulo": "Hermanas: FITAM 2027",
-   "subtitulo": "FITAM 2027",
+   "id": "gam-hermanas-festival-teatro-a-mil-2027",
+   "titulo": "Hermanas: Festival Teatro a Mil 2027",
+   "subtitulo": "Festival Teatro a Mil 2027",
    "sinopsis": "El destacado dramaturgo, escritor y coreógrafo francés Pascal Rambert llega con Hermanas, una obra que reúne a dos mujeres separadas por el rencor en un inte...",
    "genero": "drama",
    "compania": "Hermanas",
@@ -1145,8 +1201,62 @@
      "valor": 16000
     }
    ],
-   "imagen": "https://gam.cl/media/images/hermanas.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-hermanas-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "0e0d4ed99c6debf251dc82f0613c1dad5b8406b8",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/hermanas-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/hermanas/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-hermanas-festival-teatro-a-mil-2027",
+   "titulo": "Hermanas: Festival Teatro a Mil 2027",
+   "subtitulo": "Festival Teatro a Mil 2027",
+   "sinopsis": "El destacado dramaturgo, escritor y coreógrafo francés Pascal Rambert llega con Hermanas, una obra que reúne a dos mujeres separadas por el rencor en un inte...",
+   "genero": "drama",
+   "compania": "Hermanas",
+   "director": "Thierry Morin",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-04",
+    "hasta": "2027-01-05",
+    "dias": [
+     1,
+     2
+    ],
+    "horas": {
+     "1": "19:00",
+     "2": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 20000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 16000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "0e0d4ed99c6debf251dc82f0613c1dad5b8406b8",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/hermanas-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/hermanas/",
@@ -1199,8 +1309,62 @@
      "valor": 8000
     }
    ],
-   "imagen": "https://gam.cl/media/images/wunelfe_cred_Rodrigo_Diaz_11.2e16d0ba.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-wunelfe-lucero-del-amanecer-fitam-2027.jpg",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "8c96cc13b997f7f05c48106c38bc652adca297f8",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/wunelfe-lucero-del-amanecer-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/wunelfe-lucero-del-amanecer/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-wunelfe-lucero-del-amanecer-fitam-2027",
+   "titulo": "Wuñelfe: Lucero del amanecer: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Una creación coreográfica inspirada en la cosmogonía mapuche y los relatos sobre el origen del mundo. Dirigida por Ricardo Curaqueo Curiche, la obra propone ...",
+   "genero": "danza",
+   "compania": "Wuñelfe: Lucero del amanecer",
+   "director": "Ricardo Curaqueo Curiche",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 60,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-05",
+    "hasta": "2027-01-21",
+    "dias": [
+     2,
+     3
+    ],
+    "horas": {
+     "2": "18:30",
+     "3": "18:30"
+    }
+   },
+   "horarioTexto": "Ma y Mi — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "8c96cc13b997f7f05c48106c38bc652adca297f8",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/wunelfe-lucero-del-amanecer-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/wunelfe-lucero-del-amanecer/",
@@ -1356,8 +1520,69 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/Teatro_El_beso_de_Rock_Hudson_Sel.4ba54a57.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-el-beso-de-rock-hudson-fitam-2027.jpg",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "bdc2d6634c7193f9448baed956cc58dc53ca8b38",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/el-beso-de-rock-hudson-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/el-beso-de-rock-hudson-fitam2027/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-el-beso-de-rock-hudson-fitam-2027",
+   "titulo": "El beso de Rock Hudson: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Una obra se construye a partir de testimonios y archivos de personas viviendo con VIH y de sus círculos íntimos. Desde una mirada crítica y disidente, el esp...",
+   "genero": "documental",
+   "compania": "El beso de Rock Hudson",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [
+    "Lorenza Quezada",
+    "César Cisternas",
+    "Zirena Piña",
+    "Santiago Rodríguez"
+   ],
+   "duracion": 110,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-08",
+    "hasta": "2027-01-10",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Vi, Sá y Do— 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "bdc2d6634c7193f9448baed956cc58dc53ca8b38",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/el-beso-de-rock-hudson-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/el-beso-de-rock-hudson-fitam2027/",
@@ -1417,8 +1642,69 @@
      "valor": 14400
     }
    ],
-   "imagen": "https://gam.cl/media/images/hijo_madre_y_padre.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio-fitam-2.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "f958488a2050a9cb715341e87ab4fcc68f95b680",
+   "entradas": "http://ticketplus.cl/events/hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio-fitam-2",
+   "titulo": "Hijo, madre y padre se sientan en la mesa en silencio: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Dirigida por Aleksandar Švabić, la obra explora preguntas incómodas sobre la pertenencia: si una catástrofe les obligara a escoger a un solo hijo, ¿a quién s...",
+   "genero": "drama",
+   "compania": "Hijo, madre y padre se sientan en la mesa en silencio",
+   "director": "Aleksandar Švabić",
+   "dramaturgo": "Marin Lisjak",
+   "elenco": [
+    "Doris Šarić Kukuljica",
+    "Sreten Mokrović",
+    "Petra Svrtan",
+    "Luka Knez"
+   ],
+   "duracion": 90,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-08",
+    "hasta": "2027-01-10",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "17:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 14400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "f958488a2050a9cb715341e87ab4fcc68f95b680",
    "entradas": "http://ticketplus.cl/events/hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/hijo-madre-y-padre-se-sientan-en-la-mesa-en-silencio/",
@@ -1568,11 +1854,11 @@
      "valor": 6400
     }
    ],
-   "imagen": "https://gam.cl/media/images/sillas_musicales.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-sillas-musicales-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "eb4fba79d22e0c8a8df001ec2e5d6b0f829a75a8",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/sillas-musicales-FITAM2027",
-   "url": "https://gam.cl/es/que-hacer-en-gam/danza/sillas-musicales/",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/sillas-musicales/",
    "fuente": {
     "id": "gam",
     "nombre": "Centro GAM",
@@ -1580,53 +1866,60 @@
    }
   },
   {
-   "id": "ictus-el-bosque",
-   "titulo": "EL BOSQUE",
-   "subtitulo": null,
-   "sinopsis": "Con dirección de Cristián Marambio y adaptación de Pablo Manzi , Teatro ICTUS y Rapaz Producciones presentan El Bosque , una pieza protagonizada por Mario Horton y Camila Hirane donde la naturaleza pierde su capacidad de refugio y devela las grietas de una relación salvaje. Nick y Ruth son una joven pareja que pasa el fin de semana en una cabaña familiar aislada en medio del bosque, junto a un lago. Lo que inicia como una escapada romántica idealizada, se degrada rápidamente en un enfrentamiento psicológico a medida que cae la noche.",
-   "genero": "infantil",
-   "compania": null,
-   "director": "Cristian Marambio",
-   "dramaturgo": "David Mamet",
+   "id": "gam-sillas-musicales-fitam-2027",
+   "titulo": "Sillas musicales: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "El director Pepo Silva se une a la danza de Rodrigo Pérez y a la Compañía Generación del Ayer, galardonada con el Premio Círculo de Críticos de Arte de Chile...",
+   "genero": "danza",
+   "compania": "Sillas musicales",
+   "director": "José Urrea Silva (Pepo Silva )",
+   "dramaturgo": "Bruce Gibbons Fell",
    "elenco": [
-    "Camila Hirane",
-    "Mario Horton"
+    "Carmen Aros",
+    "Mabel Diana",
+    "Rodrigo Pérez",
+    "Sonia Uribe (con participación de la compañía Generación del Ayer)"
    ],
-   "duracion": null,
-   "edad": null,
+   "duracion": 50,
+   "edad": 10,
    "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
+    "nombre": "Centro GAM — Sala B1",
     "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
    },
    "temporada": {
-    "desde": "2027-01-13",
-    "hasta": "2027-01-13",
+    "desde": "2027-01-10",
+    "hasta": "2027-01-12",
     "dias": [
-     1,
-     2,
-     3
+     0
     ],
     "horas": {
-     "1": "20:00",
-     "2": "20:00",
-     "3": "20:00"
+     "0": "18:30"
     }
    },
-   "horarioTexto": "11 AL 13 DE ENERO · Lunes a miércoles | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/08/ELBOSQUE_paginaweb_1080X1140.jpg",
-   "imagenLocal": "assets/img/ictus-el-bosque.jpg",
-   "huellaImagen": "63218894d5686880efa8646bc2d8e2e44c03111a",
-   "entradas": "https://teatroictus.cl/cartelera/el-bosque/",
-   "url": "https://teatroictus.cl/cartelera/el-bosque/",
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 8000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "eb4fba79d22e0c8a8df001ec2e5d6b0f829a75a8",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/sillas-musicales-FITAM2027",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/sillas-musicales/",
    "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   },
   {
@@ -1721,8 +2014,64 @@
      "valor": 14400
     }
    ],
-   "imagen": "https://gam.cl/media/images/SIX.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-six-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "0f6ab6b01cfded988fb0706e336c2aa070cb08c6",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/six-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/six/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-six-fitam-2027",
+   "titulo": "SIX: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Jacob Jonas, el coreógrafo que ha trabajado con grandes artistas desde Kanye West a Rosalía, debuta en el país con SIX. Un programa que reúne dos de sus excl...",
+   "genero": "danza",
+   "compania": "SIX",
+   "director": "Emma Rosenzweig-Bock",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 65,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-14",
+    "hasta": "2027-01-16",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 14400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "0f6ab6b01cfded988fb0706e336c2aa070cb08c6",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/six-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/six/",
@@ -1833,8 +2182,60 @@
      "valor": 11200
     }
    ],
-   "imagen": "https://gam.cl/media/images/perdon.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-perdon-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d275072cabb2e85eb8095ade870fc5441195b2d9",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/perdon-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/perdon/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-perdon-fitam-2027",
+   "titulo": "Perdón: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Perdón es una obra del destacado dúo catalán Losinformalls que rompe con el status quo y la política de lo incorrecto. A través del humor y la provocación, e...",
+   "genero": "danza",
+   "compania": "Perdón",
+   "director": "Losinformalls",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 55,
+   "edad": 15,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-16",
+    "hasta": "2027-01-18",
+    "dias": [
+     6
+    ],
+    "horas": {
+     "6": "20:30"
+    }
+   },
+   "horarioTexto": "Sa — 20.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 14000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11200
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "d275072cabb2e85eb8095ade870fc5441195b2d9",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/perdon-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/perdon/",
@@ -1934,8 +2335,66 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/Carinomalo.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-carino-malo-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "e7b72a9678644b56d0e4d4443f6036d20a735edc",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/carino-malo-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/carino-malo/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-carino-malo-fitam-2027",
+   "titulo": "Cariño Malo: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Desde Perú llega un melodrama queer que cruza teatro, radioteatro y música criolla peruana para explorar los límites de lo obsceno: aquello que no debía most...",
+   "genero": "drama",
+   "compania": "Cariño Malo",
+   "director": "Alejandro Clavier",
+   "dramaturgo": "Alejandro Clavier",
+   "elenco": [
+    "Sebastián Stimman",
+    "Diego Salinas",
+    "Alejandro Clavier"
+   ],
+   "duracion": 75,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-18",
+    "hasta": "2027-01-19",
+    "dias": [
+     1,
+     2
+    ],
+    "horas": {
+     "1": "19:00",
+     "2": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "e7b72a9678644b56d0e4d4443f6036d20a735edc",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/carino-malo-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/carino-malo/",
@@ -1986,8 +2445,60 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/ojitos_de_cordero.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-ojitos-de-cordero-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "8a8f76f27db804106e9501534a40cb539c604de2",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/ojitos-de-cordero-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/ojitos-de-cordero/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-ojitos-de-cordero-fitam-2027",
+   "titulo": "Ojitos de cordero: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Fundación Teatro a Mil y la Comedia Nacional de Montevideo coproducen Ojitos de cordero, una obra dirigida por los destacados integrantes de la Compañía Bono...",
+   "genero": "comedia",
+   "compania": "Ojitos de cordero",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-19",
+    "hasta": "2027-01-21",
+    "dias": [
+     4
+    ],
+    "horas": {
+     "4": "18:30"
+    }
+   },
+   "horarioTexto": "Ju — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "8a8f76f27db804106e9501534a40cb539c604de2",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/ojitos-de-cordero-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/ojitos-de-cordero/",
@@ -2038,8 +2549,60 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/CabezaDeElefante_002_Johan_Karlss.3d41d99e.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-cabeza-de-elefante-fitam-2027.jpg",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/cabeza-de-elefante-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante-fitam2027/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-cabeza-de-elefante-fitam-2027",
+   "titulo": "Cabeza de elefante: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Un montaje de la compañía Silencio Blanco que narra la transformación de un hombre que pierde la memoria y su identidad hasta convertirse simbólicamente en u...",
+   "genero": "drama",
+   "compania": "Silencio Blanco",
+   "director": "Santiago Tobar",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 55,
+   "edad": 14,
+   "sala": {
+    "nombre": "Centro GAM — Sala N2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-20",
+    "hasta": "2027-03-28",
+    "dias": [
+     3
+    ],
+    "horas": {
+     "3": "20:30"
+    }
+   },
+   "horarioTexto": "Mi — 20.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/cabeza-de-elefante-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante-fitam2027/",
@@ -2096,8 +2659,66 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/Vania.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-vania-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a8c71e61d55a3ff06e59bbddcdfb0caa986f1ae4",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/vania-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/vania/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-vania-fitam-2027",
+   "titulo": "Vania: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Con elenco de Antofagasta y dirección del reconocido artista argentino Guillermo Cacace, la Fundación Teatro a Mil presenta su propia versión del clásico de ...",
+   "genero": "clasico",
+   "compania": "Vania",
+   "director": "Guillermo Cacace",
+   "dramaturgo": null,
+   "elenco": [
+    "Paola Lattus",
+    "Francisco Díaz",
+    "Raúl Rocco",
+    "Dolores Reina",
+    "Alejandro Pino"
+   ],
+   "duracion": 90,
+   "edad": 14,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-20",
+    "hasta": "2027-01-20",
+    "dias": [
+     3
+    ],
+    "horas": {
+     "3": "21:30"
+    }
+   },
+   "horarioTexto": "Mi — 17 y 21.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "a8c71e61d55a3ff06e59bbddcdfb0caa986f1ae4",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/vania-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/vania/",
@@ -2237,8 +2858,62 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/Fitam2.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-arde-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "c357211ec524b842d37ea17602d5826da972714c",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/arde-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/arde/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-arde-fitam-2027",
+   "titulo": "ARDE: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Desde Lima, llega la obra de danza contemporánea ARDE, una experiencia física y sensorial donde sus intérpretes conectan con diferentes estados emocionales c...",
+   "genero": "danza",
+   "compania": "ARDE",
+   "director": "Cori Cruz y Lucía Meléndez",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 60,
+   "edad": 18,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-22",
+    "hasta": "2027-01-23",
+    "dias": [
+     5,
+     6
+    ],
+    "horas": {
+     "5": "21:00",
+     "6": "21:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "c357211ec524b842d37ea17602d5826da972714c",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/arde-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/arde/",
@@ -2335,8 +3010,62 @@
      "valor": 9600
     }
    ],
-   "imagen": "https://gam.cl/media/images/The_killing_of_the_first_person.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-the-killing-of-the-first-person-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "3fba1a8428757c80bb1c247d6f3d5768c56b4283",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/the-killing-of-the-first-person-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/the-killing-of-the-first-person/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-the-killing-of-the-first-person-fitam-2027",
+   "titulo": "The killing of the first person: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "The Killing of the First Person, la obra más reciente del autor y director chileno Nicolás Lange, se presenta por primera vez en el país con un retrato de la...",
+   "genero": "drama",
+   "compania": "The killing of the first person",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 60,
+   "edad": 16,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-22",
+    "hasta": "2027-01-24",
+    "dias": [
+     5,
+     6
+    ],
+    "horas": {
+     "5": "17:30",
+     "6": "18:30"
+    }
+   },
+   "horarioTexto": "Vi — 17.30 h Sá — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 9600
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "3fba1a8428757c80bb1c247d6f3d5768c56b4283",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/the-killing-of-the-first-person-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/the-killing-of-the-first-person/",
@@ -2394,8 +3123,67 @@
      "valor": 8000
     }
    ],
-   "imagen": "https://gam.cl/media/images/Ser_o_no_ser.2e16d0ba.fill-1200x630.png",
-   "imagenLocal": "assets/img/gam-ser-o-no-ser-de-carton-fitam-2027.png",
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a8544b964ab4b5d9a2ebf3584c47343e5f611c47",
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/ser-o-no-ser-de-carton-FITAM2027",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/ser-o-no-ser-de-carton/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-ser-o-no-ser-de-carton-fitam-2027",
+   "titulo": "Ser o no ser… de Cartón: FITAM 2027",
+   "subtitulo": "FITAM 2027",
+   "sinopsis": "Una versión de Hamlet contada con marionetas, pero desde un lugar diferente. La obra plantea preguntas que van más allá de la tragedia de William Shakespeare...",
+   "genero": "clasico",
+   "compania": "Ser o no ser… de Cartón",
+   "director": "María José Salinas Pérez",
+   "dramaturgo": "Eliana Hernández",
+   "elenco": [
+    "Antonia Arriaza",
+    "Loretta Stanton",
+    "Ariel Osorio",
+    "Lucas Figueroa"
+   ],
+   "duracion": 70,
+   "edad": 12,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-23",
+    "hasta": "2027-01-24",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "18:30",
+     "6": "16:30"
+    }
+   },
+   "horarioTexto": "Sá — 16.30 y 19.30 h Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
    "huellaImagen": "a8544b964ab4b5d9a2ebf3584c47343e5f611c47",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/ser-o-no-ser-de-carton-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/ser-o-no-ser-de-carton/",
@@ -2583,63 +3371,6 @@
    }
   },
   {
-   "id": "ictus-una-lucha-contra-estreno",
-   "titulo": "UNA LUCHA CONTRA | ESTRENO",
-   "subtitulo": null,
-   "sinopsis": "Cinco historias sobre Chile en lugares y tiempos históricos distintos cruzan el relato de Una Lucha Contra. Desde una joven que baila y se pelea a botellazos en una disco, hasta el fin de los castigos en plazas públicas en el siglo XIX. Esta obra atraviesa la historia de nuestro país y se pregunta qué vínculo existe entre la violencia colectiva, la soledad y las ganas de sentir que aún existe algo común. A través del absurdo y el delirio, esta obra estrenada en el Royal Court de Londres, tendrá su primera versión en Chile a cargo de la histórica compañía teatral ICTUS.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Rodrigo Pérez",
-   "dramaturgo": "Pablo Manzi",
-   "elenco": [
-    "Paula Sharim",
-    "Nicolás Zárate",
-    "Emilia Noguera",
-    "Moisés Angulo",
-    "Jaime Leiva"
-   ],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2027-01-30",
-    "hasta": "2027-01-30",
-    "dias": [
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "2": "20:00",
-     "3": "20:00",
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "6 AL 30 DE ENERO · Martes a sábado | 20:00 H | Funciones 19 y 20 de enero las 21:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/resize_web_ictus.png",
-   "imagenLocal": "assets/img/ictus-una-lucha-contra-estreno.png",
-   "huellaImagen": "fa037b99e7b2377717b861cc07a672c51a459c1f",
-   "entradas": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
-   "url": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
-   }
-  },
-  {
    "id": "zoco-la-madriguera",
    "titulo": "LA MADRIGUERA",
    "subtitulo": null,
@@ -2670,7 +3401,7 @@
     "hasta": "2027-03-23",
     "sinHorario": true
    },
-   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años · TEMPORADA TEATRO 2027",
+   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2023/05/Captura-de-Pantalla-2023-05-02-a-las-11.36.51-1024x573.png",
    "imagenLocal": "assets/img/zoco-la-madriguera.png",
@@ -2834,6 +3565,108 @@
    }
   },
   {
+   "id": "gam-ayudandole-a-sentir",
+   "titulo": "Ayudándole a sentir",
+   "subtitulo": "Coproducción GAM",
+   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra dirigida a...",
+   "genero": "drama",
+   "compania": "Ayudándole a sentir",
+   "director": "Juan Pablo Peragallo",
+   "dramaturgo": "Manuela Infante",
+   "elenco": [
+    "Cristián Carvajal",
+    "Julio Ojeda",
+    "María José Siebald",
+    "Natalia Valladares",
+    "N icolás Poblete"
+   ],
+   "duracion": null,
+   "edad": 0,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     4,
+     5
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30"
+    }
+   },
+   "horarioTexto": "Ju y Vi — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "444685437a5f33974b3254e8727a17d3dc19a037",
+   "entradas": "https://gam.ticketplus.cl/events/ayudandole-a-sentir?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/ayud%C3%A1ndole-a-sentir/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-ayudandole-a-sentir",
+   "titulo": "Ayudándole a sentir",
+   "subtitulo": "Coproducción GAM",
+   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra dirigida a...",
+   "genero": "drama",
+   "compania": "Ayudándole a sentir",
+   "director": "Juan Pablo Peragallo",
+   "dramaturgo": "Manuela Infante",
+   "elenco": [
+    "Cristián Carvajal",
+    "Julio Ojeda",
+    "María José Siebald",
+    "Natalia Valladares",
+    "N icolás Poblete"
+   ],
+   "duracion": null,
+   "edad": 0,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     4,
+     5
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30"
+    }
+   },
+   "horarioTexto": "Ju y Vi — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "444685437a5f33974b3254e8727a17d3dc19a037",
+   "entradas": "https://gam.ticketplus.cl/events/ayudandole-a-sentir?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/ayud%C3%A1ndole-a-sentir/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "zoco-becky-shaw",
    "titulo": "BECKY SHAW",
    "subtitulo": null,
@@ -2875,7 +3708,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "18 de marzo al 3 de mayo · jueves a sábado 19:30 hrs, domingo 18:00 hrs · TEMPORADA TEATRO 2027",
+   "horarioTexto": "18 de marzo al 3 de mayo · jueves a sábado 19:30 hrs, domingo 18:00 hrs · MENORES DE 30 AÑOS",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2026/01/afiche_BS.png",
    "imagenLocal": "assets/img/zoco-becky-shaw.png",
@@ -2886,6 +3719,552 @@
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
     "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "gam-cabeza-de-elefante",
+   "titulo": "Cabeza de elefante",
+   "subtitulo": "Coproducción Internacional",
+   "sinopsis": "Un montaje de la compañía Silencio Blanco que narra la transformación de un hombre que pierde la memoria y su identidad hasta convertirse simbólicamente en u...",
+   "genero": "drama",
+   "compania": "Silencio Blanco",
+   "director": "Santiago Tobar",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 50,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "2": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
+   "entradas": "https://gam.ticketplus.cl/events/cabeza-de-elefante-27?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-cabeza-de-elefante",
+   "titulo": "Cabeza de elefante",
+   "subtitulo": "Coproducción Internacional",
+   "sinopsis": "Un montaje de la compañía Silencio Blanco que narra la transformación de un hombre que pierde la memoria y su identidad hasta convertirse simbólicamente en u...",
+   "genero": "drama",
+   "compania": "Silencio Blanco",
+   "director": "Santiago Tobar",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 50,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "2": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
+   "entradas": "https://gam.ticketplus.cl/events/cabeza-de-elefante-27?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-exhumar",
+   "titulo": "Exhumar",
+   "subtitulo": null,
+   "sinopsis": "Una excavación coreográfica que explora la memoria y el acto de desenterrar. Seis intérpretes invitan al público a ser testigo sensible de un viaje de recono...",
+   "genero": "danza",
+   "compania": "Colectivo Núcleo Creativo",
+   "director": "Daniella Santibáñez",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "2": "18:00",
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "cef69d867a53d16e672bf183915990f7111394c1",
+   "entradas": "https://gam.ticketplus.cl/events/exumar?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/exhumar/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-exhumar",
+   "titulo": "Exhumar",
+   "subtitulo": null,
+   "sinopsis": "Una excavación coreográfica que explora la memoria y el acto de desenterrar. Seis intérpretes invitan al público a ser testigo sensible de un viaje de recono...",
+   "genero": "danza",
+   "compania": "Colectivo Núcleo Creativo",
+   "director": "Daniella Santibáñez",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-18",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     2,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "2": "18:00",
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "cef69d867a53d16e672bf183915990f7111394c1",
+   "entradas": "https://gam.ticketplus.cl/events/exumar?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/exhumar/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-historia-de-una-gaviota-y-del-gato-que-le-enseno-a-volar",
+   "titulo": "Historia de una gaviota y del gato que le enseñó a volar",
+   "subtitulo": null,
+   "sinopsis": "Esta hermosa aventura de Luis Sepúlveda llega de la mano de Teatro del Canto en una versión teatralizada llena de música, humor y poesía, que celebra la amis...",
+   "genero": "comedia",
+   "compania": "Teatro Del Canto",
+   "director": "María Izquierdo y Elvira López Alfonso",
+   "dramaturgo": "Versión libre de María Izquierdo de la novela de Luis Sepúlveda",
+   "elenco": [
+    "María Izquierdo",
+    "Elvira López Alfonso"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-27",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 16.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "eaf608b3c53cf303d7537a912495296716b5901b",
+   "entradas": "https://gam.ticketplus.cl/events/historia-de-una-gaviota-y-del-gato-que-le-enseno-a-volar-27?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/historia-de-una-gaviota/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-historia-de-una-gaviota-y-del-gato-que-le-enseno-a-volar",
+   "titulo": "Historia de una gaviota y del gato que le enseñó a volar",
+   "subtitulo": null,
+   "sinopsis": "Esta hermosa aventura de Luis Sepúlveda llega de la mano de Teatro del Canto en una versión teatralizada llena de música, humor y poesía, que celebra la amis...",
+   "genero": "comedia",
+   "compania": "Teatro Del Canto",
+   "director": "María Izquierdo y Elvira López Alfonso",
+   "dramaturgo": "Versión libre de María Izquierdo de la novela de Luis Sepúlveda",
+   "elenco": [
+    "María Izquierdo",
+    "Elvira López Alfonso"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-27",
+    "hasta": "2027-03-28",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 16.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "eaf608b3c53cf303d7537a912495296716b5901b",
+   "entradas": "https://gam.ticketplus.cl/events/historia-de-una-gaviota-y-del-gato-que-le-enseno-a-volar-27?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/historia-de-una-gaviota/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-back-home",
+   "titulo": "Back Home",
+   "subtitulo": null,
+   "sinopsis": "Una reflexión sobre el viaje humano de transformación, que explora el vínculo entre identidad, memoria, naturaleza y pertenencia. A través de un lenguaje cor...",
+   "genero": "danza",
+   "compania": "Human Roots Dance Project",
+   "director": "Karlee Marie Vadalabene-Donley y Gonzalo López Soto",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-01",
+    "hasta": "2027-04-10",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "28ccc63bfecf79a8bef110b80c5e5f9fe98d409c",
+   "entradas": "https://gam.ticketplus.cl/events/back-home-27?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/back-home/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-back-home",
+   "titulo": "Back Home",
+   "subtitulo": null,
+   "sinopsis": "Una reflexión sobre el viaje humano de transformación, que explora el vínculo entre identidad, memoria, naturaleza y pertenencia. A través de un lenguaje cor...",
+   "genero": "danza",
+   "compania": "Human Roots Dance Project",
+   "director": "Karlee Marie Vadalabene-Donley y Gonzalo López Soto",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-01",
+    "hasta": "2027-04-10",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "28ccc63bfecf79a8bef110b80c5e5f9fe98d409c",
+   "entradas": "https://gam.ticketplus.cl/events/back-home-27?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/back-home/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-infinita-paisajes-de-gabriela",
+   "titulo": "INFINITA, paisajes de Gabriela",
+   "subtitulo": "Coproducción GAM, La Llave Maestra y Centro Cultural de España",
+   "sinopsis": "La compañía La llave Maestra invita a un viaje onírico por la vida, los recuerdos y la obra de Gabriela Mistral a través del teatro de objetos, el ilusionism...",
+   "genero": "drama",
+   "compania": "INFINITA, paisajes de Gabriela",
+   "director": "Edurne Rankin y Álvaro Morales",
+   "dramaturgo": "Edurne Rankin y Álvaro Morales",
+   "elenco": [
+    "Edurne Rankin",
+    "Marcela Burgos",
+    "Magdalena Lecaros",
+    "Juan Pablo Neira",
+    "Jose Sáenz de Urtury"
+   ],
+   "duracion": 60,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-02",
+    "hasta": "2027-04-18",
+    "dias": [
+     5
+    ],
+    "horas": {
+     "5": "19:30"
+    }
+   },
+   "horarioTexto": "Vi — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "fc8c54ea7e537ca02fdb392c84cc1205f912cb35",
+   "entradas": "https://gam.ticketplus.cl/events/infinita-paisajes-de-gabriela-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/infinita-paisajes-de-gabriela/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-infinita-paisajes-de-gabriela",
+   "titulo": "INFINITA, paisajes de Gabriela",
+   "subtitulo": "Coproducción GAM, La Llave Maestra y Centro Cultural de España",
+   "sinopsis": "La compañía La llave Maestra invita a un viaje onírico por la vida, los recuerdos y la obra de Gabriela Mistral a través del teatro de objetos, el ilusionism...",
+   "genero": "drama",
+   "compania": "INFINITA, paisajes de Gabriela",
+   "director": "Edurne Rankin y Álvaro Morales",
+   "dramaturgo": "Edurne Rankin y Álvaro Morales",
+   "elenco": [
+    "Edurne Rankin",
+    "Marcela Burgos",
+    "Magdalena Lecaros",
+    "Juan Pablo Neira",
+    "Jose Sáenz de Urtury"
+   ],
+   "duracion": 60,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-02",
+    "hasta": "2027-04-18",
+    "dias": [
+     5
+    ],
+    "horas": {
+     "5": "19:30"
+    }
+   },
+   "horarioTexto": "Vi — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "fc8c54ea7e537ca02fdb392c84cc1205f912cb35",
+   "entradas": "https://gam.ticketplus.cl/events/infinita-paisajes-de-gabriela-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/infinita-paisajes-de-gabriela/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   },
   {
@@ -2981,6 +4360,580 @@
    }
   },
   {
+   "id": "gam-aprendan-del-fuego",
+   "titulo": "Aprendan del fuego",
+   "subtitulo": null,
+   "sinopsis": "A partir de archivos inéditos, esta obra sigue el rastro de Carlos Lehman, funcionario de la FACh que, haciéndose pasar por artista, se infiltró en círculos ...",
+   "genero": "drama",
+   "compania": "Aprendan del fuego",
+   "director": "Ítalo Gallardo",
+   "dramaturgo": "Tomás Henríquez",
+   "elenco": [],
+   "duracion": 75,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-09",
+    "hasta": "2027-04-18",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "Entrada liberada",
+     "valor": 0
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7e09942284bad36ad9faf4be6e65a99a309b7758",
+   "entradas": null,
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/aprendan-del-fuego/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-aprendan-del-fuego",
+   "titulo": "Aprendan del fuego",
+   "subtitulo": null,
+   "sinopsis": "A partir de archivos inéditos, esta obra sigue el rastro de Carlos Lehman, funcionario de la FACh que, haciéndose pasar por artista, se infiltró en círculos ...",
+   "genero": "drama",
+   "compania": "Aprendan del fuego",
+   "director": "Ítalo Gallardo",
+   "dramaturgo": "Tomás Henríquez",
+   "elenco": [],
+   "duracion": 75,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-09",
+    "hasta": "2027-04-18",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "Entrada liberada",
+     "valor": 0
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7e09942284bad36ad9faf4be6e65a99a309b7758",
+   "entradas": null,
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/aprendan-del-fuego/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-guaguitas",
+   "titulo": "Guagüitas",
+   "subtitulo": null,
+   "sinopsis": "Un espectáculo para la primera infancia, de 0 a 5 años, inspirado en el ciclo vital y los estados del agua: la del mar, la de los ríos y la de los charcos. C...",
+   "genero": "infantil",
+   "compania": "Guagüitas",
+   "director": "Ángel Sánchez y Ana Gallego (Teloncillo Teatro, España)",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-17",
+    "hasta": "2027-04-18",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "16:30",
+     "6": "16:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12 y 16.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "32791a60b20b5756cd34c5a459a98002af4ee7ae",
+   "entradas": "https://gam.ticketplus.cl/events/guaguitas?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/guaguitas/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-guaguitas",
+   "titulo": "Guagüitas",
+   "subtitulo": null,
+   "sinopsis": "Un espectáculo para la primera infancia, de 0 a 5 años, inspirado en el ciclo vital y los estados del agua: la del mar, la de los ríos y la de los charcos. C...",
+   "genero": "infantil",
+   "compania": "Guagüitas",
+   "director": "Ángel Sánchez y Ana Gallego (Teloncillo Teatro, España)",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-17",
+    "hasta": "2027-04-18",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "16:30",
+     "6": "16:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12 y 16.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "32791a60b20b5756cd34c5a459a98002af4ee7ae",
+   "entradas": "https://gam.ticketplus.cl/events/guaguitas?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/guaguitas/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-conquista",
+   "titulo": "La conquista",
+   "subtitulo": null,
+   "sinopsis": "Una aerolínea encarga a Jesús, publicista boricua, y a Javiera, ejecutiva chilena, evaluar una ruta directa entre Chile y Puerto Rico. Lo que parte como un e...",
+   "genero": "drama",
+   "compania": "La conquista",
+   "director": "Los Contadores Auditores y Mike Philippe Oliveros",
+   "dramaturgo": "Los Contadores Auditores y Mike Philippe Oliveros",
+   "elenco": [
+    "Carla Casali",
+    "Luis Gonzaga",
+    "Guilherme Sepúlveda",
+    "Lourdes Quiñones"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-22",
+    "hasta": "2027-05-02",
+    "dias": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "3": "19:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h Mi 28 Abr — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "8a79707b4cbbbee6db9e19301918e3bc1369f341",
+   "entradas": null,
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-conquista/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-conquista",
+   "titulo": "La conquista",
+   "subtitulo": null,
+   "sinopsis": "Una aerolínea encarga a Jesús, publicista boricua, y a Javiera, ejecutiva chilena, evaluar una ruta directa entre Chile y Puerto Rico. Lo que parte como un e...",
+   "genero": "drama",
+   "compania": "La conquista",
+   "director": "Los Contadores Auditores y Mike Philippe Oliveros",
+   "dramaturgo": "Los Contadores Auditores y Mike Philippe Oliveros",
+   "elenco": [
+    "Carla Casali",
+    "Luis Gonzaga",
+    "Guilherme Sepúlveda",
+    "Lourdes Quiñones"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-22",
+    "hasta": "2027-05-02",
+    "dias": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "3": "19:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h Mi 28 Abr — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "8a79707b4cbbbee6db9e19301918e3bc1369f341",
+   "entradas": null,
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-conquista/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-cyclo",
+   "titulo": "Cyclo",
+   "subtitulo": null,
+   "sinopsis": "Un ritual festivo latinoamericano que agradece los ciclos de la vida: la siembra, la cosecha, las estaciones, el nacimiento y la muerte. Con danzas y música ...",
+   "genero": "drama",
+   "compania": "Aranwa",
+   "director": "Layla Raña",
+   "dramaturgo": "Layla Raña",
+   "elenco": [
+    "Ema Pinto",
+    "Eduardo Baeza",
+    "Cherie Sanhueza",
+    "Álvaro Pizarro",
+    "José Castro Monreal",
+    "Ignacio Andrade",
+    "Emilio Mancilla"
+   ],
+   "duracion": 40,
+   "edad": 6,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-24",
+    "hasta": "2027-05-02",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "16:00",
+     "6": "16:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "eebe4636db37b9e0ede71c3cd6a2a4869f637910",
+   "entradas": "https://gam.ticketplus.cl/events/cyclo-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/cyclo-2023/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-cyclo",
+   "titulo": "Cyclo",
+   "subtitulo": null,
+   "sinopsis": "Un ritual festivo latinoamericano que agradece los ciclos de la vida: la siembra, la cosecha, las estaciones, el nacimiento y la muerte. Con danzas y música ...",
+   "genero": "drama",
+   "compania": "Aranwa",
+   "director": "Layla Raña",
+   "dramaturgo": "Layla Raña",
+   "elenco": [
+    "Ema Pinto",
+    "Eduardo Baeza",
+    "Cherie Sanhueza",
+    "Álvaro Pizarro",
+    "José Castro Monreal",
+    "Ignacio Andrade",
+    "Emilio Mancilla"
+   ],
+   "duracion": 40,
+   "edad": 6,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-24",
+    "hasta": "2027-05-02",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "16:00",
+     "6": "16:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "eebe4636db37b9e0ede71c3cd6a2a4869f637910",
+   "entradas": "https://gam.ticketplus.cl/events/cyclo-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/cyclo-2023/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-despertar-de-tierra",
+   "titulo": "Despertar de tierra",
+   "subtitulo": null,
+   "sinopsis": "Una obra que pone en valor la historia, cultura y tradición oral de la zona central de Chile, con lenguajes de teatro físico, máscaras y música en vivo. Tres...",
+   "genero": "drama",
+   "compania": "Cuervos de Pantano",
+   "director": "Andrés Saavedra Castro",
+   "dramaturgo": "Andrés Saavedra Castro",
+   "elenco": [
+    "Mauricio Fuentes Lara",
+    "Sebastián Pozo Artigue",
+    "Andrés Saavedra Castro"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-29",
+    "hasta": "2027-05-09",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "4889707cd5c2acdb8a48a1a0f2298ad5e020c5c9",
+   "entradas": "https://gam.ticketplus.cl/events/despertar-de-tierra-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/despertar-de-tierra/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-despertar-de-tierra",
+   "titulo": "Despertar de tierra",
+   "subtitulo": null,
+   "sinopsis": "Una obra que pone en valor la historia, cultura y tradición oral de la zona central de Chile, con lenguajes de teatro físico, máscaras y música en vivo. Tres...",
+   "genero": "drama",
+   "compania": "Cuervos de Pantano",
+   "director": "Andrés Saavedra Castro",
+   "dramaturgo": "Andrés Saavedra Castro",
+   "elenco": [
+    "Mauricio Fuentes Lara",
+    "Sebastián Pozo Artigue",
+    "Andrés Saavedra Castro"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-29",
+    "hasta": "2027-05-09",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "4889707cd5c2acdb8a48a1a0f2298ad5e020c5c9",
+   "entradas": "https://gam.ticketplus.cl/events/despertar-de-tierra-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/despertar-de-tierra/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "nescafe-ballet-de-kiev-el-lago-de-los-cisnes",
    "titulo": "Ballet de Kiev: El Lago de los Cisnes",
    "subtitulo": null,
@@ -3022,6 +4975,246 @@
    }
   },
   {
+   "id": "gam-the-blue-room",
+   "titulo": "The Blue Room",
+   "subtitulo": null,
+   "sinopsis": "Diez parejas se enlazan en una cadena de encuentros sexuales que atraviesa distintos estratos sociales. Gabriel Urzúa y Lux Pascal interpretan personajes que...",
+   "genero": "drama",
+   "compania": "The Blue Room",
+   "director": "Andreina Olivari",
+   "dramaturgo": "David Hare",
+   "elenco": [
+    "Gabriel Urzúa",
+    "Lux Pascal"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-06",
+    "hasta": "2027-05-23",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 10500
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "255b3a0adddb121f9b0aac478e09457a5d4a9cd7",
+   "entradas": "https://gam.ticketplus.cl/events/the-blue-room?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/the-blue-room/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-the-blue-room",
+   "titulo": "The Blue Room",
+   "subtitulo": null,
+   "sinopsis": "Diez parejas se enlazan en una cadena de encuentros sexuales que atraviesa distintos estratos sociales. Gabriel Urzúa y Lux Pascal interpretan personajes que...",
+   "genero": "drama",
+   "compania": "The Blue Room",
+   "director": "Andreina Olivari",
+   "dramaturgo": "David Hare",
+   "elenco": [
+    "Gabriel Urzúa",
+    "Lux Pascal"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-06",
+    "hasta": "2027-05-23",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 10500
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "255b3a0adddb121f9b0aac478e09457a5d4a9cd7",
+   "entradas": "https://gam.ticketplus.cl/events/the-blue-room?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/the-blue-room/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-zona-de-transito",
+   "titulo": "Zona de tránsito",
+   "subtitulo": null,
+   "sinopsis": "Tras la muerte de un niño que cae desde un piso dieciséis, los vecinos de un edificio contratan a una administradora externa que entra en conflicto con el co...",
+   "genero": "drama",
+   "compania": "Teatro Hierba Mala",
+   "director": "Javiera Mendoza",
+   "dramaturgo": "Javiera Mendoza",
+   "elenco": [
+    "Carlos Donoso",
+    "Tamara Acosta"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-08",
+    "hasta": "2027-05-23",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7df1db30e2585d85b23f6eec73cac41c39fa965f",
+   "entradas": "https://gam.ticketplus.cl/events/zona-de-transito-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/zona-de-transito/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-zona-de-transito",
+   "titulo": "Zona de tránsito",
+   "subtitulo": null,
+   "sinopsis": "Tras la muerte de un niño que cae desde un piso dieciséis, los vecinos de un edificio contratan a una administradora externa que entra en conflicto con el co...",
+   "genero": "drama",
+   "compania": "Teatro Hierba Mala",
+   "director": "Javiera Mendoza",
+   "dramaturgo": "Javiera Mendoza",
+   "elenco": [
+    "Carlos Donoso",
+    "Tamara Acosta"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-08",
+    "hasta": "2027-05-23",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7df1db30e2585d85b23f6eec73cac41c39fa965f",
+   "entradas": "https://gam.ticketplus.cl/events/zona-de-transito-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/zona-de-transito/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "zoco-el-quinto-paso",
    "titulo": "EL QUINTO PASO",
    "subtitulo": null,
@@ -3060,7 +5253,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs · TEMPORADA TEATRO 2027",
+   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs · MENORES DE 30 AÑOS",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2025/12/AficheFinal_ElQuintoPaso_adaptado-scaled.jpg",
    "imagenLocal": "assets/img/zoco-el-quinto-paso.jpg",
@@ -3126,6 +5319,96 @@
    }
   },
   {
+   "id": "gam-el-nino-de-los-fosiles",
+   "titulo": "El niño de los fósiles",
+   "subtitulo": "Coproducción GAM, Teatro Marote y Fundación Teatro a Mil",
+   "sinopsis": "El aplaudido montaje de la compañía Teatro Marote regresa para narrar las aventuras de Gabriel, un niño especial y curioso, a través del teatro de objetos, m...",
+   "genero": "drama",
+   "compania": "El niño de los fósiles",
+   "director": "Scarlett Carrasco",
+   "dramaturgo": "Scarlett Carrasco",
+   "elenco": [],
+   "duracion": 45,
+   "edad": 0,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-22",
+    "hasta": "2027-05-30",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 16.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7fbe002156e497720c6140c1ad734e844581b267",
+   "entradas": "https://gam.ticketplus.cl/events/el-nino-de-los-fosiles-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/el-nino-de-los-fosiles/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-el-nino-de-los-fosiles",
+   "titulo": "El niño de los fósiles",
+   "subtitulo": "Coproducción GAM, Teatro Marote y Fundación Teatro a Mil",
+   "sinopsis": "El aplaudido montaje de la compañía Teatro Marote regresa para narrar las aventuras de Gabriel, un niño especial y curioso, a través del teatro de objetos, m...",
+   "genero": "drama",
+   "compania": "El niño de los fósiles",
+   "director": "Scarlett Carrasco",
+   "dramaturgo": "Scarlett Carrasco",
+   "elenco": [],
+   "duracion": 45,
+   "edad": 0,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-22",
+    "hasta": "2027-05-30",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 16.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "7fbe002156e497720c6140c1ad734e844581b267",
+   "entradas": "https://gam.ticketplus.cl/events/el-nino-de-los-fosiles-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/el-nino-de-los-fosiles/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "lascondes-charlie-y-la-fabrica-de-chocolate",
    "titulo": "Charlie y la Fábrica de Chocolate",
    "subtitulo": null,
@@ -3177,6 +5460,788 @@
     "id": "lascondes",
     "nombre": "Teatro Municipal de Las Condes",
     "sitio": "https://www.tmlascondes.cl"
+   }
+  },
+  {
+   "id": "gam-la-revolucion-de-las-viejas",
+   "titulo": "La revolución de las viejas",
+   "subtitulo": null,
+   "sinopsis": "Nacida del podcast de Patricia Rivadeneira y Coca Guazzini, la obra protagonizada por ambas actrices aborda la vejez con humor, lucidez e irreverencia. Entre...",
+   "genero": "comedia",
+   "compania": "La revolución de las viejas",
+   "director": "Manuel Morgado",
+   "dramaturgo": "Carla Zuñiga",
+   "elenco": [
+    "Patricia Rivadeneira",
+    "Coca Guazzini"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-28",
+    "hasta": "2027-06-13",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 10500
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "11810c74d7fb9f027a6889340b4d7a8c1312913f",
+   "entradas": "https://gam.ticketplus.cl/events/la-revolucion-de-las-viejas?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-revolucion-de-las-viejas/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-revolucion-de-las-viejas",
+   "titulo": "La revolución de las viejas",
+   "subtitulo": null,
+   "sinopsis": "Nacida del podcast de Patricia Rivadeneira y Coca Guazzini, la obra protagonizada por ambas actrices aborda la vejez con humor, lucidez e irreverencia. Entre...",
+   "genero": "comedia",
+   "compania": "La revolución de las viejas",
+   "director": "Manuel Morgado",
+   "dramaturgo": "Carla Zuñiga",
+   "elenco": [
+    "Patricia Rivadeneira",
+    "Coca Guazzini"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-28",
+    "hasta": "2027-06-13",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 10500
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "11810c74d7fb9f027a6889340b4d7a8c1312913f",
+   "entradas": "https://gam.ticketplus.cl/events/la-revolucion-de-las-viejas?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-revolucion-de-las-viejas/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-obcecacion",
+   "titulo": "Obcecación",
+   "subtitulo": null,
+   "sinopsis": "En el secreto del campo, dos hombres conviven ocultando su amor, hasta que las voces del pueblo los cercan y la hermana de uno de ellos intenta restaurar un ...",
+   "genero": "drama",
+   "compania": "Teatro Niebla",
+   "director": "Marco Espinoza",
+   "dramaturgo": "Daniel Acuña",
+   "elenco": [
+    "Francisca Navarrete",
+    "Rodrigo Calderón",
+    "Jonnathan Tiznado",
+    "Víctor Montero (voz en off)"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-28",
+    "hasta": "2027-06-06",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "3859cdef5c9525e9235fa897d01d16bc2e5a3a4e",
+   "entradas": "https://gam.ticketplus.cl/events/obcecacion-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/obcecacion/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-obcecacion",
+   "titulo": "Obcecación",
+   "subtitulo": null,
+   "sinopsis": "En el secreto del campo, dos hombres conviven ocultando su amor, hasta que las voces del pueblo los cercan y la hermana de uno de ellos intenta restaurar un ...",
+   "genero": "drama",
+   "compania": "Teatro Niebla",
+   "director": "Marco Espinoza",
+   "dramaturgo": "Daniel Acuña",
+   "elenco": [
+    "Francisca Navarrete",
+    "Rodrigo Calderón",
+    "Jonnathan Tiznado",
+    "Víctor Montero (voz en off)"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-28",
+    "hasta": "2027-06-06",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "3859cdef5c9525e9235fa897d01d16bc2e5a3a4e",
+   "entradas": "https://gam.ticketplus.cl/events/obcecacion-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/obcecacion/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-buscando-en-el-cuerpo",
+   "titulo": "Buscando en el cuerpo",
+   "subtitulo": null,
+   "sinopsis": "Una obra que explora el realismo mágico y surrealismo como una forma de liberar el cuerpo de la lógica cotidiana. A través de imágenes oníricas, gestos inesp...",
+   "genero": "danza",
+   "compania": "Buscando en el cuerpo",
+   "director": "Fabián Leguizamón",
+   "dramaturgo": "Paola Irún",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-03",
+    "hasta": "2027-06-20",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "e32ff5345e878408fa3e5979f7f88a0e3e56e71d",
+   "entradas": "https://gam.ticketplus.cl/events/buscando-en-el-cuerpo?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/buscando-en-el-cuerpo/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-buscando-en-el-cuerpo",
+   "titulo": "Buscando en el cuerpo",
+   "subtitulo": null,
+   "sinopsis": "Una obra que explora el realismo mágico y surrealismo como una forma de liberar el cuerpo de la lógica cotidiana. A través de imágenes oníricas, gestos inesp...",
+   "genero": "danza",
+   "compania": "Buscando en el cuerpo",
+   "director": "Fabián Leguizamón",
+   "dramaturgo": "Paola Irún",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-03",
+    "hasta": "2027-06-20",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "e32ff5345e878408fa3e5979f7f88a0e3e56e71d",
+   "entradas": "https://gam.ticketplus.cl/events/buscando-en-el-cuerpo?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/buscando-en-el-cuerpo/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-loca",
+   "titulo": "La loca",
+   "subtitulo": null,
+   "sinopsis": "Un homenaje a Pedro Lemebel a 75 años de su nacimiento mediante una dramaturgia inspirada en sus crónicas más emblemáticas. Desde una estética travesti y pop...",
+   "genero": "drama",
+   "compania": "Macarena Guzmán Rivas",
+   "director": "Ernesto Orellana",
+   "dramaturgo": "Pedro Lemebel",
+   "elenco": [
+    "Guilherme Sepúlveda",
+    "Ymar Fuentes",
+    "Lorenza Quezada"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-10",
+    "hasta": "2027-06-27",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "de7095418c8b5d126a63238258c65f2f4524aa8d",
+   "entradas": "https://gam.ticketplus.cl/events/la-loca?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-loca/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-loca",
+   "titulo": "La loca",
+   "subtitulo": null,
+   "sinopsis": "Un homenaje a Pedro Lemebel a 75 años de su nacimiento mediante una dramaturgia inspirada en sus crónicas más emblemáticas. Desde una estética travesti y pop...",
+   "genero": "drama",
+   "compania": "Macarena Guzmán Rivas",
+   "director": "Ernesto Orellana",
+   "dramaturgo": "Pedro Lemebel",
+   "elenco": [
+    "Guilherme Sepúlveda",
+    "Ymar Fuentes",
+    "Lorenza Quezada"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala N1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-10",
+    "hasta": "2027-06-27",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "de7095418c8b5d126a63238258c65f2f4524aa8d",
+   "entradas": "https://gam.ticketplus.cl/events/la-loca?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-loca/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-los-dias-felices-produccion-gam-y-la-santa",
+   "titulo": "Los días felices: Producción GAM y La Santa",
+   "subtitulo": "Producción GAM y La Santa",
+   "sinopsis": "Winnie está enterrada hasta la cintura, pero eso no le impide maquillarse, hablar sin parar y mantener un optimismo desquiciante. Una obra que convierte lo a...",
+   "genero": "drama",
+   "compania": "Antonia Santa María",
+   "director": "Álvaro Viguera",
+   "dramaturgo": "Samuel Beckett",
+   "elenco": [
+    "María Izquierdo",
+    "Rodrigo Lisboa"
+   ],
+   "duracion": 75,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-17",
+    "hasta": "2027-06-27",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "531137275dd0d2f374cbffc64b15d92c5eca7fad",
+   "entradas": "https://gam.ticketplus.cl/events/los-dias-felices-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/los-dias-felices/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-los-dias-felices-produccion-gam-y-la-santa",
+   "titulo": "Los días felices: Producción GAM y La Santa",
+   "subtitulo": "Producción GAM y La Santa",
+   "sinopsis": "Winnie está enterrada hasta la cintura, pero eso no le impide maquillarse, hablar sin parar y mantener un optimismo desquiciante. Una obra que convierte lo a...",
+   "genero": "drama",
+   "compania": "Antonia Santa María",
+   "director": "Álvaro Viguera",
+   "dramaturgo": "Samuel Beckett",
+   "elenco": [
+    "María Izquierdo",
+    "Rodrigo Lisboa"
+   ],
+   "duracion": 75,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-17",
+    "hasta": "2027-06-27",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "531137275dd0d2f374cbffc64b15d92c5eca7fad",
+   "entradas": "https://gam.ticketplus.cl/events/los-dias-felices-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/los-dias-felices/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-requiem-para-una-mosca",
+   "titulo": "Réquiem para una mosca",
+   "subtitulo": null,
+   "sinopsis": "Un solo coreográfico que surge de una imagen tan absurda como conmovedora: un réquiem dedicado a una mosca. Humor negro, sátira y absurdo conviven con una re...",
+   "genero": "danza",
+   "compania": "Réquiem para una mosca",
+   "director": "Francisco Albornoz",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-24",
+    "hasta": "2027-07-11",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "070ced6433af9c1ca02d0c6c76bd3fffe5fabd7c",
+   "entradas": "https://gam.ticketplus.cl/events/requiem-para-una-mosca?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/requiem-para-una-mosca/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-requiem-para-una-mosca",
+   "titulo": "Réquiem para una mosca",
+   "subtitulo": null,
+   "sinopsis": "Un solo coreográfico que surge de una imagen tan absurda como conmovedora: un réquiem dedicado a una mosca. Humor negro, sátira y absurdo conviven con una re...",
+   "genero": "danza",
+   "compania": "Réquiem para una mosca",
+   "director": "Francisco Albornoz",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-06-24",
+    "hasta": "2027-07-11",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:00",
+     "5": "19:00",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "070ced6433af9c1ca02d0c6c76bd3fffe5fabd7c",
+   "entradas": "https://gam.ticketplus.cl/events/requiem-para-una-mosca?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/requiem-para-una-mosca/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-pergola-de-las-flores",
+   "titulo": "La pérgola de las flores",
+   "subtitulo": null,
+   "sinopsis": "Uno de los mayores éxitos del teatro chileno vuelve a escena. A fines de los años 20, la pérgola de San Francisco está en peligro. Los planes urbanos implica...",
+   "genero": "drama",
+   "compania": "Piedad Noguera",
+   "director": "Cuti Aste",
+   "dramaturgo": "Isidora Aguirre Música original : Francisco Flores del Campo Dirección : Héctor Noguera Asistencia de dirección: María de los Ángeles Calvo Dirección Audiovisual : Carlos Moena",
+   "elenco": [],
+   "duracion": 120,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-01",
+    "hasta": "2027-07-11",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "1562cf23aefd815564f82a27f574cd61cbe19690",
+   "entradas": "https://gam.ticketplus.cl/events/la-pergola-de-las-flores-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-pergola-de-las-flores/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-la-pergola-de-las-flores",
+   "titulo": "La pérgola de las flores",
+   "subtitulo": null,
+   "sinopsis": "Uno de los mayores éxitos del teatro chileno vuelve a escena. A fines de los años 20, la pérgola de San Francisco está en peligro. Los planes urbanos implica...",
+   "genero": "drama",
+   "compania": "Piedad Noguera",
+   "director": "Cuti Aste",
+   "dramaturgo": "Isidora Aguirre Música original : Francisco Flores del Campo Dirección : Héctor Noguera Asistencia de dirección: María de los Ángeles Calvo Dirección Audiovisual : Carlos Moena",
+   "elenco": [],
+   "duracion": 120,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-01",
+    "hasta": "2027-07-11",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "1562cf23aefd815564f82a27f574cd61cbe19690",
+   "entradas": "https://gam.ticketplus.cl/events/la-pergola-de-las-flores-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-pergola-de-las-flores/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   },
   {
@@ -3331,6 +6396,118 @@
    }
   },
   {
+   "id": "gam-aqui",
+   "titulo": "Aquí",
+   "subtitulo": null,
+   "sinopsis": "A fines de los 90, los hermanos Antonio y Ana viven en la casa de su abuelo, un lugar a ratos fantasmal y a ratos mágico. Con imaginación hablan con un carac...",
+   "genero": "drama",
+   "compania": "Aquí",
+   "director": "Juan Pablo Corvalán y Carla Romero",
+   "dramaturgo": "Carla Romero",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-16",
+    "hasta": "2027-08-01",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "17:00",
+     "5": "19:00",
+     "6": "17:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "1663639c643638c94aee1b50e4d84712add792f4",
+   "entradas": "https://gam.ticketplus.cl/events/aqui?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/aqui/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-aqui",
+   "titulo": "Aquí",
+   "subtitulo": null,
+   "sinopsis": "A fines de los 90, los hermanos Antonio y Ana viven en la casa de su abuelo, un lugar a ratos fantasmal y a ratos mágico. Con imaginación hablan con un carac...",
+   "genero": "drama",
+   "compania": "Aquí",
+   "director": "Juan Pablo Corvalán y Carla Romero",
+   "dramaturgo": "Carla Romero",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-16",
+    "hasta": "2027-08-01",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "17:00",
+     "5": "19:00",
+     "6": "17:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "1663639c643638c94aee1b50e4d84712add792f4",
+   "entradas": "https://gam.ticketplus.cl/events/aqui?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/aqui/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "zoco-la-prueba",
    "titulo": "LA PRUEBA",
    "subtitulo": null,
@@ -3371,7 +6548,7 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años · TEMPORADA TEATRO 2027",
+   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/05/Captura-de-pantalla-2024-05-14-a-las-16.45.28.png",
    "imagenLocal": "assets/img/zoco-la-prueba.png",
@@ -3382,6 +6559,118 @@
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
     "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "gam-el-lago",
+   "titulo": "El lago",
+   "subtitulo": null,
+   "sinopsis": "A 150 años del estreno de El lago de los cisnes, la pieza propone una versión contemporánea de la obra de Tchaikovsky. Con un elenco de dieciséis intérpretes...",
+   "genero": "danza",
+   "compania": "Catalina Avaria",
+   "director": "José Vidal",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-23",
+    "hasta": "2027-08-08",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d99e1c9f71d40a07e6de92e555024685964c8879",
+   "entradas": "https://gam.ticketplus.cl/events/el-lago?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/el-lago/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-el-lago",
+   "titulo": "El lago",
+   "subtitulo": null,
+   "sinopsis": "A 150 años del estreno de El lago de los cisnes, la pieza propone una versión contemporánea de la obra de Tchaikovsky. Con un elenco de dieciséis intérpretes...",
+   "genero": "danza",
+   "compania": "Catalina Avaria",
+   "director": "José Vidal",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-23",
+    "hasta": "2027-08-08",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 12000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 8400
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d99e1c9f71d40a07e6de92e555024685964c8879",
+   "entradas": "https://gam.ticketplus.cl/events/el-lago?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/el-lago/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   },
   {
@@ -3493,6 +6782,270 @@
    }
   },
   {
+   "id": "gam-el-dia-que-el-sol-descubrio-que-era-una-estrella",
+   "titulo": "El día que el sol descubrió que era una estrella",
+   "subtitulo": null,
+   "sinopsis": "Viento, lluvia y rayos de sol envuelven a cuatro artistas en escena. Con acrobacias, malabares y danza, esta obra invita a grandes y pequeños a vivir la torm...",
+   "genero": "infantil",
+   "compania": "El día que el sol descubrió que era una estrella",
+   "director": "María Paz González Durney",
+   "dramaturgo": "María Paz González Durney",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-08-28",
+    "hasta": "2027-09-05",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 17.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "68df9b6693a2485c69eb465920b47dfa65d52b86",
+   "entradas": "https://gam.ticketplus.cl/events/el-dia-que-el-sol-desvubrio-que-era-una-estrella-2027-?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/familiar/el-dia-que-el-sol-descubrio-que-era-una-estrella/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-el-dia-que-el-sol-descubrio-que-era-una-estrella",
+   "titulo": "El día que el sol descubrió que era una estrella",
+   "subtitulo": null,
+   "sinopsis": "Viento, lluvia y rayos de sol envuelven a cuatro artistas en escena. Con acrobacias, malabares y danza, esta obra invita a grandes y pequeños a vivir la torm...",
+   "genero": "infantil",
+   "compania": "El día que el sol descubrió que era una estrella",
+   "director": "María Paz González Durney",
+   "dramaturgo": "María Paz González Durney",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-08-28",
+    "hasta": "2027-09-05",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "12:30",
+     "6": "12:30"
+    }
+   },
+   "horarioTexto": "Sá y Do — 12.30 y 17.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 10000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 7000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "68df9b6693a2485c69eb465920b47dfa65d52b86",
+   "entradas": "https://gam.ticketplus.cl/events/el-dia-que-el-sol-desvubrio-que-era-una-estrella-2027-?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/familiar/el-dia-que-el-sol-descubrio-que-era-una-estrella/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-amores-de-cantina",
+   "titulo": "Amores de cantina",
+   "subtitulo": null,
+   "sinopsis": "En una cantina fuera del tiempo, ocho personajes revelan entre cantos y copas sus penas y deseos. Con música en vivo, la obra es una reflexión sobre el amor,...",
+   "genero": "drama",
+   "compania": "Amores de cantina",
+   "director": "Mariana Muñoz",
+   "dramaturgo": "Juan Radrigán",
+   "elenco": [
+    "Luis Dubó",
+    "María Izquierdo",
+    "Claudia Cabezas",
+    "Ema Pinto",
+    "Ivo Herrera",
+    "Iván Álvarez de Araya",
+    "Francisco Ossa",
+    "Claudio Riveros"
+   ],
+   "duracion": 100,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-02",
+    "hasta": "2027-09-12",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [],
+   "imagen": "https://gam.cl/media/images/Amores_de_cantina_-_GAM_2027.3244745c.fill-1200x630.jpg",
+   "imagenLocal": "assets/img/gam-amores-de-cantina.jpg",
+   "huellaImagen": "fb34a5baa6cd7be67f904c5a9d6e3d831908363f",
+   "entradas": "https://gam.ticketplus.cl/events/amores-de-cantina-27?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/amores-de-cantina/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-puedes-bailar-santiago",
+   "titulo": "Puedes bailar Santiago",
+   "subtitulo": null,
+   "sinopsis": "La iniciativa del Teatro del Lago presentará nuevamente el resultado del programa de formación artística con jóvenes de Santiago, esta vez con el montaje “Al...",
+   "genero": "danza",
+   "compania": "Puedes bailar Santiago",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-23",
+    "hasta": "2027-09-24",
+    "dias": [
+     4,
+     5
+    ],
+    "horas": {
+     "4": "16:00",
+     "5": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "Entrada liberada",
+     "valor": 0
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a0a80616c425b30c4ff5d3183a3f1a995c37953c",
+   "entradas": null,
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/puedes-bailar-santiago/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-puedes-bailar-santiago",
+   "titulo": "Puedes bailar Santiago",
+   "subtitulo": null,
+   "sinopsis": "La iniciativa del Teatro del Lago presentará nuevamente el resultado del programa de formación artística con jóvenes de Santiago, esta vez con el montaje “Al...",
+   "genero": "danza",
+   "compania": "Puedes bailar Santiago",
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-23",
+    "hasta": "2027-09-24",
+    "dias": [
+     4,
+     5
+    ],
+    "horas": {
+     "4": "16:00",
+     "5": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "Entrada liberada",
+     "valor": 0
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a0a80616c425b30c4ff5d3183a3f1a995c37953c",
+   "entradas": null,
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/puedes-bailar-santiago/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
    "id": "nescafe-la-remolienda",
    "titulo": "La remolienda",
    "subtitulo": null,
@@ -3543,6 +7096,322 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "gam-y-por-que-no",
+   "titulo": "¿Y por qué no?",
+   "subtitulo": null,
+   "sinopsis": "Una obra de danza contemporánea para el espacio público, pensada para la familia. Un universo de juego y pequeñas magias, con cinco personajes que atraviesan...",
+   "genero": "danza",
+   "compania": "Alborotada Co y Plataforma MONO",
+   "director": "Alicia Pizarro",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Plaza Oriente",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-10-30",
+    "hasta": "2027-11-14",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "6": "18:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "b354b2835b9e06b4fae775cbe9804f8b5a917114",
+   "entradas": "https://gam.ticketplus.cl/events/y-por-que-no?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/y-por-que-no/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-y-por-que-no",
+   "titulo": "¿Y por qué no?",
+   "subtitulo": null,
+   "sinopsis": "Una obra de danza contemporánea para el espacio público, pensada para la familia. Un universo de juego y pequeñas magias, con cinco personajes que atraviesan...",
+   "genero": "danza",
+   "compania": "Alborotada Co y Plataforma MONO",
+   "director": "Alicia Pizarro",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Plaza Oriente",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-10-30",
+    "hasta": "2027-11-14",
+    "dias": [
+     0,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "6": "18:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "b354b2835b9e06b4fae775cbe9804f8b5a917114",
+   "entradas": "https://gam.ticketplus.cl/events/y-por-que-no?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/y-por-que-no/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-imbrica",
+   "titulo": "Ímbrica",
+   "subtitulo": null,
+   "sinopsis": "La propuesta constituye un enredo fundamental e impuro donde espacio, materia, lo técnico y el cuerpo se afectan y contaminan inevitablemente. La pieza despl...",
+   "genero": "danza",
+   "compania": "Pseudónimo Cía",
+   "director": "Ninoska Soto y Gabriel Miranda",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-11-04",
+    "hasta": "2027-11-21",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d604ab0804b172d6686fcb10b58b4d50a0eba001",
+   "entradas": "https://gam.ticketplus.cl/events/imbrica?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/imbrica/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-imbrica",
+   "titulo": "Ímbrica",
+   "subtitulo": null,
+   "sinopsis": "La propuesta constituye un enredo fundamental e impuro donde espacio, materia, lo técnico y el cuerpo se afectan y contaminan inevitablemente. La pieza despl...",
+   "genero": "danza",
+   "compania": "Pseudónimo Cía",
+   "director": "Ninoska Soto y Gabriel Miranda",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala B1",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-11-04",
+    "hasta": "2027-11-21",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "18:30"
+    }
+   },
+   "horarioTexto": "Do — 18.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 9000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 6300
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "d604ab0804b172d6686fcb10b58b4d50a0eba001",
+   "entradas": "https://gam.ticketplus.cl/events/imbrica?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/imbrica/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-malen",
+   "titulo": "Malen",
+   "subtitulo": null,
+   "sinopsis": "A diez años de su estreno en GAM, vuelve la obra emblemática de la danza contemporánea chilena que articula cuerpo, memoria y espiritualidad mapuche. La piez...",
+   "genero": "danza",
+   "compania": "Katherine Curaqueo Curiche",
+   "director": "Ricardo Curaqueo Curiche",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-11-11",
+    "hasta": "2027-11-14",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 1000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a9cbe7f579fefb49a977aec50034c9bb36306dfe",
+   "entradas": "https://gam.ticketplus.cl/events/malen-2027?referal_name=gamcl",
+   "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/malen/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "gam-malen",
+   "titulo": "Malen",
+   "subtitulo": null,
+   "sinopsis": "A diez años de su estreno en GAM, vuelve la obra emblemática de la danza contemporánea chilena que articula cuerpo, memoria y espiritualidad mapuche. La piez...",
+   "genero": "danza",
+   "compania": "Katherine Curaqueo Curiche",
+   "director": "Ricardo Curaqueo Curiche",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro GAM — Sala A2",
+    "comuna": "Santiago Centro",
+    "direccion": "Av. Libertador Bernardo O’Higgins 227",
+    "metro": "Universidad Católica (L1)",
+    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
+    "sitio": "https://www.gam.cl"
+   },
+   "temporada": {
+    "desde": "2027-11-11",
+    "hasta": "2027-11-14",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "Ju a Sá — 19.30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 1000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": "a9cbe7f579fefb49a977aec50034c9bb36306dfe",
+   "entradas": "https://gam.ticketplus.cl/events/malen-2027?referal_name=gamcl",
+   "url": "https://gam.cl/es/que-hacer-en-gam/danza/malen/",
+   "fuente": {
+    "id": "gam",
+    "nombre": "Centro GAM",
+    "sitio": "https://www.gam.cl"
    }
   }
  ]
