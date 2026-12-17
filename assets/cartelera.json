@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:08:52.950Z",
+ "actualizado": "2026-12-17T02:01:23.111Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-16 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-17 → fetch failed"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 7,
+   "obras": 13,
    "error": null
   },
   {
@@ -62,76 +62,18 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 3,
+   "obras": 2,
    "error": null
   },
   {
    "id": "zoco",
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
-   "obras": 15,
+   "obras": 14,
    "error": null
   }
  ],
  "obras": [
-  {
-   "id": "zoco-art",
-   "titulo": "ART",
-   "subtitulo": null,
-   "sinopsis": "Marcos, Sergio e Iván son amigos desde hace años. Uno de ellos compra un cuadro blanco por el que pagó una desorbitante suma de dinero. La supuesta obra de arte los llevará a revisar sus propios vínculos a lo largo del tiempo.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Rodrigo Soto",
-   "dramaturgo": null,
-   "elenco": [
-    "Mario Horton",
-    "César Sepúlveda",
-    "Elvis Fuentes"
-   ],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro para las Artes Zoco",
-    "comuna": "Lo Barnechea",
-    "direccion": "Av. La Dehesa 1500, piso -2 (local 30)",
-    "metro": "—",
-    "mapa": "Zoco, La Dehesa 1500, Lo Barnechea",
-    "sitio": "https://teatrozoco.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-04",
-    "hasta": "2026-12-16",
-    "dias": [
-     0,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "19:00",
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "Temporada: 4 de noviembre al 16 de diciembre · Horarios: jueves a sábado 20:00 hrs. &#8211; Domingo: 19:00 hrs. · General: $14.000",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 14000
-    }
-   ],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2023/09/Captura-de-Pantalla-2023-09-24-a-las-11.40.35-1024x836.png",
-   "imagenLocal": "assets/img/zoco-art.png",
-   "huellaImagen": "da6946b9a7ed75e34878f52fa3fa96e6fa58de5e",
-   "entradas": "https://teatrozoco.cl/evento/art/",
-   "url": "https://teatrozoco.cl/evento/art/",
-   "fuente": {
-    "id": "zoco",
-    "nombre": "Centro para las Artes Zoco",
-    "sitio": "https://teatrozoco.cl"
-   }
-  },
   {
    "id": "mori-mejor-no-decirlo",
    "titulo": "Mejor no decirlo",
@@ -423,8 +365,8 @@
    "imagen": "https://teatromori.cl/mini/268x372xS/72d97ebbbbbd1d66c0967cbea23d79ef.jpg",
    "imagenLocal": "assets/img/mori-soy-el-unico-que-no-me-conozco.jpg",
    "huellaImagen": "2f96bd1e057b2256603a804008ef2b8c1bc40e6e",
-   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco-",
-   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco-",
+   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
+   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
    "fuente": {
     "id": "mori",
     "nombre": "Teatro Mori",
@@ -521,49 +463,6 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
-   }
-  },
-  {
-   "id": "ictus-duo-pajarito-musica",
-   "titulo": "DÚO PAJARITO | MÚSICA",
-   "subtitulo": null,
-   "sinopsis": "Dúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano , con especial énfasis en la música criolla peruana, los boleros, las tonadas y otros repertorios de raíz popular. Su propuesta pone especial interés en los repertorios tradicionales y en las voces de sus compositoras y compositores, combinando el respeto por la tradición con una mirada contemporánea.",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 90,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Ictus — Sala La Comedia",
-    "comuna": "Santiago Centro",
-    "direccion": "Merced 349, Barrio Lastarria",
-    "metro": "—",
-    "mapa": "Teatro Ictus, Merced 349, Santiago",
-    "sitio": "https://teatroictus.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-16",
-    "hasta": "2026-12-16",
-    "dias": [
-     3
-    ],
-    "horas": {
-     "3": "20:00"
-    }
-   },
-   "horarioTexto": "16 DE DICIEMBRE · Miércoles | 20:00 H · Comprar entrada",
-   "precios": [],
-   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/11/DUOPAJARITO_paginaweb_1080X1140_01.jpg",
-   "imagenLocal": "assets/img/ictus-duo-pajarito-musica.jpg",
-   "huellaImagen": "0d402948326b01de8a04cb7711a75bbe53494ba8",
-   "entradas": "https://ticketplus.cl/events/duo-pajarito",
-   "url": "https://teatroictus.cl/cartelera/duo-pajarito/",
-   "fuente": {
-    "id": "ictus",
-    "nombre": "Teatro Ictus",
-    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -950,6 +849,57 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "mori-clue-quien-es-el-culpable",
+   "titulo": "CLUE: ¿Quién es el culpable?",
+   "subtitulo": null,
+   "sinopsis": "Teatro inmersivo en el que los espectadores interrogan a los sospechosos y votan por quien creen culpable. El público está invitado al cumpleaños número 60 de León Ferrer; en la fiesta todos se preguntan quién heredará la fortuna familiar. Tras una serie de reuniones privadas, el anfitrión aparece muerto. Se cierran las puertas de la mansión: hay cuatro sospechosos y un detective que necesita ayuda. Con la dinámica del clásico juego de mesa y el suspenso de un relato de Agatha Christie, la obra combina misterio y humor negro.",
+   "genero": "infantil",
+   "compania": "Teatro Su-Versión",
+   "director": "Esteban Carvajal Parada",
+   "dramaturgo": "Esteban Carvajal Parada",
+   "elenco": [],
+   "duracion": 67,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Mori Recoleta",
+    "comuna": "Recoleta",
+    "direccion": "Antonia López de Bello 0180",
+    "metro": "Patronato (L3)",
+    "mapa": "Teatro Mori Recoleta",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-02",
+    "hasta": "2027-01-10",
+    "sinHorario": true
+   },
+   "horarioTexto": "20:30 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 25000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 20000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/dd532983c79743b12357f4244e2f7c7e.jpg",
+   "imagenLocal": "assets/img/mori-clue-quien-es-el-culpable.jpg",
+   "huellaImagen": "5c0621fb41b169178416971b441d2874ead473b0",
+   "entradas": "https://teatromori.cl/obra/ClueCul1/clue---quien-es-el-culpable-",
+   "url": "https://teatromori.cl/obra/ClueCul1/clue---quien-es-el-culpable-",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
    }
   },
   {
@@ -1514,6 +1464,56 @@
    }
   },
   {
+   "id": "mori-popurri",
+   "titulo": "Popurrí",
+   "subtitulo": null,
+   "sinopsis": "Karol Blum, creadora de \"Quedó picá la Mariana\", interpreta a más de diez personajes en una hora. Pasa de la desfachatada Tía Nancy a la voz que da instrucciones en Waze y al tono solemne de los doblajes de Discovery. A medida que se acumulan las voces, se multiplican las exigencias que recaen sobre una sola mujer. Escrita por Blum, con asesoría dramatúrgica de Carla Zúñiga, la comedia sigue el ritmo de las notificaciones para hablar de la carga mental de cuidar a otros y de la dificultad de desconectarse cuando todo parece urgente.",
+   "genero": "comedia",
+   "compania": null,
+   "director": "Ana Luz Ormazábal",
+   "dramaturgo": "Karol Blum",
+   "elenco": [
+    "Karol Blum"
+   ],
+   "duracion": 60,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Mori Recoleta",
+    "comuna": "Recoleta",
+    "direccion": "Antonia López de Bello 0180",
+    "metro": "Patronato (L3)",
+    "mapa": "Teatro Mori Recoleta",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-07",
+    "hasta": "2027-01-17",
+    "dias": [
+     4
+    ],
+    "horas": {
+     "4": "20:00"
+    }
+   },
+   "horarioTexto": "Jueves 7: 20:00 h · 14 al 17: 20:30 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/29a15bda956ce1482eafdd388065d01c.jpg",
+   "imagenLocal": "assets/img/mori-popurri.jpg",
+   "huellaImagen": "4ff4926d5db1cb4938fab653cc03a9ed8df0e768",
+   "entradas": "https://teatromori.cl/obra/Popurri1/-popurri",
+   "url": "https://teatromori.cl/obra/Popurri1/-popurri",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "gam-el-beso-de-rock-hudson-fitam-2027",
    "titulo": "El beso de Rock Hudson: FITAM 2027",
    "subtitulo": "FITAM 2027",
@@ -2016,6 +2016,64 @@
    }
   },
   {
+   "id": "mori-el-guionista-del-presidente",
+   "titulo": "El guionista del presidente",
+   "subtitulo": null,
+   "sinopsis": "Al presidente le toca anunciar medidas económicas que nadie quiere escuchar. Su popularidad cae, su coalición está dividida y cada explicación podría costarle los pocos apoyos que conserva. Su última carta es llamar al guionista más cotizado del momento. A puertas cerradas, el mandatario, su edecán y el escritor trabajan en una ficción lo bastante convincente como para cambiar el tema de conversación de todo un país. Comedia política de Fernando Schmidt y Christian Ibarzabal.",
+   "genero": "comedia",
+   "compania": "Les Traidores",
+   "director": "Les Traidores",
+   "dramaturgo": "Fernando Schmidt y Christian Ibarzabal",
+   "elenco": [
+    "Álvaro Rudolphy"
+   ],
+   "duracion": 75,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Mori Parque Arauco",
+    "comuna": "Las Condes",
+    "direccion": "Av. Kennedy 5413, nivel 3",
+    "metro": "Manquehue (L1)",
+    "mapa": "Teatro Mori Parque Arauco",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-13",
+    "hasta": "2027-01-17",
+    "dias": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "Miércoles a sábado 20:00 h · Domingos 19:00 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 20000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/d41b08c452eb105feaf772f0bb9736ad.jpg",
+   "imagenLocal": "assets/img/mori-el-guionista-del-presidente.jpg",
+   "huellaImagen": "5584b3b15b6a9cde86713c616037cf8105029a45",
+   "entradas": "https://teatromori.cl/obra/apFFf2as/el-guionista-del-presidente",
+   "url": "https://teatromori.cl/obra/apFFf2as/el-guionista-del-presidente",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "teatrouc-robot-ecos-neurodivergentes",
    "titulo": "ROBOT: ecos neurodivergentes",
    "subtitulo": null,
@@ -2232,6 +2290,51 @@
     "id": "lascondes",
     "nombre": "Teatro Municipal de Las Condes",
     "sitio": "https://www.tmlascondes.cl"
+   }
+  },
+  {
+   "id": "mori-amiga-date-cuenta",
+   "titulo": "Amiga, date cuenta",
+   "subtitulo": null,
+   "sinopsis": "Dani lleva años en una relación que sus dos amigas quieren dar por terminada. Ya probaron con los consejos; ahora tienen un plan que incluye canciones, diapositivas y un análisis minucioso de los defectos del hombre en cuestión. La estrategia para convencer a Dani termina exponiendo las contradicciones de quienes la organizaron. Comedia de Carla Zúñiga con canciones y una presentación de PowerPoint. Funciones en horario de trasnoche.",
+   "genero": "comedia",
+   "compania": null,
+   "director": "Dirección colectiva",
+   "dramaturgo": "Carla Zúñiga",
+   "elenco": [
+    "María José Bello"
+   ],
+   "duracion": 70,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Mori Parque Arauco",
+    "comuna": "Las Condes",
+    "direccion": "Av. Kennedy 5413, nivel 3",
+    "metro": "Manquehue (L1)",
+    "mapa": "Teatro Mori Parque Arauco",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-16",
+    "hasta": "2027-01-16",
+    "sinHorario": true
+   },
+   "horarioTexto": "22:15 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 22000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/45767a3b7ec9205393fde34a4ff110d9.jpg",
+   "imagenLocal": "assets/img/mori-amiga-date-cuenta.jpg",
+   "huellaImagen": "a380dcdb2db0f2a3d8d13b30d24fc766ca2c4c58",
+   "entradas": "https://teatromori.cl/obra/4DB6ERhB/amiga--date-cuenta",
+   "url": "https://teatromori.cl/obra/4DB6ERhB/amiga--date-cuenta",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
    }
   },
   {
@@ -2909,6 +3012,60 @@
    }
   },
   {
+   "id": "mori-amantes-una-vez-al-ano",
+   "titulo": "Amantes una vez al año",
+   "subtitulo": null,
+   "sinopsis": "Mara y Lorenzo se conocen por casualidad en Niebla. Ambos están casados y ninguno quiere dejar a su familia. Enamorados, llegan a un acuerdo que parece sencillo: volverán a verse en el mismo lugar un fin de semana al año. Entre una cita y la siguiente se acumulan cientos de pequeñas decisiones que el otro desconoce. A lo largo de casi treinta años, el público vuelve a encontrarse con Mara y Lorenzo cada vez que ellos se reencuentran. Adaptación de \"Same Time, Next Year\", de Bernard Slade.",
+   "genero": "drama",
+   "compania": "Teatro Aparte",
+   "director": "Santiago Ramírez",
+   "dramaturgo": "Bernard Slade (\"Same Time, Next Year\")",
+   "elenco": [
+    "Elena Muñoz"
+   ],
+   "duracion": 90,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Mori Vitacura",
+    "comuna": "Vitacura",
+    "direccion": "Av. Nueva Costanera 3736",
+    "metro": "—",
+    "mapa": "Teatro Mori Vitacura",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-22",
+    "hasta": "2027-02-13",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "Jueves a sábado 20:00 h",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 22000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/9c5350aff35e183d755b4acbdbde5064.jpg",
+   "imagenLocal": "assets/img/mori-amantes-una-vez-al-ano.jpg",
+   "huellaImagen": "96e8f21b58af378329bae968e8aa59088261b55d",
+   "entradas": "https://teatromori.cl/obra/AmantU01/amantes-una-vez-al-ano",
+   "url": "https://teatromori.cl/obra/AmantU01/amantes-una-vez-al-ano",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "gam-arde-fitam-2027",
    "titulo": "ARDE: FITAM 2027",
    "subtitulo": "FITAM 2027",
@@ -3324,6 +3481,51 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "mori-los-puentes-de-madison",
+   "titulo": "Los puentes de Madison",
+   "subtitulo": null,
+   "sinopsis": "Robert Kincaid llega al condado de Madison con un encargo de National Geographic: fotografiar los puentes cubiertos de la zona. En una granja de Iowa conoce a Francesca Johnson y, durante cuatro días, ambos alcanzan a imaginar una vida juntos. La historia de Robert James Waller que Meryl Streep y Clint Eastwood hicieron célebre en el cine llega al escenario. El tiempo que le queda al fotógrafo antes de partir es también el plazo que tiene Francesca para tomar una decisión que cambiará su futuro.",
+   "genero": "drama",
+   "compania": "MST Teatro",
+   "director": "Aranzazú Yankovic",
+   "dramaturgo": "Robert James Waller",
+   "elenco": [
+    "Blanca Lewin"
+   ],
+   "duracion": 90,
+   "edad": 13,
+   "sala": {
+    "nombre": "Teatro Mori Parque Arauco",
+    "comuna": "Las Condes",
+    "direccion": "Av. Kennedy 5413, nivel 3",
+    "metro": "Manquehue (L1)",
+    "mapa": "Teatro Mori Parque Arauco",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-27",
+    "hasta": "2027-01-30",
+    "sinHorario": true
+   },
+   "horarioTexto": "20:30 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 20000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/c8f4994e04eb0d52fc0efb13739d2a97.jpg",
+   "imagenLocal": "assets/img/mori-los-puentes-de-madison.jpg",
+   "huellaImagen": "89d97af86fa15031ced9601688039a21936228dd",
+   "entradas": "https://teatromori.cl/obra/ouzDqYr5/los-puentes-de-madison",
+   "url": "https://teatromori.cl/obra/ouzDqYr5/los-puentes-de-madison",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
    }
   },
   {
