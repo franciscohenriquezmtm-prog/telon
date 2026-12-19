@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T01:01:15.365Z",
+ "actualizado": "2026-12-19T15:41:49.915Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-19 → fetch failed"
   },
   {
    "id": "mori",
@@ -34,8 +34,8 @@
    "id": "lascondes",
    "nombre": "Teatro Municipal de Las Condes",
    "sitio": "https://www.tmlascondes.cl",
-   "obras": 0,
-   "error": "dejó de entregar obras (antes traía 4)"
+   "obras": 4,
+   "error": null
   },
   {
    "id": "nescafe",
@@ -62,8 +62,8 @@
    "id": "ictus",
    "nombre": "Teatro Ictus",
    "sitio": "https://teatroictus.cl",
-   "obras": 0,
-   "error": "dejó de entregar obras (antes traía 2)"
+   "obras": 2,
+   "error": null
   },
   {
    "id": "zoco",
@@ -444,17 +444,21 @@
    },
    "temporada": {
     "desde": "2026-12-17",
-    "hasta": "2027-01-17",
+    "hasta": "2027-01-18",
     "dias": [
      0,
-     4
+     1,
+     4,
+     5
     ],
     "horas": {
      "0": "20:00",
-     "4": "20:00"
+     "1": "20:00",
+     "4": "20:00",
+     "5": "20:00"
     }
    },
-   "horarioTexto": "2 funciones — 20:00 h",
+   "horarioTexto": "4 funciones — 20:00 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -1616,6 +1620,60 @@
    }
   },
   {
+   "id": "lascondes-teatro-a-mil-la-omision-de-la-familia-coleman",
+   "titulo": "Teatro a Mil: La Omisión de la Familia Coleman",
+   "subtitulo": null,
+   "sinopsis": "En enero celebramos los 20 años de La Omisión de la Familia Coleman, una de las obras más relevantes del teatro argentino y uno de los grandes montajes del destacado dramaturgo, actor y director Claudio Tolcachir. La familia convive en una casa que los contiene y los encierra, construyendo…",
+   "genero": "drama",
+   "compania": null,
+   "director": "Claudio Tolcachir",
+   "dramaturgo": "Claudio Tolcachir",
+   "elenco": [
+    "Jorge Castaño"
+   ],
+   "duracion": 105,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Municipal de Las Condes",
+    "comuna": "Las Condes",
+    "direccion": "Av. Apoquindo 3300",
+    "metro": "—",
+    "mapa": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-08",
+    "hasta": "2027-01-10",
+    "dias": [
+     0,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "3 funciones publicadas por el teatro",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 28000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatro-a-mil.ticketplus.cl/events/la-omision-de-la-familia-coleman-FITAM2027",
+   "url": "https://tmlascondes.cl/teatro-a-mil-la-omision-de-la-familia-coleman/",
+   "fuente": {
+    "id": "lascondes",
+    "nombre": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   }
+  },
+  {
    "id": "nescafe-chungo",
    "titulo": "Chungo",
    "subtitulo": null,
@@ -1767,6 +1825,56 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "ictus-el-bosque",
+   "titulo": "EL BOSQUE",
+   "subtitulo": null,
+   "sinopsis": "Con dirección de Cristián Marambio y adaptación de Pablo Manzi , Teatro ICTUS y Rapaz Producciones presentan El Bosque , una pieza protagonizada por Mario Horton y Camila Hirane donde la naturaleza pierde su capacidad de refugio y devela las grietas de una relación salvaje. Nick y Ruth son una joven pareja que pasa el fin de semana en una cabaña familiar aislada en medio del bosque, junto a un lago. Lo que inicia como una escapada romántica idealizada, se degrada rápidamente en un enfrentamiento psicológico a medida que cae la noche.",
+   "genero": "infantil",
+   "compania": null,
+   "director": "Cristian Marambio",
+   "dramaturgo": "David Mamet",
+   "elenco": [
+    "Camila Hirane",
+    "Mario Horton"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-13",
+    "hasta": "2027-01-13",
+    "dias": [
+     1,
+     2,
+     3
+    ],
+    "horas": {
+     "1": "20:00",
+     "2": "20:00",
+     "3": "20:00"
+    }
+   },
+   "horarioTexto": "11 AL 13 DE ENERO · Lunes a miércoles | 20:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/2-2.png",
+   "imagenLocal": "assets/img/ictus-el-bosque.png",
+   "huellaImagen": "2c25d7c7eb3ff2857e2664c22ed728cb46e1b9e8",
+   "entradas": "https://teatroictus.cl/cartelera/el-bosque/",
+   "url": "https://teatroictus.cl/cartelera/el-bosque/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
    }
   },
   {
@@ -1984,6 +2092,66 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "lascondes-la-fiesta-de-cumpleanos",
+   "titulo": "La Fiesta de Cumpleaños",
+   "subtitulo": null,
+   "sinopsis": "En enero, el Teatro Municipal de Las Condes y la productora La Santa se unen en una nueva coproducción teatral para presentar La Fiesta de Cumpleaños, una de las obras más emblemáticas del reconocido dramaturgo británico Harold Pinter, dirigida por Álvaro Viguera. Estrenada en 1958, esta pieza se…",
+   "genero": "drama",
+   "compania": null,
+   "director": "Álvaro Viguera",
+   "dramaturgo": "la indiferencia frente al sufrimiento ajeno",
+   "elenco": [
+    "Jaime Vadell"
+   ],
+   "duracion": 30,
+   "edad": 16,
+   "sala": {
+    "nombre": "Teatro Municipal de Las Condes",
+    "comuna": "Las Condes",
+    "direccion": "Av. Apoquindo 3300",
+    "metro": "—",
+    "mapa": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-15",
+    "hasta": "2027-01-29",
+    "dias": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "2": "20:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "12 funciones publicadas por el teatro",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 20000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://sertex.stonline.cl/tmlc/tmlcFrontOffice/Venta/Funciones?vprId=30809",
+   "url": "https://tmlascondes.cl/la-fiesta-de-cumpleanos/",
+   "fuente": {
+    "id": "lascondes",
+    "nombre": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
    }
   },
   {
@@ -3360,6 +3528,63 @@
    }
   },
   {
+   "id": "ictus-una-lucha-contra-estreno",
+   "titulo": "UNA LUCHA CONTRA | ESTRENO",
+   "subtitulo": null,
+   "sinopsis": "Cinco historias sobre Chile en lugares y tiempos históricos distintos cruzan el relato de Una Lucha Contra. Desde una joven que baila y se pelea a botellazos en una disco, hasta el fin de los castigos en plazas públicas en el siglo XIX. Esta obra atraviesa la historia de nuestro país y se pregunta qué vínculo existe entre la violencia colectiva, la soledad y las ganas de sentir que aún existe algo común. A través del absurdo y el delirio, esta obra estrenada en el Royal Court de Londres, tendrá su primera versión en Chile a cargo de la histórica compañía teatral ICTUS.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Rodrigo Pérez",
+   "dramaturgo": "Pablo Manzi",
+   "elenco": [
+    "Paula Sharim",
+    "Nicolás Zárate",
+    "Emilia Noguera",
+    "Moisés Angulo",
+    "Jaime Leiva"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Ictus — Sala La Comedia",
+    "comuna": "Santiago Centro",
+    "direccion": "Merced 349, Barrio Lastarria",
+    "metro": "—",
+    "mapa": "Teatro Ictus, Merced 349, Santiago",
+    "sitio": "https://teatroictus.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-30",
+    "hasta": "2027-01-30",
+    "dias": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "2": "20:00",
+     "3": "20:00",
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "6 AL 30 DE ENERO · Martes a sábado | 20:00 H | Funciones 19 y 20 de enero a las 21:00 H · Comprar entrada",
+   "precios": [],
+   "imagen": "https://teatroictus.cl/wp-content/uploads/2026/12/1-1.png",
+   "imagenLocal": "assets/img/ictus-una-lucha-contra-estreno.png",
+   "huellaImagen": "6f21005f93cf221dd018d06554b3f89ad87167dc",
+   "entradas": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "url": "https://teatroictus.cl/cartelera/una-lucha-contra-estreno/",
+   "fuente": {
+    "id": "ictus",
+    "nombre": "Teatro Ictus",
+    "sitio": "https://teatroictus.cl"
+   }
+  },
+  {
    "id": "zoco-la-madriguera",
    "titulo": "LA MADRIGUERA",
    "subtitulo": null,
@@ -3401,6 +3626,64 @@
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
     "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "lascondes-piazzolla-eterno",
+   "titulo": "Piazzolla Eterno",
+   "subtitulo": null,
+   "sinopsis": "Directamente desde el Teatro Colón de Buenos Aires llega en marzo a nuestro escenario el musical que cautivó al público argentino en 2026, con una extraordinaria respuesta de audiencia y excelentes críticas. En ese punto en que se entrelazan la realidad, la música y los sueños, llega Piazzolla…",
+   "genero": "musical",
+   "compania": null,
+   "director": "Emiliano Dionisi",
+   "dramaturgo": "Emiliano Dionisi",
+   "elenco": [
+    "Belén Pasqualini"
+   ],
+   "duracion": 80,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Municipal de Las Condes",
+    "comuna": "Las Condes",
+    "direccion": "Av. Apoquindo 3300",
+    "metro": "—",
+    "mapa": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-10",
+    "hasta": "2027-03-21",
+    "dias": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:30",
+     "3": "19:30",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "19:30"
+    }
+   },
+   "horarioTexto": "10 funciones publicadas por el teatro",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 35000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://sertex.stonline.cl/tmlc/tmlcFrontOffice/Venta/Funciones?vprId=30840",
+   "url": "https://tmlascondes.cl/piazzolla-eterno/",
+   "fuente": {
+    "id": "lascondes",
+    "nombre": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
    }
   },
   {
@@ -5337,6 +5620,60 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "lascondes-charlie-y-la-fabrica-de-chocolate",
+   "titulo": "Charlie y la Fábrica de Chocolate",
+   "subtitulo": null,
+   "sinopsis": "¡Prepárate para vivir una aventura extraordinaria! Uno de los musicales familiares más exitosos y queridos del mundo llega por primera vez a Chile, de la mano de 3 Marías, al escenario del Teatro Municipal Las Condes. Basado en la inolvidable historia de Roald Dahl y en la película de 1971…",
+   "genero": "musical",
+   "compania": null,
+   "director": "Ezequiel Fernanz",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 90,
+   "edad": 0,
+   "sala": {
+    "nombre": "Teatro Municipal de Las Condes",
+    "comuna": "Las Condes",
+    "direccion": "Av. Apoquindo 3300",
+    "metro": "—",
+    "mapa": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-27",
+    "hasta": "2027-06-13",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "18:00",
+     "4": "19:30",
+     "5": "19:30",
+     "6": "12:00"
+    }
+   },
+   "horarioTexto": "13 funciones publicadas por el teatro",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 18000
+    }
+   ],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://sertex.stonline.cl/tmlc/tmlcFrontOffice/Venta/Funciones?vprId=30818",
+   "url": "https://tmlascondes.cl/charlie-y-la-fabrica-de-chocolate/",
+   "fuente": {
+    "id": "lascondes",
+    "nombre": "Teatro Municipal de Las Condes",
+    "sitio": "https://www.tmlascondes.cl"
    }
   },
   {
