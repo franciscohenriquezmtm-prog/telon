@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:18:29.022Z",
+ "actualizado": "2026-12-20T15:57:47.542Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -55,7 +55,7 @@
    "id": "puente",
    "nombre": "Teatro del Puente",
    "sitio": "https://teatrodelpuente.cl",
-   "obras": 5,
+   "obras": 4,
    "error": null
   },
   {
@@ -569,51 +569,6 @@
     "id": "mori",
     "nombre": "Teatro Mori",
     "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "puente-muestra-egreso-toy-story",
-   "titulo": "Muestra egreso Toy Story",
-   "subtitulo": null,
-   "sinopsis": "",
-   "genero": "drama",
-   "compania": null,
-   "director": null,
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro del Puente",
-    "comuna": "Santiago Centro",
-    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro del Puente, Santiago",
-    "sitio": "https://teatrodelpuente.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-20",
-    "hasta": "2027-01-20",
-    "dias": [
-     0,
-     3
-    ],
-    "horas": {
-     "0": "13:00",
-     "3": "13:00"
-    }
-   },
-   "horarioTexto": "2 funciones — 13:00 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": null,
-   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
-   "url": "https://teatrodelpuente.cl/cartelera/",
-   "fuente": {
-    "id": "puente",
-    "nombre": "Teatro del Puente",
-    "sitio": "https://teatrodelpuente.cl"
    }
   },
   {
