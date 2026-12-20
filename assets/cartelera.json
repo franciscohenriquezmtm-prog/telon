@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:41:49.915Z",
+ "actualizado": "2026-12-20T00:18:29.022Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-19 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-20 → fetch failed"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 11,
+   "obras": 10,
    "error": null
   },
   {
@@ -69,69 +69,11 @@
    "id": "zoco",
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
-   "obras": 14,
+   "obras": 15,
    "error": null
   }
  ],
  "obras": [
-  {
-   "id": "mori-mejor-no-decirlo",
-   "titulo": "Mejor no decirlo",
-   "subtitulo": null,
-   "sinopsis": "Luego de su éxito en Europa, llega a Chile por primera vez con elenco nacional la exitosa comedia MEJOR NO DECIRLO. Ella (Alejandra Fosalba) y Él (Christian Zúñiga) son un matrimonio que lleva muchos años juntos. Su fórmula, imbatible: saber cuándo hablar y cuándo callar. ¿Pero qué sucedería si por una vez en la vida se plantearan decir todo, absolutamente todo? MEJOR NO DECIRLO es una comedia deliciosa en la que todos nos veremos reflejados. Sobre todo los que no nos gusta que nos hablen cuando estamos interrumpiendo.",
-   "genero": "comedia",
-   "compania": "MST Teatro",
-   "director": "Christian Zúñiga",
-   "dramaturgo": "Salomé Lelouch",
-   "elenco": [
-    "Alejandra Fosalba"
-   ],
-   "duracion": 80,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Mori Vitacura",
-    "comuna": "Vitacura",
-    "direccion": "Av. Nueva Costanera 3736",
-    "metro": "—",
-    "mapa": "Teatro Mori Vitacura",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-11-07",
-    "hasta": "2026-12-19",
-    "dias": [
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "4": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "Jueves a sábado a las 20:00 h",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 22000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 20000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/38b09020cf8dbdec1e56f46040d8d842.jpg",
-   "imagenLocal": "assets/img/mori-mejor-no-decirlo.jpg",
-   "huellaImagen": "8eef61294e229245a27102c41ab0a5a767b01a92",
-   "entradas": "https://teatromori.cl/obra/MejorND1/mejor-no-decirlo",
-   "url": "https://teatromori.cl/obra/MejorND1/mejor-no-decirlo",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
-   }
-  },
   {
    "id": "puente-musica-clasica-a-pocos-metros",
    "titulo": "Música clásica a pocos metros",
@@ -7228,6 +7170,60 @@
    "huellaImagen": "a048b25fd3567d33509ff53dc0d4d8dd1022ff2a",
    "entradas": "https://teatrozoco.cl/evento/honor/",
    "url": "https://teatrozoco.cl/evento/honor/",
+   "fuente": {
+    "id": "zoco",
+    "nombre": "Centro para las Artes Zoco",
+    "sitio": "https://teatrozoco.cl"
+   }
+  },
+  {
+   "id": "zoco-la-edad-es-un-sentimiento",
+   "titulo": "LA EDAD ES UN SENTIMIENTO",
+   "subtitulo": null,
+   "sinopsis": "Este unipersonal ilustra el profundo viaje de una mujer de 25 años hacia el fin de su vida. El recorrido está lleno de experiencias que invita a la protagonista y al público a reflexionar sobre lo importante que son las decisiones, las acciones, y las relaciones que se establecen a lo largo de la vida — ¿Qué es realmente importante? ¿Qué nos enseña la edad y la madurez? La verdad es que la vida es un camino hermoso, doloroso, predecible y súbito. Hay que simplemente sentirla.",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": "Haley McGee",
+   "elenco": [
+    "Amara Pedroso"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Centro para las Artes Zoco",
+    "comuna": "Lo Barnechea",
+    "direccion": "Av. La Dehesa 1500, piso -2 (local 30)",
+    "metro": "—",
+    "mapa": "Zoco, La Dehesa 1500, Lo Barnechea",
+    "sitio": "https://teatrozoco.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-22",
+    "hasta": "2027-10-21",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "Temporada: 22 de septiembre al 21 de octubre · Funciones: de jueves a sábado 20.00 hrs. · General: $14.000",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 14000
+    }
+   ],
+   "imagen": "https://teatrozoco.cl/wp-content/uploads/2023/08/Captura-de-Pantalla-2023-08-28-a-las-12.42.14-1024x680.png",
+   "imagenLocal": "assets/img/zoco-la-edad-es-un-sentimiento.png",
+   "huellaImagen": "8a5c421c07cbb7982af037637775467ea08d0dcb",
+   "entradas": "https://teatrozoco.cl/evento/la-edad-es-un-sentimiento/",
+   "url": "https://teatrozoco.cl/evento/la-edad-es-un-sentimiento/",
    "fuente": {
     "id": "zoco",
     "nombre": "Centro para las Artes Zoco",
