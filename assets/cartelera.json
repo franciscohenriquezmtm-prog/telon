@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:57:47.542Z",
+ "actualizado": "2026-12-21T00:53:24.976Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-20 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-21 → fetch failed"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 10,
+   "obras": 6,
    "error": null
   },
   {
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 14,
+   "obras": 13,
    "error": null
   },
   {
@@ -172,100 +172,6 @@
     "id": "puente",
     "nombre": "Teatro del Puente",
     "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "mori-elfas-de-navidad-y-la-estrella-de-los-deseos",
-   "titulo": "Elfas de navidad y la estrella de los deseos",
-   "subtitulo": null,
-   "sinopsis": "\"Elfas de navidad y la estrella de los deseos\" narra la historia de seis Elfas que trabajan a contrarreloj para asegurarse de que todo esté listo el día de Navidad y Santa pueda visitar a los niños y niñas durante esta noche mágica. Aunque las Elfas ponen todo de sí, no todo resultará como esperan; diferentes obstáculos les van a impedir concretar su tarea. ¡Alguien está saboteando los preparativos!",
-   "genero": "infantil",
-   "compania": "La Creativa Teatro",
-   "director": "María Jesús Miranda",
-   "dramaturgo": "Margarita Ahumada, Luna Martínez, Camila Outon",
-   "elenco": [
-    "Gabriela Ahumada"
-   ],
-   "duracion": 60,
-   "edad": 5,
-   "sala": {
-    "nombre": "Teatro Mori Vitacura",
-    "comuna": "Vitacura",
-    "direccion": "Av. Nueva Costanera 3736",
-    "metro": "—",
-    "mapa": "Teatro Mori Vitacura",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-06",
-    "hasta": "2026-12-20",
-    "sinHorario": true
-   },
-   "horarioTexto": "16:00 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 12000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 7000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/8633287d4b3191d449ba2ace59130e4f.jpg",
-   "imagenLocal": "assets/img/mori-elfas-de-navidad-y-la-estrella-de-los-deseos.jpg",
-   "huellaImagen": "24cc5700c7f8874b7cf7b41431244049cef0692f",
-   "entradas": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
-   "url": "https://teatromori.cl/obra/ElfasND1/elfas-de-navidad-y-la-estrella-de-los-deseos-",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "mori-soy-el-unico-que-no-me-conozco",
-   "titulo": "Soy el único que no me conozco",
-   "subtitulo": null,
-   "sinopsis": "Felipe Izquierdo regresa con una hora de stand up que parte de la sospecha de que todo podría ser parte de un complot. Si todos parecen tener tan claro quién es Felipe Izquierdo, ¿por qué él sigue sin averiguarlo? Solo frente al público, el comediante ensaya una explicación para el desconcierto que le provoca la vida cotidiana y lleva esa sospecha cada vez más lejos.",
-   "genero": "humor",
-   "compania": null,
-   "director": "Felipe Izquierdo",
-   "dramaturgo": null,
-   "elenco": [
-    "Felipe Izquierdo"
-   ],
-   "duracion": 60,
-   "edad": 15,
-   "sala": {
-    "nombre": "Teatro Mori Vitacura",
-    "comuna": "Vitacura",
-    "direccion": "Av. Nueva Costanera 3736",
-    "metro": "—",
-    "mapa": "Teatro Mori Vitacura",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-06",
-    "hasta": "2026-12-20",
-    "sinHorario": true
-   },
-   "horarioTexto": "19:30 horas",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 20000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/72d97ebbbbbd1d66c0967cbea23d79ef.jpg",
-   "imagenLocal": "assets/img/mori-soy-el-unico-que-no-me-conozco.jpg",
-   "huellaImagen": "2f96bd1e057b2256603a804008ef2b8c1bc40e6e",
-   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
-   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
    }
   },
   {
@@ -411,164 +317,6 @@
     "id": "puente",
     "nombre": "Teatro del Puente",
     "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "nescafe-el-cascanueces",
-   "titulo": "El Cascanueces",
-   "subtitulo": null,
-   "sinopsis": "No se permite el ingreso a la sala una vez iniciada la función . En caso de llegar después del comienzo del espectáculo, sólo podrá ingresar en el intermedio.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Sara Nieto",
-   "dramaturgo": null,
-   "elenco": [],
-   "duracion": 100,
-   "edad": 5,
-   "sala": {
-    "nombre": "Teatro Nescafé de las Artes",
-    "comuna": "Providencia",
-    "direccion": "Manuel Montt 032",
-    "metro": "—",
-    "mapa": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-20",
-    "hasta": "2026-12-20",
-    "dias": [
-     0
-    ]
-   },
-   "horarioTexto": "9 al 20 de diciembre",
-   "precios": [],
-   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2024/11/El-Cascanueces-tna.jpg",
-   "imagenLocal": "assets/img/nescafe-el-cascanueces.jpg",
-   "huellaImagen": "2187e4950898c813c4b6e6819500aa9e3d9b57f2",
-   "entradas": "https://www.ticketmaster.cl/event/el-cascanueces-teatro-nescafe-de-las-artes",
-   "url": "https://www.teatro-nescafe-delasartes.cl/evento/el-cascanueces/",
-   "fuente": {
-    "id": "nescafe",
-    "nombre": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
-   }
-  },
-  {
-   "id": "mori-gran-gala-de-ballet-cascanueces-y-otros-grandes-clasicos",
-   "titulo": "Gran Gala de Ballet: Cascanueces y otros Grandes Clásicos",
-   "subtitulo": null,
-   "sinopsis": "Para despedir el año con lo mejor de la danza, el BAM presenta la Gran Gala de Ballet: Cascanueces y otros Grandes Clásicos, una función de temporada que reúne los pasajes más emblemáticos del repertorio clásico universal junto a piezas originales de creación contemporánea. Del virtuosismo de las obras más queridas a la frescura de propuestas nuevas, el programa lleva a escena un ballet que honra su tradición y a la vez se renueva. Esta gala invita a disfrutar de una experiencia artística accesible para todo tipo de público.",
-   "genero": "danza",
-   "compania": "Corporación Ballet de Arte Moderno (BAM)",
-   "director": "Luis Duque",
-   "dramaturgo": null,
-   "elenco": [
-    "Alonso Villanueva"
-   ],
-   "duracion": 55,
-   "edad": 9,
-   "sala": {
-    "nombre": "Teatro Mori Parque Arauco",
-    "comuna": "Las Condes",
-    "direccion": "Av. Kennedy 5413, nivel 3",
-    "metro": "Manquehue (L1)",
-    "mapa": "Teatro Mori Parque Arauco",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-20",
-    "hasta": "2026-12-20",
-    "dias": [
-     0,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "20:00",
-     "5": "20:00",
-     "6": "20:00"
-    }
-   },
-   "horarioTexto": "Viernes, sábado y domingo a las 20:00 h",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 18000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 9000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/1dbe528c2a04b10b73c9fc56a438392d.jpg",
-   "imagenLocal": "assets/img/mori-gran-gala-de-ballet-cascanueces-y-otros-grandes-clasicos.jpg",
-   "huellaImagen": "c730152bb5a9dd9e0b53f36cc36825f843e7f8e3",
-   "entradas": "https://teatromori.cl/obra/GalaBAM1/gran-gala-de-ballet--cascanueces-y-otros-grandes-clasicos-",
-   "url": "https://teatromori.cl/obra/GalaBAM1/gran-gala-de-ballet--cascanueces-y-otros-grandes-clasicos-",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
-   }
-  },
-  {
-   "id": "mori-los-duendes-y-un-regalo-para-santa",
-   "titulo": "Los duendes y un regalo para Santa",
-   "subtitulo": null,
-   "sinopsis": "Los duendes del Viejito Pascuero están preocupados: él reparte regalos a todos, pero nunca recibe ninguno. Deciden entonces, sorprenderlo con un obsequio inolvidable, aunque ponerse de acuerdo resulta un desafío. Entre enredos, intentos fallidos y canciones navideñas, descubren que el mejor regalo no es el perfecto, sino el que nace del cariño y se comparte.",
-   "genero": "drama",
-   "compania": "Premiere Teatro",
-   "director": null,
-   "dramaturgo": "Daniela Fernán",
-   "elenco": [
-    "Sofi Solís Canales"
-   ],
-   "duracion": 60,
-   "edad": null,
-   "sala": {
-    "nombre": "Teatro Mori Bellavista",
-    "comuna": "Providencia",
-    "direccion": "Constitución 183",
-    "metro": "Baquedano (L1/L5)",
-    "mapa": "Teatro Mori Bellavista",
-    "sitio": "https://teatromori.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-20",
-    "hasta": "2026-12-20",
-    "dias": [
-     0,
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "16:00",
-     "4": "18:00",
-     "5": "18:00",
-     "6": "16:00"
-    }
-   },
-   "horarioTexto": "Jueves y Viernes a las 18:00 hrs Sábado y domingo a las 16:00 hrs",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 8000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6000
-    }
-   ],
-   "imagen": "https://teatromori.cl/mini/268x372xS/48df94aff74a24038b6e0d1549568754.jpg",
-   "imagenLocal": "assets/img/mori-los-duendes-y-un-regalo-para-santa.jpg",
-   "huellaImagen": "0c165cbc5304276b4b6ae6fc63ed6cb5bfac889a",
-   "entradas": "https://teatromori.cl/obra/caIZR4em/los-duendes-y-un-regalo-para-santa",
-   "url": "https://teatromori.cl/obra/caIZR4em/los-duendes-y-un-regalo-para-santa",
-   "fuente": {
-    "id": "mori",
-    "nombre": "Teatro Mori",
-    "sitio": "https://teatromori.cl"
    }
   },
   {
