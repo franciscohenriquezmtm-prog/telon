@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T00:53:24.976Z",
+ "actualizado": "2026-12-21T20:04:38.687Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -55,7 +55,7 @@
    "id": "puente",
    "nombre": "Teatro del Puente",
    "sitio": "https://teatrodelpuente.cl",
-   "obras": 4,
+   "obras": 5,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
    "obras": 15,
-   "error": null
+   "error": "https://teatrozoco.cl/wp-json/wp/v2/evento?per_page=50&status=publish → HTTP 500"
   }
  ],
  "obras": [
@@ -307,6 +307,51 @@
     }
    },
    "horarioTexto": "4 funciones — 20:00 h",
+   "precios": [],
+   "imagen": null,
+   "imagenLocal": null,
+   "huellaImagen": null,
+   "entradas": "https://teatrodelpuente.cl/venta-de-entradas/",
+   "url": "https://teatrodelpuente.cl/cartelera/",
+   "fuente": {
+    "id": "puente",
+    "nombre": "Teatro del Puente",
+    "sitio": "https://teatrodelpuente.cl"
+   }
+  },
+  {
+   "id": "puente-muestra-egreso-toy-story",
+   "titulo": "Muestra egreso Toy Story",
+   "subtitulo": null,
+   "sinopsis": "",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro del Puente",
+    "comuna": "Santiago Centro",
+    "direccion": "Parque Forestal s/n, entre los puentes Pío Nono y Purísima",
+    "metro": "Baquedano (L1/L5)",
+    "mapa": "Teatro del Puente, Santiago",
+    "sitio": "https://teatrodelpuente.cl"
+   },
+   "temporada": {
+    "desde": "2026-12-20",
+    "hasta": "2027-01-20",
+    "dias": [
+     0,
+     3
+    ],
+    "horas": {
+     "0": "13:00",
+     "3": "13:00"
+    }
+   },
+   "horarioTexto": "2 funciones — 13:00 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -2212,9 +2257,9 @@
    }
   },
   {
-   "id": "gam-cabeza-de-elefante-fitam-2027",
-   "titulo": "Cabeza de elefante: FITAM 2027",
-   "subtitulo": "FITAM 2027",
+   "id": "gam-cabeza-de-elefante-fitam-festival-internacional-teatro-a-mil",
+   "titulo": "Cabeza de elefante (FITAM): Festival Internacional Teatro a Mil 2027",
+   "subtitulo": "Festival Internacional Teatro a Mil 2027",
    "sinopsis": "Un montaje de la compañía Silencio Blanco que narra la transformación de un hombre que pierde la memoria y su identidad hasta convertirse simbólicamente en u...",
    "genero": "drama",
    "compania": "Silencio Blanco",
@@ -2254,7 +2299,7 @@
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
+   "huellaImagen": "9a565cfb1800b42cc54948eabcbef879971159d1",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/cabeza-de-elefante-FITAM2027",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante-fitam2027/",
    "fuente": {
@@ -2264,9 +2309,9 @@
    }
   },
   {
-   "id": "gam-cabeza-de-elefante-fitam-2027",
-   "titulo": "Cabeza de elefante: FITAM 2027",
-   "subtitulo": "FITAM 2027",
+   "id": "gam-cabeza-de-elefante-fitam-festival-internacional-teatro-a-mil",
+   "titulo": "Cabeza de elefante (FITAM): Festival Internacional Teatro a Mil 2027",
+   "subtitulo": "Festival Internacional Teatro a Mil 2027",
    "sinopsis": "Un montaje de la compañía Silencio Blanco que narra la transformación de un hombre que pierde la memoria y su identidad hasta convertirse simbólicamente en u...",
    "genero": "drama",
    "compania": "Silencio Blanco",
@@ -2306,7 +2351,7 @@
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "d752008c4d81a065977d741a7d3a7877ccd95379",
+   "huellaImagen": "9a565cfb1800b42cc54948eabcbef879971159d1",
    "entradas": "https://teatro-a-mil.ticketplus.cl/events/cabeza-de-elefante-FITAM2027",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/cabeza-de-elefante-fitam2027/",
    "fuente": {
@@ -3427,7 +3472,7 @@
    "id": "gam-ayudandole-a-sentir",
    "titulo": "Ayudándole a sentir",
    "subtitulo": "Coproducción GAM",
-   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra dirigida a...",
+   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra para toda ...",
    "genero": "drama",
    "compania": "Ayudándole a sentir",
    "director": "Juan Pablo Peragallo",
@@ -3439,7 +3484,7 @@
     "Natalia Valladares",
     "N icolás Poblete"
    ],
-   "duracion": null,
+   "duracion": 60,
    "edad": 0,
    "sala": {
     "nombre": "Centro GAM — Sala A2",
@@ -3465,7 +3510,7 @@
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "444685437a5f33974b3254e8727a17d3dc19a037",
+   "huellaImagen": "fc71a9e45ce6637f76552d5e362cf78b18ebee45",
    "entradas": "https://gam.ticketplus.cl/events/ayudandole-a-sentir?referal_name=gamcl",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/ayud%C3%A1ndole-a-sentir/",
    "fuente": {
@@ -3478,7 +3523,7 @@
    "id": "gam-ayudandole-a-sentir",
    "titulo": "Ayudándole a sentir",
    "subtitulo": "Coproducción GAM",
-   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra dirigida a...",
+   "sinopsis": "Un viaje escénico lúdico y conmovedor por la infancia de Violeta Parra. Dirigida por Juan Pablo Peragallo y escrita por Manuela Infante, esta obra para toda ...",
    "genero": "drama",
    "compania": "Ayudándole a sentir",
    "director": "Juan Pablo Peragallo",
@@ -3490,7 +3535,7 @@
     "Natalia Valladares",
     "N icolás Poblete"
    ],
-   "duracion": null,
+   "duracion": 60,
    "edad": 0,
    "sala": {
     "nombre": "Centro GAM — Sala A2",
@@ -3516,7 +3561,7 @@
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "444685437a5f33974b3254e8727a17d3dc19a037",
+   "huellaImagen": "fc71a9e45ce6637f76552d5e362cf78b18ebee45",
    "entradas": "https://gam.ticketplus.cl/events/ayudandole-a-sentir?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/ayud%C3%A1ndole-a-sentir/",
    "fuente": {
@@ -3590,7 +3635,7 @@
    "director": "Santiago Tobar",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": 50,
+   "duracion": 55,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala N1",
@@ -3641,7 +3686,7 @@
    "director": "Santiago Tobar",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": 50,
+   "duracion": 55,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala N1",
@@ -3688,11 +3733,11 @@
    "subtitulo": null,
    "sinopsis": "Una excavación coreográfica que explora la memoria y el acto de desenterrar. Seis intérpretes invitan al público a ser testigo sensible de un viaje de recono...",
    "genero": "danza",
-   "compania": "Colectivo Núcleo Creativo",
+   "compania": "Exhumar",
    "director": "Daniella Santibáñez",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -3729,11 +3774,19 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5850
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "cef69d867a53d16e672bf183915990f7111394c1",
+   "huellaImagen": "3c6e40862d95e2776db7427d7ffd737c7dd6a58e",
    "entradas": "https://gam.ticketplus.cl/events/exumar?referal_name=gamcl",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/exhumar/",
    "fuente": {
@@ -3748,11 +3801,11 @@
    "subtitulo": null,
    "sinopsis": "Una excavación coreográfica que explora la memoria y el acto de desenterrar. Seis intérpretes invitan al público a ser testigo sensible de un viaje de recono...",
    "genero": "danza",
-   "compania": "Colectivo Núcleo Creativo",
+   "compania": "Exhumar",
    "director": "Daniella Santibáñez",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -3789,11 +3842,19 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5850
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "cef69d867a53d16e672bf183915990f7111394c1",
+   "huellaImagen": "3c6e40862d95e2776db7427d7ffd737c7dd6a58e",
    "entradas": "https://gam.ticketplus.cl/events/exumar?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/exhumar/",
    "fuente": {
@@ -3815,7 +3876,7 @@
     "María Izquierdo",
     "Elvira López Alfonso"
    ],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala A1",
@@ -3846,6 +3907,10 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
@@ -3872,7 +3937,7 @@
     "María Izquierdo",
     "Elvira López Alfonso"
    ],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala A1",
@@ -3903,6 +3968,10 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
@@ -3922,11 +3991,11 @@
    "subtitulo": null,
    "sinopsis": "Una reflexión sobre el viaje humano de transformación, que explora el vínculo entre identidad, memoria, naturaleza y pertenencia. A través de un lenguaje cor...",
    "genero": "danza",
-   "compania": "Human Roots Dance Project",
-   "director": "Karlee Marie Vadalabene-Donley y Gonzalo López Soto",
+   "compania": "Human Roots Dance Proyect",
+   "director": "Karlee Marie Vadalabene-Donley y Gonzalo Moisés López Soto Bailarines",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -3938,13 +4007,15 @@
    },
    "temporada": {
     "desde": "2027-04-01",
-    "hasta": "2027-04-10",
+    "hasta": "2027-04-11",
     "dias": [
+     0,
      4,
      5,
      6
     ],
     "horas": {
+     "0": "18:00",
      "4": "19:00",
      "5": "19:00",
      "6": "19:00"
@@ -3959,11 +4030,19 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5850
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "28ccc63bfecf79a8bef110b80c5e5f9fe98d409c",
+   "huellaImagen": "c7c627c69e68f73c6482484ec433f6a2bda8ff7f",
    "entradas": "https://gam.ticketplus.cl/events/back-home-27?referal_name=gamcl",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/back-home/",
    "fuente": {
@@ -3978,11 +4057,11 @@
    "subtitulo": null,
    "sinopsis": "Una reflexión sobre el viaje humano de transformación, que explora el vínculo entre identidad, memoria, naturaleza y pertenencia. A través de un lenguaje cor...",
    "genero": "danza",
-   "compania": "Human Roots Dance Project",
-   "director": "Karlee Marie Vadalabene-Donley y Gonzalo López Soto",
+   "compania": "Human Roots Dance Proyect",
+   "director": "Karlee Marie Vadalabene-Donley y Gonzalo Moisés López Soto Bailarines",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 60,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -3994,13 +4073,15 @@
    },
    "temporada": {
     "desde": "2027-04-01",
-    "hasta": "2027-04-10",
+    "hasta": "2027-04-11",
     "dias": [
+     0,
      4,
      5,
      6
     ],
     "horas": {
+     "0": "18:00",
      "4": "19:00",
      "5": "19:00",
      "6": "19:00"
@@ -4015,11 +4096,19 @@
     {
      "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 6300
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5850
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 5400
     }
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "28ccc63bfecf79a8bef110b80c5e5f9fe98d409c",
+   "huellaImagen": "c7c627c69e68f73c6482484ec433f6a2bda8ff7f",
    "entradas": "https://gam.ticketplus.cl/events/back-home-27?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/back-home/",
    "fuente": {
@@ -4064,7 +4153,7 @@
      "5": "19:30"
     }
    },
-   "horarioTexto": "Vi — 19.30 h",
+   "horarioTexto": "Vi— 19.30 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -4113,7 +4202,7 @@
      "5": "19:30"
     }
    },
-   "horarioTexto": "Vi — 19.30 h",
+   "horarioTexto": "Vi— 19.30 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
