@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:04:38.687Z",
+ "actualizado": "2026-12-22T03:00:24.319Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-21 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-22 → fetch failed"
   },
   {
    "id": "mori",
@@ -70,7 +70,7 @@
    "nombre": "Centro para las Artes Zoco",
    "sitio": "https://teatrozoco.cl",
    "obras": 15,
-   "error": "https://teatrozoco.cl/wp-json/wp/v2/evento?per_page=50&status=publish → HTTP 500"
+   "error": null
   }
  ],
  "obras": [
@@ -3305,7 +3305,7 @@
     "hasta": "2027-03-23",
     "sinHorario": true
    },
-   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
+   "horarioTexto": "Funciones: del 8 al 23 de marzo · Horario: 20:00 hrs. · Recomendada para mayores de 14 años",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2023/05/Captura-de-Pantalla-2023-05-02-a-las-11.36.51-1024x573.png",
    "imagenLocal": "assets/img/zoco-la-madriguera.png",
@@ -5201,7 +5201,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs · MENORES DE 30 AÑOS",
+   "horarioTexto": "14 de mayo al 21 de junio · jueves a sábado 19:30 hrs, domingo 18:00 hrs",
    "precios": [],
    "imagen": "https://teatrozoco.cl/wp-content/uploads/2025/12/AficheFinal_ElQuintoPaso_adaptado-scaled.jpg",
    "imagenLocal": "assets/img/zoco-el-quinto-paso.jpg",
@@ -5255,9 +5255,9 @@
    },
    "horarioTexto": "Temporada desde el viernes 16 de mayo al domingo 15 de junio. · De jueves a sábado a las 20.00 hrs y domingo a las 19.00 hrs. · Recomendada para mayores de 14 años · Av. la Dehesa 1500, Lo Barnechea.",
    "precios": [],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2025/01/9_PAGWEB-1024x553.png",
-   "imagenLocal": "assets/img/zoco-casa-de-munecas.png",
-   "huellaImagen": "34bd52dcf91959b70d4903f9af8faf955617b248",
+   "imagen": "https://teatrozoco.cl/wp-content/uploads/2025/01/9_PAGWEB-300x162.png",
+   "imagenLocal": null,
+   "huellaImagen": null,
    "entradas": "https://teatrozoco.cl/evento/casa-de-munecas/",
    "url": "https://teatrozoco.cl/evento/casa-de-munecas/",
    "fuente": {
@@ -6233,9 +6233,9 @@
    },
    "horarioTexto": "Temporada desde el viernes 4 de julio al domingo 10 de agosto. · De jueves a sábado a las 20.00 hrs y domingo a las 19.00 hrs. · Recomendada para mayores de 14 años. · Av. la Dehesa 1500, Lo Barnechea.",
    "precios": [],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/12/3___.png",
-   "imagenLocal": "assets/img/zoco-recuerdame-mi-vida.png",
-   "huellaImagen": "36404b07b6d0242ea08f92a7b8612bfe7a3858bd",
+   "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/12/3___-169x300.png",
+   "imagenLocal": null,
+   "huellaImagen": null,
    "entradas": "https://teatrozoco.cl/evento/recuerdame-mi-vida/",
    "url": "https://teatrozoco.cl/evento/recuerdame-mi-vida/",
    "fuente": {
@@ -6496,11 +6496,11 @@
      "6": "20:00"
     }
    },
-   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años · MENORES DE 30 AÑOS",
+   "horarioTexto": "Temporada: 19 de julio al 25 de agosto · Funciones jueves, viernes y sábado a las 20h y domingo a las 19h · Recomendada para mayores de 14 años",
    "precios": [],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/05/Captura-de-pantalla-2024-05-14-a-las-16.45.28.png",
-   "imagenLocal": "assets/img/zoco-la-prueba.png",
-   "huellaImagen": "379e9bba6a1772afab2c801cc41061ce2c69fac6",
+   "imagen": "/wp-content/uploads/2024/05/Captura-de-pantalla-2024-05-14-a-las-16.45.28-215x300.png",
+   "imagenLocal": null,
+   "huellaImagen": null,
    "entradas": "https://teatrozoco.cl/evento/la-prueba/",
    "url": "https://teatrozoco.cl/evento/la-prueba/",
    "fuente": {
@@ -6957,9 +6957,9 @@
      "valor": 8000
     }
    ],
-   "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/05/00_Afiche-Final-Honor-655x1024.png",
-   "imagenLocal": "assets/img/zoco-honor.png",
-   "huellaImagen": "a048b25fd3567d33509ff53dc0d4d8dd1022ff2a",
+   "imagen": "https://teatrozoco.cl/wp-content/uploads/2024/05/00_Afiche-Final-Honor-192x300.png",
+   "imagenLocal": null,
+   "huellaImagen": null,
    "entradas": "https://teatrozoco.cl/evento/honor/",
    "url": "https://teatrozoco.cl/evento/honor/",
    "fuente": {
