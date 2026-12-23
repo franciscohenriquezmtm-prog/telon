@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T17:52:42.179Z",
+ "actualizado": "2026-12-23T01:54:55.579Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-22 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-23 → fetch failed"
   },
   {
    "id": "mori",
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 13,
+   "obras": 14,
    "error": null
   },
   {
@@ -3983,6 +3983,47 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "nescafe-la-sole",
+   "titulo": "La Sole",
+   "subtitulo": null,
+   "sinopsis": "Lo que debería ser un día de celebración se transforma en una jornada incómoda, absurda y reveladora, donde la Sole intenta sostener su mundo mientras todo comienza a tambalear.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Paloma Larraín",
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 30,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Nescafé de las Artes",
+    "comuna": "Providencia",
+    "direccion": "Manuel Montt 032",
+    "metro": "—",
+    "mapa": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-29",
+    "hasta": "2027-03-30",
+    "dias": [
+     1,
+     2
+    ]
+   },
+   "horarioTexto": "29 y 30 de marzo - 20:00 horas",
+   "precios": [],
+   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2026/04/2026_05_19_la-sole_s.jpg",
+   "imagenLocal": "assets/img/nescafe-la-sole.jpg",
+   "huellaImagen": "652cf25534116bf43eb17f1c529c717a25504297",
+   "entradas": "https://www.ticketmaster.cl/event/la-sole-picante-pero-feliz-teatro-nescafe-de-las-artes",
+   "url": "https://www.teatro-nescafe-delasartes.cl/evento/la-sole-picante-pero-feliz/",
+   "fuente": {
+    "id": "nescafe",
+    "nombre": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
    }
   },
   {
