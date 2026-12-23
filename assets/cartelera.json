@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-23T01:54:55.579Z",
+ "actualizado": "2026-12-23T17:43:53.787Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
    "id": "gam",
    "nombre": "Centro GAM",
    "sitio": "https://www.gam.cl",
-   "obras": 89,
+   "obras": 87,
    "error": null
   },
   {
@@ -14,13 +14,13 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-23 → fetch failed"
+   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
   },
   {
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 6,
+   "obras": 7,
    "error": null
   },
   {
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 14,
+   "obras": 15,
    "error": null
   },
   {
@@ -3275,6 +3275,56 @@
    }
   },
   {
+   "id": "mori-soy-el-unico-que-no-me-conozco",
+   "titulo": "Soy el único que no me conozco",
+   "subtitulo": null,
+   "sinopsis": "Felipe Izquierdo regresa con una hora de stand up que parte de la sospecha de que todo podría ser parte de un complot. Si todos parecen tener tan claro quién es Felipe Izquierdo, ¿por qué él sigue sin averiguarlo? Solo frente al público, el comediante ensaya una explicación para el desconcierto que le provoca la vida cotidiana y lleva esa sospecha cada vez más lejos.",
+   "genero": "humor",
+   "compania": null,
+   "director": "Felipe Izquierdo",
+   "dramaturgo": null,
+   "elenco": [
+    "Felipe Izquierdo"
+   ],
+   "duracion": 60,
+   "edad": 15,
+   "sala": {
+    "nombre": "Teatro Mori Vitacura",
+    "comuna": "Vitacura",
+    "direccion": "Av. Nueva Costanera 3736",
+    "metro": "—",
+    "mapa": "Teatro Mori Vitacura",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-31",
+    "hasta": "2027-01-31",
+    "dias": [
+     0
+    ],
+    "horas": {
+     "0": "19:30"
+    }
+   },
+   "horarioTexto": "Domingos a las 19:30 hrs",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 20000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/72d97ebbbbbd1d66c0967cbea23d79ef.jpg",
+   "imagenLocal": "assets/img/mori-soy-el-unico-que-no-me-conozco.jpg",
+   "huellaImagen": "2f96bd1e057b2256603a804008ef2b8c1bc40e6e",
+   "entradas": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
+   "url": "https://teatromori.cl/obra/wGMfZ9vb/soy-el-unico-que-no-me-conozco",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
+   }
+  },
+  {
    "id": "zoco-la-madriguera",
    "titulo": "LA MADRIGUERA",
    "subtitulo": null,
@@ -6385,118 +6435,6 @@
    }
   },
   {
-   "id": "gam-aqui",
-   "titulo": "Aquí",
-   "subtitulo": null,
-   "sinopsis": "A fines de los 90, los hermanos Antonio y Ana viven en la casa de su abuelo, un lugar a ratos fantasmal y a ratos mágico. Con imaginación hablan con un carac...",
-   "genero": "drama",
-   "compania": "Aquí",
-   "director": "Juan Pablo Corvalán y Carla Romero",
-   "dramaturgo": "Carla Romero",
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala B1",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2027-07-16",
-    "hasta": "2027-08-01",
-    "dias": [
-     0,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "17:00",
-     "5": "19:00",
-     "6": "17:00"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": "1663639c643638c94aee1b50e4d84712add792f4",
-   "entradas": "https://gam.ticketplus.cl/events/aqui?referal_name=gamcl",
-   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/aqui/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "gam-aqui",
-   "titulo": "Aquí",
-   "subtitulo": null,
-   "sinopsis": "A fines de los 90, los hermanos Antonio y Ana viven en la casa de su abuelo, un lugar a ratos fantasmal y a ratos mágico. Con imaginación hablan con un carac...",
-   "genero": "drama",
-   "compania": "Aquí",
-   "director": "Juan Pablo Corvalán y Carla Romero",
-   "dramaturgo": "Carla Romero",
-   "elenco": [],
-   "duracion": null,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala B1",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2027-07-16",
-    "hasta": "2027-08-01",
-    "dias": [
-     0,
-     5,
-     6
-    ],
-    "horas": {
-     "0": "17:00",
-     "5": "19:00",
-     "6": "17:00"
-    }
-   },
-   "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": "1663639c643638c94aee1b50e4d84712add792f4",
-   "entradas": "https://gam.ticketplus.cl/events/aqui?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/aqui/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
    "id": "zoco-la-prueba",
    "titulo": "LA PRUEBA",
    "subtitulo": null,
@@ -6660,6 +6598,46 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "nescafe-joaquin-caserza",
+   "titulo": "Joaquín Caserza",
+   "subtitulo": null,
+   "sinopsis": "Joaquín Caserza llega por primera vez al TEATRO NESCAFÉ DE LAS ARTES con el espectáculo “Conversaciones con mi mente”, el lunes 9 de agosto.",
+   "genero": "drama",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": 30,
+   "edad": 12,
+   "sala": {
+    "nombre": "Teatro Nescafé de las Artes",
+    "comuna": "Providencia",
+    "direccion": "Manuel Montt 032",
+    "metro": "—",
+    "mapa": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   },
+   "temporada": {
+    "desde": "2027-08-09",
+    "hasta": "2027-08-09",
+    "dias": [
+     1
+    ]
+   },
+   "horarioTexto": "9 de agosto - 20:00 horas",
+   "precios": [],
+   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2026/12/2027_08_09_joaquin-caserza_s.jpg",
+   "imagenLocal": "assets/img/nescafe-joaquin-caserza.jpg",
+   "huellaImagen": "f66c19f08599e68300b0419f55346c0b564c904c",
+   "entradas": "https://www.ticketmaster.cl/event/joaquin-caserza-teatro-nescafe-de-las-artes",
+   "url": "https://www.teatro-nescafe-delasartes.cl/evento/joaquin-caserza/",
+   "fuente": {
+    "id": "nescafe",
+    "nombre": "Teatro Nescafé de las Artes",
+    "sitio": "https://www.teatro-nescafe-delasartes.cl"
    }
   },
   {
