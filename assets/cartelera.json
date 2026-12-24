@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:06:11.281Z",
+ "actualizado": "2026-12-24T17:33:26.100Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -48,7 +48,7 @@
    "id": "finisterrae",
    "nombre": "Teatro Finis Terrae",
    "sitio": "https://teatrofinisterrae.cl",
-   "obras": 4,
+   "obras": 7,
    "error": null
   },
   {
@@ -5124,7 +5124,7 @@
    "id": "finisterrae-inter-alia",
    "titulo": "INTER ALIA",
    "subtitulo": null,
-   "sinopsis": "Inter Alia debutó a mediados de 2025 en el National London Theatre y se consagró en el West End, donde Rosamund Pike ganó el Premio Olivier a Mejor Actriz por el rol protagónico. El montaje inglés se presentará eb Broadway en noviembre de 2026, pero Chile se adelantó a ese estreno. La versión de Pablo Halpern, fue la primera adaptación internacional del texto, y el público santiaguino pudo ver la obra antes que el de Nueva York.",
+   "sinopsis": "Inter Alia debutó a mediados de 2025 en el National London Theatre y se consagró en el West End, donde Rosamund Pike ganó el Premio Olivier a Mejor Actriz por el rol protagónico. La versión de Pablo Halpern, es la primera adaptación internacional del texto, y el público santiaguino pudo ver la obra antes que el de Nueva York.",
    "genero": "drama",
    "compania": null,
    "director": "Pablo Halpern",
@@ -6482,6 +6482,79 @@
    }
   },
   {
+   "id": "finisterrae-efecto-bergman",
+   "titulo": "Efecto Bergman",
+   "subtitulo": null,
+   "sinopsis": "Estreno | Producción Finis Terrae El Efecto Bergman es un fascinante juego de espejos entre la realidad y la ficción, un viaje hacia las profundidades del alma humana, guiado magistralmente por la pluma de De la Parra.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Luis Ureta",
+   "dramaturgo": null,
+   "elenco": [
+    "Paulina García",
+    "Nicolás Saavedra"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-07-01",
+    "hasta": "2027-08-01",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/El_efecto_Bergman_web_1600x900.jpg",
+   "imagenLocal": "assets/img/finisterrae-efecto-bergman.jpg",
+   "huellaImagen": "8db3bde5f719d5d5395e310c5036c268bdf2ee8b",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/efecto-bergman/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
+   }
+  },
+  {
    "id": "gam-la-pergola-de-las-flores",
    "titulo": "La pérgola de las flores",
    "subtitulo": null,
@@ -7205,6 +7278,86 @@
    }
   },
   {
+   "id": "finisterrae-mil-vidas",
+   "titulo": "Mil Vidas",
+   "subtitulo": null,
+   "sinopsis": "Memoria, oficio y escena",
+   "genero": "drama",
+   "compania": null,
+   "director": "Marco Antonio de la Parra y Verónica Díaz-Muñiz",
+   "dramaturgo": null,
+   "elenco": [
+    "Humberto Gallardo",
+    "Mariana Prat",
+    "Diana Sanz",
+    "Luz Jiménez",
+    "Hugo Medina",
+    "Elsa Poblete",
+    "Rosa Ramírez",
+    "Carola Serrano",
+    "Gloria Canales"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-02",
+    "hasta": "2027-09-05",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Mil-Vidas_103.jpeg",
+   "imagenLocal": "assets/img/finisterrae-mil-vidas.jpeg",
+   "huellaImagen": "b45a8c3dd123bb466292c9fc6bb7234d582fe0a0",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/mil-vidas/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
+   }
+  },
+  {
    "id": "zoco-honor",
    "titulo": "HONOR",
    "subtitulo": null,
@@ -7484,6 +7637,80 @@
     "id": "nescafe",
     "nombre": "Teatro Nescafé de las Artes",
     "sitio": "https://www.teatro-nescafe-delasartes.cl"
+   }
+  },
+  {
+   "id": "finisterrae-hamlet",
+   "titulo": "Hamlet",
+   "subtitulo": null,
+   "sinopsis": "Estreno | Producción Finis Terrae Proyecto Teatro Universitario Finis Terrae – Ministerio de las Culturas, las Artes y el Patrimonio. (Realización sujeta a la adjudicación del Fondo de Teatros Universitarios 2027)",
+   "genero": "drama",
+   "compania": null,
+   "director": "Francisco Krebs",
+   "dramaturgo": null,
+   "elenco": [
+    "Felipe Zepeda",
+    "Octavia Bernasconi",
+    "Paola Volpato"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-09-30",
+    "hasta": "2027-10-30",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Hamlet.jpeg",
+   "imagenLocal": "assets/img/finisterrae-hamlet.jpeg",
+   "huellaImagen": "86086bde22066025b3a046b0b4bf33d04c0fc5bc",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/hamlet/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
    }
   },
   {
