@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T17:43:53.787Z",
+ "actualizado": "2026-12-24T02:06:11.281Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-24 → fetch failed"
   },
   {
    "id": "mori",
@@ -48,7 +48,7 @@
    "id": "finisterrae",
    "nombre": "Teatro Finis Terrae",
    "sitio": "https://teatrofinisterrae.cl",
-   "obras": 0,
+   "obras": 4,
    "error": null
   },
   {
@@ -841,14 +841,16 @@
     "hasta": "2027-01-21",
     "dias": [
      2,
-     3
+     3,
+     4
     ],
     "horas": {
      "2": "18:30",
-     "3": "18:30"
+     "3": "18:30",
+     "4": "18:30"
     }
    },
-   "horarioTexto": "Ma y Mi — 18.30 h",
+   "horarioTexto": "Ma a Ju — 18.30 h",
    "precios": [
     {
      "tipo": "General",
@@ -861,8 +863,8 @@
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "8c96cc13b997f7f05c48106c38bc652adca297f8",
-   "entradas": "https://teatro-a-mil.ticketplus.cl/events/wunelfe-lucero-del-amanecer-FITAM2027",
+   "huellaImagen": "040a77106cb2c730d6e002aeeffca1349ee0b017",
+   "entradas": "https://www.teatroamil.cl/catalogo-obras/wu%C3%B1elfe-lucero-del-amanecer/",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/wunelfe-lucero-del-amanecer/",
    "fuente": {
     "id": "gam",
@@ -895,14 +897,16 @@
     "hasta": "2027-01-21",
     "dias": [
      2,
-     3
+     3,
+     4
     ],
     "horas": {
      "2": "18:30",
-     "3": "18:30"
+     "3": "18:30",
+     "4": "18:30"
     }
    },
-   "horarioTexto": "Ma y Mi — 18.30 h",
+   "horarioTexto": "Ma a Ju — 18.30 h",
    "precios": [
     {
      "tipo": "General",
@@ -915,8 +919,8 @@
    ],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "8c96cc13b997f7f05c48106c38bc652adca297f8",
-   "entradas": "https://teatro-a-mil.ticketplus.cl/events/wunelfe-lucero-del-amanecer-FITAM2027",
+   "huellaImagen": "040a77106cb2c730d6e002aeeffca1349ee0b017",
+   "entradas": "https://www.teatroamil.cl/catalogo-obras/wu%C3%B1elfe-lucero-del-amanecer/",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/wunelfe-lucero-del-amanecer/",
    "fuente": {
     "id": "gam",
@@ -3427,6 +3431,80 @@
    }
   },
   {
+   "id": "finisterrae-espectros",
+   "titulo": "Espectros",
+   "subtitulo": null,
+   "sinopsis": "Dirigida por Luis Ureta y con Claudia Cabezas, Guilherme Sepúlveda, Tito Bustamante, Ignacia Sepúlveda y Nicolás Alaluf en el elenco, la adaptación del dramaturgo británico Gary Owen reformula el clásico de Henrik Ibsen para revelar cómo los secretos familiares, las herencias invisibles y las estructuras de poder siguen resonando en el presente.",
+   "genero": "clasico",
+   "compania": null,
+   "director": "Luis Ureta",
+   "dramaturgo": null,
+   "elenco": [
+    "Claudia Cabezas",
+    "Guilherme Sepúlveda",
+    "Tito Bustamante",
+    "Ignacia Sepúlveda",
+    "Nicolás Alaluf"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-03-11",
+    "hasta": "2027-04-10",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Retrato-familiar-en-sofa-crema.png",
+   "imagenLocal": "assets/img/finisterrae-espectros.png",
+   "huellaImagen": "8a3f562f779d1a606ebc0bdd728f3951f2bf1780",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/espectros/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
+   }
+  },
+  {
    "id": "zoco-la-mentira",
    "titulo": "LA MENTIRA",
    "subtitulo": null,
@@ -4503,6 +4581,76 @@
    }
   },
   {
+   "id": "finisterrae-chaika",
+   "titulo": "CHAIKA",
+   "subtitulo": null,
+   "sinopsis": "Chaika es un espectáculo para una actriz sola en escena y una marioneta que aborda la violencia de la vejez, la pérdida de la memoria, la soledad de la jubilación y la riqueza de la subjetividad humana a través de la poesía del imaginario de una actriz. La compañía tiene presencia internacional y ha llegado a más de 55.000 espectadores en más de 20 países.",
+   "genero": "titeres",
+   "compania": null,
+   "director": null,
+   "dramaturgo": null,
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-15",
+    "hasta": "2027-04-25",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Michael-Galvez_00.jpg",
+   "imagenLocal": "assets/img/finisterrae-chaika.jpg",
+   "huellaImagen": "fbf5f4affbe5a64c7099915448bc305d09c8d65f",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/chaika/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
+   }
+  },
+  {
    "id": "gam-guaguitas",
    "titulo": "Guagüitas",
    "subtitulo": null,
@@ -4970,6 +5118,80 @@
     "id": "gam",
     "nombre": "Centro GAM",
     "sitio": "https://www.gam.cl"
+   }
+  },
+  {
+   "id": "finisterrae-inter-alia",
+   "titulo": "INTER ALIA",
+   "subtitulo": null,
+   "sinopsis": "Inter Alia debutó a mediados de 2025 en el National London Theatre y se consagró en el West End, donde Rosamund Pike ganó el Premio Olivier a Mejor Actriz por el rol protagónico. El montaje inglés se presentará eb Broadway en noviembre de 2026, pero Chile se adelantó a ese estreno. La versión de Pablo Halpern, fue la primera adaptación internacional del texto, y el público santiaguino pudo ver la obra antes que el de Nueva York.",
+   "genero": "drama",
+   "compania": null,
+   "director": "Pablo Halpern",
+   "dramaturgo": null,
+   "elenco": [
+    "Paola Giannini",
+    "Nicolás Saavedra",
+    "Diego Leiva"
+   ],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-04-29",
+    "hasta": "2027-05-23",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Foto-Promocional-1008x1200-c-Daniel-Corvillon.jpg",
+   "imagenLocal": "assets/img/finisterrae-inter-alia.jpg",
+   "huellaImagen": "c0fcfdbc949a46154905931d676bce0e84038f00",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/inter-alia/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
    }
   },
   {
@@ -5499,6 +5721,76 @@
     "id": "lascondes",
     "nombre": "Teatro Municipal de Las Condes",
     "sitio": "https://www.tmlascondes.cl"
+   }
+  },
+  {
+   "id": "finisterrae-el-locutorio",
+   "titulo": "El Locutorio",
+   "subtitulo": null,
+   "sinopsis": "Estreno | Producción Finis Terrae Proyecto Teatro Universitario Finis Terrae – Ministerio de las Culturas, las Artes y el Patrimonio. (Realización sujeta a la adjudicación del Fondo de Teatros Universitarios 2027)",
+   "genero": "drama",
+   "compania": null,
+   "director": "Ana Luz Ormazábal",
+   "dramaturgo": "Jorge Díaz",
+   "elenco": [],
+   "duracion": null,
+   "edad": null,
+   "sala": {
+    "nombre": "Teatro Finis Terrae",
+    "comuna": "Providencia",
+    "direccion": "Av. Pocuro 1935",
+    "metro": "—",
+    "mapa": "Teatro Finis Terrae, Providencia",
+    "sitio": "https://teatrofinisterrae.cl"
+   },
+   "temporada": {
+    "desde": "2027-05-27",
+    "hasta": "2027-06-27",
+    "dias": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "0": "19:00",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "19:00"
+    }
+   },
+   "horarioTexto": null,
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 15000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 11500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 10500
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 9000
+    },
+    {
+     "tipo": "Convenio",
+     "valor": 7500
+    }
+   ],
+   "imagen": "https://teatrofinisterrae.cl/wp-content/uploads/2026/12/Jorge_Diaz_web_1600x900.jpg",
+   "imagenLocal": "assets/img/finisterrae-el-locutorio.jpg",
+   "huellaImagen": "dd3c7449db47a5d837c59cef0db81d2117f4f22d",
+   "entradas": null,
+   "url": "https://teatrofinisterrae.cl/evento/el-locutorio/",
+   "fuente": {
+    "id": "finisterrae",
+    "nombre": "Teatro Finis Terrae",
+    "sitio": "https://teatrofinisterrae.cl"
    }
   },
   {
