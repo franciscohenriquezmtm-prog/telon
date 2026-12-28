@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-27T17:14:22.210Z",
+ "actualizado": "2026-12-28T01:51:34.675Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
    "id": "gam",
    "nombre": "Centro GAM",
    "sitio": "https://www.gam.cl",
-   "obras": 89,
+   "obras": 87,
    "error": null
   },
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-27 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-28 → fetch failed"
   },
   {
    "id": "mori",
@@ -6096,9 +6096,9 @@
    }
   },
   {
-   "id": "gam-buscando-en-el-cuerpo",
-   "titulo": "Buscando en el cuerpo",
-   "subtitulo": null,
+   "id": "gam-buscando-en-el-cuerpo-produccion-gam",
+   "titulo": "Buscando en el cuerpo: Producción GAM",
+   "subtitulo": "Producción GAM",
    "sinopsis": "Una obra que explora el realismo mágico y surrealismo como una forma de liberar el cuerpo de la lógica cotidiana. A través de imágenes oníricas, gestos inesp...",
    "genero": "danza",
    "compania": "Buscando en el cuerpo",
@@ -6125,17 +6125,8 @@
      "0": "18:30"
     }
    },
-   "horarioTexto": "Do — 18.30 h",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
+   "horarioTexto": "Do— 18.30 h",
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
    "huellaImagen": "e32ff5345e878408fa3e5979f7f88a0e3e56e71d",
@@ -6148,9 +6139,9 @@
    }
   },
   {
-   "id": "gam-buscando-en-el-cuerpo",
-   "titulo": "Buscando en el cuerpo",
-   "subtitulo": null,
+   "id": "gam-buscando-en-el-cuerpo-produccion-gam",
+   "titulo": "Buscando en el cuerpo: Producción GAM",
+   "subtitulo": "Producción GAM",
    "sinopsis": "Una obra que explora el realismo mágico y surrealismo como una forma de liberar el cuerpo de la lógica cotidiana. A través de imágenes oníricas, gestos inesp...",
    "genero": "danza",
    "compania": "Buscando en el cuerpo",
@@ -6177,17 +6168,8 @@
      "0": "18:30"
     }
    },
-   "horarioTexto": "Do — 18.30 h",
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
+   "horarioTexto": "Do— 18.30 h",
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
    "huellaImagen": "e32ff5345e878408fa3e5979f7f88a0e3e56e71d",
@@ -6610,100 +6592,6 @@
     "id": "finisterrae",
     "nombre": "Teatro Finis Terrae",
     "sitio": "https://teatrofinisterrae.cl"
-   }
-  },
-  {
-   "id": "gam-la-pergola-de-las-flores",
-   "titulo": "La pérgola de las flores",
-   "subtitulo": null,
-   "sinopsis": "Uno de los mayores éxitos del teatro chileno vuelve a escena. A fines de los años 20, la pérgola de San Francisco está en peligro. Los planes urbanos implica...",
-   "genero": "drama",
-   "compania": "Piedad Noguera",
-   "director": "Cuti Aste",
-   "dramaturgo": "Isidora Aguirre Música original : Francisco Flores del Campo Dirección : Héctor Noguera Asistencia de dirección: María de los Ángeles Calvo Dirección Audiovisual : Carlos Moena",
-   "elenco": [],
-   "duracion": 120,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala A2",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2027-07-01",
-    "hasta": "2027-07-11",
-    "dias": [
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "4": "19:30",
-     "5": "19:30",
-     "6": "19:30"
-    }
-   },
-   "horarioTexto": "Ju a Sá — 19.30 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": "1562cf23aefd815564f82a27f574cd61cbe19690",
-   "entradas": "https://gam.ticketplus.cl/events/la-pergola-de-las-flores-2027?referal_name=gamcl",
-   "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-pergola-de-las-flores/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "gam-la-pergola-de-las-flores",
-   "titulo": "La pérgola de las flores",
-   "subtitulo": null,
-   "sinopsis": "Uno de los mayores éxitos del teatro chileno vuelve a escena. A fines de los años 20, la pérgola de San Francisco está en peligro. Los planes urbanos implica...",
-   "genero": "drama",
-   "compania": "Piedad Noguera",
-   "director": "Cuti Aste",
-   "dramaturgo": "Isidora Aguirre Música original : Francisco Flores del Campo Dirección : Héctor Noguera Asistencia de dirección: María de los Ángeles Calvo Dirección Audiovisual : Carlos Moena",
-   "elenco": [],
-   "duracion": 120,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala A2",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2027-07-01",
-    "hasta": "2027-07-11",
-    "dias": [
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "4": "19:30",
-     "5": "19:30",
-     "6": "19:30"
-    }
-   },
-   "horarioTexto": "Ju a Sá — 19.30 h",
-   "precios": [],
-   "imagen": null,
-   "imagenLocal": null,
-   "huellaImagen": "1562cf23aefd815564f82a27f574cd61cbe19690",
-   "entradas": "https://gam.ticketplus.cl/events/la-pergola-de-las-flores-2027?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-pergola-de-las-flores/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
    }
   },
   {
