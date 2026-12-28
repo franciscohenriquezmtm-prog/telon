@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-28T01:51:34.675Z",
+ "actualizado": "2026-12-28T21:18:10.510Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
    "id": "gam",
    "nombre": "Centro GAM",
    "sitio": "https://www.gam.cl",
-   "obras": 87,
+   "obras": 86,
    "error": null
   },
   {
@@ -20,7 +20,7 @@
    "id": "mori",
    "nombre": "Teatro Mori",
    "sitio": "https://teatromori.cl",
-   "obras": 7,
+   "obras": 8,
    "error": null
   },
   {
@@ -1022,6 +1022,60 @@
     "id": "teatrouc",
     "nombre": "Teatro UC",
     "sitio": "https://teatrouc.uc.cl"
+   }
+  },
+  {
+   "id": "mori-empieza-con-d-7-letras",
+   "titulo": "Empieza con D, 7 letras",
+   "subtitulo": null,
+   "sinopsis": "Hay recuerdos que aparecen justo cuando alguien intenta empezar de nuevo. Un encuentro inesperado altera los planes de quienes ya se habían acostumbrado a vivir con la ausencia de otra persona. La comedia dramática de Juan José Campanella y Ceci Monti aborda el duelo desde un ángulo poco solemne: en el intento de volver a acercarse a alguien hay lugar para la torpeza, el humor y el temor de que la vida vuelva a tomar un rumbo imprevisto. Versión chilena dirigida por Alexis Moreno.",
+   "genero": "comedia",
+   "compania": "Fundación Cultural Irrumpir",
+   "director": "Alexis Moreno",
+   "dramaturgo": "Juan José Campanella y Ceci Monti",
+   "elenco": [
+    "Bastián Bodenhöfer"
+   ],
+   "duracion": 105,
+   "edad": 14,
+   "sala": {
+    "nombre": "Teatro Mori Vitacura",
+    "comuna": "Vitacura",
+    "direccion": "Av. Nueva Costanera 3736",
+    "metro": "—",
+    "mapa": "Teatro Mori Vitacura",
+    "sitio": "https://teatromori.cl"
+   },
+   "temporada": {
+    "desde": "2027-01-07",
+    "hasta": "2027-01-16",
+    "dias": [
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "4": "20:00",
+     "5": "20:00",
+     "6": "20:00"
+    }
+   },
+   "horarioTexto": "De jueves a sábado, a las 20.00 horas",
+   "precios": [
+    {
+     "tipo": "General",
+     "valor": 22000
+    }
+   ],
+   "imagen": "https://teatromori.cl/mini/268x372xS/c334e79d600fc255e0b6d488fab0078c.jpg",
+   "imagenLocal": "assets/img/mori-empieza-con-d-7-letras.jpg",
+   "huellaImagen": "f3ba944c3db3c428a73d2280b7ffb0e707d0cd80",
+   "entradas": "https://teatromori.cl/obra/5GoAPfvX/empieza-con-d--7-letras",
+   "url": "https://teatromori.cl/obra/5GoAPfvX/empieza-con-d--7-letras",
+   "fuente": {
+    "id": "mori",
+    "nombre": "Teatro Mori",
+    "sitio": "https://teatromori.cl"
    }
   },
   {
@@ -3064,9 +3118,20 @@
    "temporada": {
     "desde": "2027-01-27",
     "hasta": "2027-01-30",
-    "sinHorario": true
+    "dias": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "horas": {
+     "3": "20:30",
+     "4": "20:30",
+     "5": "20:30",
+     "6": "20:00"
+    }
    },
-   "horarioTexto": "20:30 horas",
+   "horarioTexto": "Miércoles 27, jueves 28 y viernes 29 de enero: 20:30 h Sábado 30 de enero: 20:00 h Miércoles 3 y jueves 4 de febrero: 20:30 h",
    "precios": [
     {
      "tipo": "General",
@@ -6184,7 +6249,7 @@
   {
    "id": "gam-la-loca",
    "titulo": "La loca",
-   "subtitulo": null,
+   "subtitulo": "Coproducción GAM",
    "sinopsis": "Un homenaje a Pedro Lemebel a 75 años de su nacimiento mediante una dramaturgia inspirada en sus crónicas más emblemáticas. Desde una estética travesti y pop...",
    "genero": "drama",
    "compania": "Macarena Guzmán Rivas",
@@ -6222,19 +6287,10 @@
     }
    },
    "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 10000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 7000
-    }
-   ],
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "de7095418c8b5d126a63238258c65f2f4524aa8d",
+   "huellaImagen": "029637ff0b92013e83d365c59b111d6f046da52d",
    "entradas": "https://gam.ticketplus.cl/events/la-loca?referal_name=gamcl",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/teatro/la-loca/",
    "fuente": {
@@ -6246,7 +6302,7 @@
   {
    "id": "gam-la-loca",
    "titulo": "La loca",
-   "subtitulo": null,
+   "subtitulo": "Coproducción GAM",
    "sinopsis": "Un homenaje a Pedro Lemebel a 75 años de su nacimiento mediante una dramaturgia inspirada en sus crónicas más emblemáticas. Desde una estética travesti y pop...",
    "genero": "drama",
    "compania": "Macarena Guzmán Rivas",
@@ -6284,19 +6340,10 @@
     }
    },
    "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 10000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 7000
-    }
-   ],
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "de7095418c8b5d126a63238258c65f2f4524aa8d",
+   "huellaImagen": "029637ff0b92013e83d365c59b111d6f046da52d",
    "entradas": "https://gam.ticketplus.cl/events/la-loca?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/teatro/la-loca/",
    "fuente": {
@@ -6342,7 +6389,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "Ju a Sá — 19.30 h",
+   "horarioTexto": "Ju a Sá— 19.30 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -6392,7 +6439,7 @@
      "6": "19:30"
     }
    },
-   "horarioTexto": "Ju a Sá — 19.30 h",
+   "horarioTexto": "Ju a Sá— 19.30 h",
    "precios": [],
    "imagen": null,
    "imagenLocal": null,
@@ -6415,7 +6462,7 @@
    "director": "Francisco Albornoz",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 50,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -6442,19 +6489,10 @@
     }
    },
    "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "070ced6433af9c1ca02d0c6c76bd3fffe5fabd7c",
+   "huellaImagen": "d709cbaafd3a035d28fc6ece2275169fda006f34",
    "entradas": "https://gam.ticketplus.cl/events/requiem-para-una-mosca?referal_name=gamcl",
    "url": "https://www.gam.cl/es/que-hacer-en-gam/danza/requiem-para-una-mosca/",
    "fuente": {
@@ -6473,7 +6511,7 @@
    "director": "Francisco Albornoz",
    "dramaturgo": null,
    "elenco": [],
-   "duracion": null,
+   "duracion": 50,
    "edad": null,
    "sala": {
     "nombre": "Centro GAM — Sala B1",
@@ -6500,19 +6538,10 @@
     }
    },
    "horarioTexto": null,
-   "precios": [
-    {
-     "tipo": "General",
-     "valor": 9000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
-     "valor": 6300
-    }
-   ],
+   "precios": [],
    "imagen": null,
    "imagenLocal": null,
-   "huellaImagen": "070ced6433af9c1ca02d0c6c76bd3fffe5fabd7c",
+   "huellaImagen": "d709cbaafd3a035d28fc6ece2275169fda006f34",
    "entradas": "https://gam.ticketplus.cl/events/requiem-para-una-mosca?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/danza/requiem-para-una-mosca/",
    "fuente": {
@@ -7161,62 +7190,6 @@
    "huellaImagen": "68df9b6693a2485c69eb465920b47dfa65d52b86",
    "entradas": "https://gam.ticketplus.cl/events/el-dia-que-el-sol-desvubrio-que-era-una-estrella-2027-?referal_name=gamcl",
    "url": "https://gam.cl/es/que-hacer-en-gam/familiar/el-dia-que-el-sol-descubrio-que-era-una-estrella/",
-   "fuente": {
-    "id": "gam",
-    "nombre": "Centro GAM",
-    "sitio": "https://www.gam.cl"
-   }
-  },
-  {
-   "id": "gam-amores-de-cantina",
-   "titulo": "Amores de cantina",
-   "subtitulo": null,
-   "sinopsis": "En una cantina fuera del tiempo, ocho personajes revelan entre cantos y copas sus penas y deseos. Con música en vivo, la obra es una reflexión sobre el amor,...",
-   "genero": "drama",
-   "compania": "Amores de cantina",
-   "director": "Mariana Muñoz",
-   "dramaturgo": "Juan Radrigán",
-   "elenco": [
-    "Luis Dubó",
-    "María Izquierdo",
-    "Claudia Cabezas",
-    "Ema Pinto",
-    "Ivo Herrera",
-    "Iván Álvarez de Araya",
-    "Francisco Ossa",
-    "Claudio Riveros"
-   ],
-   "duracion": 100,
-   "edad": null,
-   "sala": {
-    "nombre": "Centro GAM — Sala A2",
-    "comuna": "Santiago Centro",
-    "direccion": "Av. Libertador Bernardo O’Higgins 227",
-    "metro": "Universidad Católica (L1)",
-    "mapa": "Centro Cultural Gabriela Mistral, Santiago",
-    "sitio": "https://www.gam.cl"
-   },
-   "temporada": {
-    "desde": "2027-09-02",
-    "hasta": "2027-09-12",
-    "dias": [
-     4,
-     5,
-     6
-    ],
-    "horas": {
-     "4": "19:30",
-     "5": "19:30",
-     "6": "19:30"
-    }
-   },
-   "horarioTexto": "Ju a Sá — 19.30 h",
-   "precios": [],
-   "imagen": "https://gam.cl/media/images/Amores_de_cantina_-_GAM_2027.3244745c.fill-1200x630.jpg",
-   "imagenLocal": "assets/img/gam-amores-de-cantina.jpg",
-   "huellaImagen": "fb34a5baa6cd7be67f904c5a9d6e3d831908363f",
-   "entradas": "https://gam.ticketplus.cl/events/amores-de-cantina-27?referal_name=gamcl",
-   "url": "https://gam.cl/es/que-hacer-en-gam/teatro/amores-de-cantina/",
    "fuente": {
     "id": "gam",
     "nombre": "Centro GAM",
