@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:27:51.642Z",
+ "actualizado": "2026-12-30T02:23:01.733Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-29 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-30 → fetch failed"
   },
   {
    "id": "mori",
@@ -475,10 +475,11 @@
     "Sebastián Caro",
     "María Elena Ovalle",
     "Franco Falcón",
-    "Mona Guerrero",
-    "Emerson Velásquez",
     "Natalia Rojas",
-    "Michael Bravo"
+    "Michael Bravo",
+    "Catalina Domínguez",
+    "Víctor Morales",
+    "Daniel Ruiz"
    ],
    "duracion": 30,
    "edad": 12,
