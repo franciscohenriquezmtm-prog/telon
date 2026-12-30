@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:23:01.733Z",
+ "actualizado": "2026-12-30T21:24:15.664Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -3268,13 +3268,12 @@
    },
    "temporada": {
     "desde": "2027-01-30",
-    "hasta": "2027-01-31",
+    "hasta": "2027-01-30",
     "dias": [
-     0,
      6
     ]
    },
-   "horarioTexto": "30 y 31 de enero - 20:00 horas",
+   "horarioTexto": "30 de enero - 20:00 horas / 31 de enero - 19:00 horas",
    "precios": [],
    "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2026/07/2026_09_02_tengo-miedo-torero_s.jpg",
    "imagenLocal": "assets/img/nescafe-tengo-miedo-torero.jpg",
