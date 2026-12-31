@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:24:15.664Z",
+ "actualizado": "2026-12-31T02:03:41.350Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-30 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2026-12-31 → fetch failed"
   },
   {
    "id": "mori",
@@ -41,7 +41,7 @@
    "id": "nescafe",
    "nombre": "Teatro Nescafé de las Artes",
    "sitio": "https://www.teatro-nescafe-delasartes.cl",
-   "obras": 16,
+   "obras": 15,
    "error": null
   },
   {
@@ -362,50 +362,6 @@
     "id": "puente",
     "nombre": "Teatro del Puente",
     "sitio": "https://teatrodelpuente.cl"
-   }
-  },
-  {
-   "id": "nescafe-hamlet",
-   "titulo": "Hamlet",
-   "subtitulo": null,
-   "sinopsis": "Como ya es tradición, TEATRO NESCAFÉ DE LAS ARTES continúa en 2026 con las transmisiones del ciclo National Theatre Live, obras de altísima calidad artística producidas por el Teatro Nacional de Londres.",
-   "genero": "drama",
-   "compania": null,
-   "director": "Robert Hastie",
-   "dramaturgo": null,
-   "elenco": [
-    "Hiran Abeysekera",
-    "Francesca Mills",
-    "Alistair Petrie"
-   ],
-   "duracion": 30,
-   "edad": 3,
-   "sala": {
-    "nombre": "Teatro Nescafé de las Artes",
-    "comuna": "Providencia",
-    "direccion": "Manuel Montt 032",
-    "metro": "—",
-    "mapa": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
-   },
-   "temporada": {
-    "desde": "2026-12-30",
-    "hasta": "2026-12-30",
-    "dias": [
-     3
-    ]
-   },
-   "horarioTexto": "30 de diciembre - 19:00 horas",
-   "precios": [],
-   "imagen": "https://www.teatro-nescafe-delasartes.cl/wp-content/uploads/2026/06/2026_12_30_nt-live_hamlet_s.jpg",
-   "imagenLocal": "assets/img/nescafe-hamlet.jpg",
-   "huellaImagen": "9570233b9709d7d4ed23b8714871c761bf36a361",
-   "entradas": "https://www.ticketmaster.cl/event/477-hamlet-teatro-nescafe-de-las-artes",
-   "url": "https://www.teatro-nescafe-delasartes.cl/evento/nt-live-hamlet/",
-   "fuente": {
-    "id": "nescafe",
-    "nombre": "Teatro Nescafé de las Artes",
-    "sitio": "https://www.teatro-nescafe-delasartes.cl"
    }
   },
   {
