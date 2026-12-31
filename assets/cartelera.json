@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:03:41.350Z",
+ "actualizado": "2026-12-31T18:22:02.589Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -393,15 +393,11 @@
    "precios": [
     {
      "tipo": "General",
-     "valor": 25000
-    },
-    {
-     "tipo": "Descuento (estudiantes / 3ª edad)",
      "valor": 20000
     },
     {
-     "tipo": "Convenio",
-     "valor": 10000
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 15000
     }
    ],
    "imagen": "https://teatromori.cl/mini/268x372xS/dd532983c79743b12357f4244e2f7c7e.jpg",
@@ -1627,6 +1623,10 @@
     {
      "tipo": "General",
      "valor": 20000
+    },
+    {
+     "tipo": "Descuento (estudiantes / 3ª edad)",
+     "valor": 18000
     }
    ],
    "imagen": "https://teatromori.cl/mini/268x372xS/d41b08c452eb105feaf772f0bb9736ad.jpg",
