@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T18:44:03.536Z",
+ "actualizado": "2027-01-02T02:21:54.022Z",
  "zona": "America/Santiago",
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "nombre": "Teatro UC",
    "sitio": "https://teatrouc.uc.cl",
    "obras": 5,
-   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2027-01-01 → fetch failed"
+   "error": "https://teatrouc.uc.cl/wp-json/tribe/events/v1/events?per_page=50&status=publish&start_date=2027-01-02 → fetch failed"
   },
   {
    "id": "mori",
@@ -56,7 +56,7 @@
    "nombre": "Teatro del Puente",
    "sitio": "https://teatrodelpuente.cl",
    "obras": 0,
-   "error": "dejó de entregar obras (antes traía 5)"
+   "error": null
   },
   {
    "id": "ictus",
